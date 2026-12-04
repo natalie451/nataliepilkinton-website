@@ -3,9 +3,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { Section } from "@/components/ui/Section";
 import { Container } from "@/components/ui/Container";
-import { Stats } from "@/components/sections/Stats";
 import { Button } from "@/components/ui/Button";
-import { ContactActions } from "@/components/cta/ContactActions";
+import { EmailAddress } from "@/components/cta/EmailAddress";
 import { EndCta } from "@/components/cta/EndCta";
 import { RealtorVideos } from "@/components/sections/RealtorVideos";
 import { PodcastHomeBand } from "@/components/podcast/PodcastHomeBand";
@@ -72,48 +71,110 @@ const paths: {
 export default function HomePage() {
   return (
     <>
-      <section className="bg-blue text-white relative overflow-hidden">
-        <div
-          aria-hidden
-          className="pointer-events-none absolute inset-0 opacity-70"
-          style={{
-            background: "radial-gradient(50rem 24rem at 80% -10%, rgba(255,255,255,0.16), transparent 60%)",
-          }}
-        />
-        <Container className="relative py-md lg:py-3xl">
-          <div className="grid items-center gap-sm lg:grid-cols-2 lg:gap-2xl">
-            <div className="order-2 lg:order-1">
-              <p className="text-cream text-sm font-semibold uppercase tracking-[0.16em] mb-md">Spring, TX REALTOR</p>
-              <h1 className="text-cream text-balance mb-sm lg:mb-lg max-w-[18ch] text-[clamp(2.15rem,1.2rem+3.2vw,3.75rem)] leading-[1.08]">
-                Buy, sell, or invest with Natalie Pilkinton
-              </h1>
-              <p className="text-cream text-lg max-w-[40rem] mb-md lg:mb-xl leading-relaxed">
-                HomeRock Realty. Based in Spring, serving {serviceRegion}. Call or text {siteConfig.phone}, or book a time that works for you.
-              </p>
-              <ContactActions
-                tone="on-dark"
-                size="large"
-                layout="hero"
-                className="max-lg:pt-2xl"
-                bookHref={siteConfig.bookingUrl}
-              />
-            </div>
-            <div
-              className="order-1 lg:order-2 relative w-full overflow-hidden rounded-[12px] shadow-[0_18px_40px_rgba(0,0,0,0.35)] ring-1 ring-white/15 aspect-[var(--hero-aspect)]"
-              style={{ "--hero-aspect": `${heroHomeImage.width} / ${heroHomeImage.height}` } as React.CSSProperties}
-            >
-              <Image
-                src={heroHomeImage.src}
-                alt={heroHomeImage.alt}
-                fill
-                preload
-                quality={75}
-                sizes="(min-width: 1024px) 38rem, calc(100vw - 4rem)"
-                className="object-contain object-center"
-              />
-            </div>
+      <section className="overflow-x-hidden bg-blue text-cream" aria-labelledby="home-hero-heading">
+        <div className="relative">
+          <div aria-hidden className="pointer-events-none absolute inset-0 overflow-hidden">
+            <Image
+              src={heroHomeImage.src}
+              alt=""
+              fill
+              quality={75}
+              sizes="100vw"
+              className="object-cover object-[center_30%]"
+            />
+            <div className="absolute inset-0 bg-blue/88" />
+            <div className="absolute inset-0 bg-gradient-to-r from-blue via-blue/90 to-blue/65" />
           </div>
-        </Container>
+          <Container className="relative pt-lg pb-lg lg:pt-2xl lg:pb-0">
+            <div className="grid grid-cols-1 gap-md lg:grid-cols-[minmax(0,1.25fr)_minmax(15rem,22rem)] lg:items-center lg:gap-x-xl lg:gap-y-lg">
+              <div className="lg:col-start-1 lg:row-start-1">
+                <p className="mb-sm text-xs font-semibold uppercase tracking-[0.16em] text-cream">
+                  Natalie Pilkinton | HomeRock Realty
+                </p>
+                <h1
+                  id="home-hero-heading"
+                  className="mb-sm text-balance text-[clamp(2.05rem,1rem+2.4vw,3.2rem)] leading-[1.08] text-cream lg:max-w-[12em]"
+                >
+                  More Than a Realtor. Your Real Estate Strategist.
+                </h1>
+                <p className="mb-0 max-w-[36rem] text-lg font-medium leading-snug text-cream">
+                  Buy smarter. Sell strategically. Invest with confidence.
+                </p>
+              </div>
+
+              <div className="mx-auto w-full max-w-[11rem] md:max-w-[18rem] lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:mx-0 lg:max-w-none lg:justify-self-end">
+                <div className="bg-cream p-1.5 shadow-[0_18px_40px_rgba(0,0,0,0.35)]">
+                  <Image
+                    src={siteConfig.headshotUrl}
+                    alt="Natalie Pilkinton, Houston REALTOR® with HomeRock Realty"
+                    width={800}
+                    height={800}
+                    preload
+                    quality={75}
+                    sizes="(min-width: 1024px) 22rem, (min-width: 768px) 18rem, 11rem"
+                    className="h-auto w-full"
+                  />
+                </div>
+              </div>
+
+              <div className="lg:col-span-2 lg:row-start-3">
+                <div className="relative left-1/2 w-screen -translate-x-1/2 bg-cream py-lg">
+                  <Container>
+                    <ul className="m-0 grid list-none grid-cols-4 gap-xs p-0 sm:gap-md lg:gap-lg">
+                      {homeStats.map((stat) => (
+                        <li key={stat.label} className="text-center">
+                          <p className="mb-xs font-serif text-xl font-semibold text-blue sm:text-3xl">{stat.value}</p>
+                          <p className="mb-0 text-[0.7rem] leading-tight text-gray-dark sm:text-sm">{stat.label}</p>
+                        </li>
+                      ))}
+                    </ul>
+                  </Container>
+                </div>
+              </div>
+
+              <div className="lg:col-start-1 lg:row-start-2">
+                <p className="mb-md max-w-[40rem] text-base leading-relaxed text-cream">
+                  Over 20 years of real estate experience helping families and investors navigate North Houston and surrounding communities.
+                </p>
+                <p className="mb-md text-xs font-semibold uppercase tracking-[0.14em] text-cream">
+                  REALTOR® • INVESTOR • EDUCATOR
+                </p>
+                <div className="flex flex-col gap-sm sm:flex-row sm:flex-wrap">
+                  <Button href="/listings" variant="on-blue" size="large" className="w-full sm:w-auto">
+                    Find My Next Home
+                  </Button>
+                  <Button href="/sellers/home-value" variant="on-blue" size="large" className="w-full sm:w-auto">
+                    What&apos;s My Home Worth?
+                  </Button>
+                </div>
+                <div className="mt-md flex flex-col items-start gap-sm">
+                  <p className="mb-0 text-sm text-cream">
+                    <a
+                      href={siteConfig.phoneHref}
+                      className="font-semibold text-cream underline underline-offset-2 hover:text-white"
+                    >
+                      Call
+                    </a>
+                    {" or "}
+                    <a
+                      href={siteConfig.smsHref}
+                      className="font-semibold text-cream underline underline-offset-2 hover:text-white"
+                    >
+                      text
+                    </a>{" "}
+                    <a
+                      href={siteConfig.phoneHref}
+                      className="font-semibold text-cream underline underline-offset-2 hover:text-white"
+                    >
+                      {siteConfig.phone}
+                    </a>
+                  </p>
+                  <EmailAddress tone="on-dark" />
+                </div>
+              </div>
+            </div>
+          </Container>
+        </div>
       </section>
 
       <Section>
@@ -200,16 +261,6 @@ export default function HomePage() {
           <Button href="/market-updates" variant="secondary">
             Read the latest market update
           </Button>
-        </Container>
-      </Section>
-
-      <Section tone="light">
-        <Container>
-          <h2 className="text-center">Experience you can ask about</h2>
-          <p className="text-center max-w-[40rem] mx-auto text-gray-dark">
-            These figures are the ones already published on this site. Ask Natalie how they apply to your situation.
-          </p>
-          <Stats stats={homeStats} />
         </Container>
       </Section>
 
