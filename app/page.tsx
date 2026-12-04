@@ -132,22 +132,32 @@ export default function HomePage() {
                 </div>
               </div>
 
-              <div className="lg:col-start-1 lg:row-start-2">
-                <p className="mb-md max-w-[40rem] text-base leading-relaxed text-cream">
+              <div className="flex flex-col gap-md lg:col-start-1 lg:row-start-2 lg:block">
+                <p className="order-2 mb-0 max-w-[40rem] text-base leading-relaxed text-cream max-lg:mt-10 max-lg:pr-[7.75rem] lg:mb-md">
                   Over 20 years of real estate experience helping families and investors navigate North Houston and surrounding communities.
                 </p>
-                <p className="mb-md text-xs font-semibold uppercase tracking-[0.14em] text-cream">
+                <p className="order-3 mb-0 text-xs font-semibold uppercase tracking-[0.14em] text-cream max-lg:pr-[7.75rem] lg:mb-md">
                   REALTOR® • INVESTOR • EDUCATOR
                 </p>
-                <div className="flex flex-col gap-sm sm:flex-row sm:flex-wrap">
-                  <Button href="/listings" variant="on-blue" size="large" className="w-full sm:w-auto">
+                <div className="order-1 flex w-[calc(100%-8rem)] flex-col gap-1.5 max-lg:-mt-6 lg:mt-0 lg:w-auto lg:flex-row lg:flex-wrap lg:gap-sm">
+                  <Button
+                    href="/listings"
+                    variant="on-blue"
+                    size="large"
+                    className="w-full whitespace-nowrap max-lg:!min-h-10 max-lg:!px-2 max-lg:!py-1 max-lg:text-[0.8125rem] max-lg:leading-none lg:w-auto"
+                  >
                     Find My Next Home
                   </Button>
-                  <Button href="/sellers/home-value" variant="on-blue" size="large" className="w-full sm:w-auto">
+                  <Button
+                    href="/sellers/home-value"
+                    variant="on-blue"
+                    size="large"
+                    className="w-full whitespace-nowrap max-lg:!min-h-10 max-lg:!px-2 max-lg:!py-1 max-lg:text-[0.8125rem] max-lg:leading-none lg:w-auto"
+                  >
                     What&apos;s My Home Worth?
                   </Button>
                 </div>
-                <div className="mt-md flex flex-col items-start gap-sm">
+                <div className="order-4 mt-0 flex flex-col items-start gap-sm max-lg:pb-28 lg:mt-md">
                   <p className="mb-0 text-sm text-cream">
                     <a
                       href={siteConfig.phoneHref}
