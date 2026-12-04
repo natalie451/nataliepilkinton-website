@@ -139,12 +139,12 @@ export default function HomePage() {
                 <p className="order-3 mb-0 text-xs font-semibold uppercase tracking-[0.14em] text-cream max-lg:pr-[7.75rem] lg:mb-md">
                   REALTOR® • INVESTOR • EDUCATOR
                 </p>
-                <div className="order-1 flex w-[calc(100%-8rem)] flex-col gap-1.5 max-lg:-mt-6 lg:mt-0 lg:w-auto lg:flex-row lg:flex-wrap lg:gap-sm">
+                <div className="order-1 flex w-[calc(100%-8rem)] flex-col gap-1 max-lg:-mt-6 lg:mt-0 lg:w-auto lg:flex-row lg:flex-wrap lg:gap-sm">
                   <Button
                     href="/listings"
                     variant="on-blue"
                     size="large"
-                    className="w-full whitespace-nowrap max-lg:!min-h-10 max-lg:!px-2 max-lg:!py-1 max-lg:text-[0.8125rem] max-lg:leading-none lg:w-auto"
+                    className="w-full whitespace-nowrap max-lg:!h-8 max-lg:!min-h-0 max-lg:!px-2 max-lg:!py-0 max-lg:text-[0.8125rem] max-lg:leading-none lg:w-auto"
                   >
                     Find My Next Home
                   </Button>
@@ -152,7 +152,7 @@ export default function HomePage() {
                     href="/sellers/home-value"
                     variant="on-blue"
                     size="large"
-                    className="w-full whitespace-nowrap max-lg:!min-h-10 max-lg:!px-2 max-lg:!py-1 max-lg:text-[0.8125rem] max-lg:leading-none lg:w-auto"
+                    className="w-full whitespace-nowrap max-lg:!h-8 max-lg:!min-h-0 max-lg:!px-2 max-lg:!py-0 max-lg:text-[0.8125rem] max-lg:leading-none lg:w-auto"
                   >
                     What&apos;s My Home Worth?
                   </Button>
