@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { BreadcrumbBar } from "@/components/layout/BreadcrumbBar";
+import { Button } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 import { Section } from "@/components/ui/Section";
 import { PodcastYoutubeActions } from "@/components/podcast/PodcastYoutubeActions";
@@ -11,14 +12,15 @@ import { jsonLdScriptProps } from "@/lib/seo/schema";
 import { siteConfig } from "@/lib/data/navigation";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Sugar Spice and Spirits Podcast",
+  title: "Sugar, Spice & Spirits",
   description:
-    "Sugar Spice and Spirits, hosted by Natalie Pilkinton, Mindy Price, and Kelly Williams. Watch and subscribe on YouTube.",
+    "Where Happy Hour Meets Hustle. Real conversations about entrepreneurship, business, real estate and navigating life as Gen X. Hosted by Natalie Pilkinton, Mindy Price and Kelly Williams.",
   path: "/podcast",
 });
 
 export default function PodcastPage() {
   const episodes = getPodcastEpisodeIndex();
+  const latest = episodes[0];
   const showUrl = `${siteConfig.siteUrl}/podcast`;
 
   const podcastSchema = {
@@ -29,10 +31,10 @@ export default function PodcastPage() {
         name: podcastShow.name,
         url: showUrl,
         description:
-          "Sugar Spice and Spirits is hosted by Natalie Pilkinton, Mindy Price, and Kelly Williams. New episodes are published on YouTube.",
+          "Where Happy Hour Meets Hustle. Real conversations about entrepreneurship, business, real estate and navigating life as Gen X. Hosted by Natalie Pilkinton, Mindy Price and Kelly Williams.",
         webFeed: podcastShow.rssUrl,
         author: { "@type": "Person", name: siteConfig.name, url: siteConfig.siteUrl },
-        sameAs: [podcastShow.channelUrl, podcastShow.spotifyUrl, podcastShow.appleUrl],
+        sameAs: [podcastShow.channelUrl, podcastShow.spotifyUrl, podcastShow.appleUrl, podcastShow.podbeanUrl],
       },
       {
         "@type": "ItemList",
@@ -53,25 +55,80 @@ export default function PodcastPage() {
       <script {...jsonLdScriptProps(podcastSchema)} />
       <BreadcrumbBar items={[{ name: "Podcast", path: "/podcast" }]} />
 
-      <section className="bg-cream text-navy border-b border-gray-light">
-        <Container className="py-2xl md:py-3xl">
-          <p className="text-xs font-semibold uppercase tracking-[0.16em] text-navy mb-sm">Podcast</p>
-          <h1 className="text-navy mb-md max-w-[16ch]">Sugar Spice and Spirits</h1>
-          <p className="max-w-[40rem] text-navy text-lg mb-lg">
-            Hosted by Natalie Pilkinton, Mindy Price, and Kelly Williams. Conversations on business, life, and real estate.
-            Watch the show on YouTube.
+      <section className="bg-blue text-cream" aria-labelledby="podcast-title">
+        <Container className="pb-md pt-sm md:py-2xl">
+          <h1 id="podcast-title" className="mb-1 max-w-[12em] text-[1.65rem] leading-tight text-cream sm:mb-xs sm:max-w-none sm:text-5xl">
+            Sugar, Spice & Spirits
+          </h1>
+          <p className="mb-2 font-serif text-base leading-snug text-cream sm:mb-sm sm:text-lg md:text-2xl">Where Happy Hour Meets Hustle</p>
+          <p className="mb-1 max-w-[40rem] text-sm leading-snug text-cream sm:mb-xs sm:text-base md:text-lg">
+            Real conversations about entrepreneurship, business, real estate and navigating life as Gen X.
           </p>
-          <PodcastYoutubeActions subscribeVariant="outline" />
-          <p className="mt-md mb-0 text-sm text-navy">
-            Also on{" "}
-            <a href={podcastShow.spotifyUrl} className="font-semibold text-navy underline underline-offset-2" target="_blank" rel="noopener noreferrer">
-              Spotify
-            </a>{" "}
-            and{" "}
-            <a href={podcastShow.appleUrl} className="font-semibold text-navy underline underline-offset-2" target="_blank" rel="noopener noreferrer">
-              Apple Podcasts
-            </a>
-            .
+          <p className="mb-sm max-w-[40rem] text-sm leading-snug text-cream sm:text-base">
+            Hosted by Natalie Pilkinton, Mindy Price and Kelly Williams.
+          </p>
+          <ul className="m-0 grid list-none grid-cols-2 gap-2 p-0 md:grid-cols-4 md:gap-sm">
+            {(
+              [
+                { href: podcastShow.channelUrl, label: "Watch on YouTube" },
+                { href: podcastShow.spotifyUrl, label: "Listen on Spotify" },
+                { href: podcastShow.appleUrl, label: "Apple Podcasts" },
+                { href: podcastShow.podbeanUrl, label: "Listen on Podbean" },
+              ] as const
+            ).map((link) => (
+              <li key={link.label} className="flex min-w-0">
+                <Button
+                  href={link.href}
+                  external
+                  variant="on-blue"
+                  size="small"
+                  className="h-full w-full whitespace-nowrap px-2 text-center text-[13px] leading-none focus-visible:outline-cream sm:px-sm sm:text-sm"
+                >
+                  {link.label}
+                </Button>
+              </li>
+            ))}
+          </ul>
+        </Container>
+      </section>
+
+      <section className="border-b border-gray-light bg-cream text-blue" aria-labelledby="latest-episode">
+        <Container className="py-lg md:py-2xl">
+          {latest ? (
+            <>
+              <p className="mb-xs text-xs font-semibold uppercase tracking-[0.16em] text-blue">Latest Episode</p>
+              <h2 id="latest-episode" className="mb-xs max-w-[28ch] text-2xl text-blue md:text-3xl">
+                {latest.title}
+              </h2>
+              <p className="mb-md text-sm font-semibold leading-snug text-blue">
+                {[episodeLabel(latest.episodeNumber), latest.publishedLabel].filter(Boolean).join(" · ")}
+              </p>
+              {latest.youtubeId ? (
+                <div className="relative mb-md aspect-video w-full max-w-[48rem] overflow-hidden rounded-xs bg-blue">
+                  <iframe
+                    className="absolute inset-0 h-full w-full"
+                    src={`https://www.youtube-nocookie.com/embed/${latest.youtubeId}`}
+                    title={latest.title}
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowFullScreen
+                    referrerPolicy="strict-origin-when-cross-origin"
+                  />
+                </div>
+              ) : null}
+              <p className="mb-0">
+                <Link href={`/podcast/${latest.slug}`} className="font-semibold text-blue underline underline-offset-2">
+                  Read this episode
+                </Link>
+              </p>
+            </>
+          ) : null}
+        </Container>
+      </section>
+
+      <section className="border-b border-blue bg-blue text-cream">
+        <Container className="py-md md:py-lg">
+          <p className="mb-0 text-base font-semibold leading-snug text-cream md:text-lg">
+            New Episodes Every Wednesday. Subscribe so you never miss an episode.
           </p>
         </Container>
       </section>
