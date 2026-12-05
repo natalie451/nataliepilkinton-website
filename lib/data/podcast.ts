@@ -14,6 +14,7 @@ export const podcastShow = {
   rssUrl: "https://www.youtube.com/feeds/videos.xml?channel_id=UCDNI90cUjNL5-LN2Ou9jLcA",
   spotifyUrl: "https://open.spotify.com/show/2swreJ0bmXSzOgobO6dLu9",
   appleUrl: "https://podcasts.apple.com/us/podcast/sugar-spice-and-spirits/id1833077789",
+  podbeanUrl: "https://sugarspiceandspirits.podbean.com/",
 } as const;
 
 export const podcastEpisodes = [
