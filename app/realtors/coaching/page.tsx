@@ -8,7 +8,7 @@ import { buildMetadata } from "@/lib/seo/metadata";
 import { reasonsAgentsJoin } from "@/lib/content/realtors";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Realtor Coaching",
+  title: "Spring TX Realtor Coaching",
   description: "Real estate agent coaching in Texas with Natalie Pilkinton: mentoring, accountability, and revenue share.",
   path: "/realtors/coaching",
 });

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { BreadcrumbBar } from "@/components/layout/BreadcrumbBar";
 import { EmailAddress } from "@/components/cta/EmailAddress";
 import { buildMetadata } from "@/lib/seo/metadata";
+import { faqSchema, jsonLdScriptProps } from "@/lib/seo/schema";
 
 export const metadata: Metadata = buildMetadata({
   title: "Vendor Sponsorship: Investor Meetup",
@@ -138,7 +139,7 @@ export default function VendorSponsorshipPage() {
         </div>
       </section>
 
-      <main>
+      <div>
         <section className="bg-cream px-4 py-12 sm:py-14 md:py-20">
           <div className="mx-auto max-w-6xl">
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-ink">
@@ -234,6 +235,7 @@ export default function VendorSponsorshipPage() {
 
         <section className="bg-cream px-4 py-12 sm:py-14 md:py-20">
           <div className="mx-auto max-w-4xl">
+            <script {...jsonLdScriptProps(faqSchema(faqs))} />
             <h2 className="text-center text-2xl sm:text-3xl md:text-4xl font-bold text-ink">
               Frequently Asked Questions
             </h2>
@@ -271,7 +273,7 @@ export default function VendorSponsorshipPage() {
             </a>
           </div>
         </section>
-      </main>
+      </div>
 
       <footer className="px-4 py-10 sm:py-12 text-center">
         <h2 className="text-xl sm:text-2xl font-bold text-ink">

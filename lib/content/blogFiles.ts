@@ -13,6 +13,8 @@ export type BlogFilePost = {
   category: string;
   excerpt: string;
   image?: string;
+  imageWidth?: number;
+  imageHeight?: number;
   /** ISO date (YYYY-MM-DD) parsed from the file's DATE line. */
   date?: string;
   readTime: number;
@@ -20,6 +22,33 @@ export type BlogFilePost = {
 };
 
 const CONTENT_DIR = path.join(process.cwd(), "public", "blog-content");
+
+/** Reads width and height from a local JPEG or PNG without decoding the whole file. */
+function localImageSize(src: string): { width: number; height: number } | undefined {
+  if (!src.startsWith("/") || src.startsWith("//")) return undefined;
+  const file = path.join(process.cwd(), "public", src);
+  if (!fs.existsSync(file)) return undefined;
+  const data = fs.readFileSync(file);
+  if (data.length > 24 && data[0] === 0x89 && data[1] === 0x50) {
+    return { width: data.readUInt32BE(16), height: data.readUInt32BE(20) };
+  }
+  if (data[0] !== 0xff || data[1] !== 0xd8) return undefined;
+  let offset = 2;
+  while (offset < data.length - 8) {
+    if (data[offset] !== 0xff) break;
+    const marker = data[offset + 1];
+    if (marker === 0xc0 || marker === 0xc1 || marker === 0xc2) {
+      return { height: data.readUInt16BE(offset + 5), width: data.readUInt16BE(offset + 7) };
+    }
+    if (marker === 0xd8 || marker === 0xd9) {
+      offset += 2;
+      continue;
+    }
+    const length = data.readUInt16BE(offset + 2);
+    offset += 2 + length;
+  }
+  return undefined;
+}
 
 function toIsoDate(value: string | undefined): string | undefined {
   if (!value) return undefined;
@@ -30,6 +59,7 @@ function toIsoDate(value: string | undefined): string | undefined {
 function parseFile(raw: string): BlogFilePost | null {
   const lines = raw.split(/\r?\n/);
   const meta: Record<string, string> = {};
+  let headerImage: string | undefined;
   let bodyStart = -1;
 
   for (let i = 0; i < lines.length; i++) {
@@ -37,6 +67,11 @@ function parseFile(raw: string): BlogFilePost | null {
     if (line.includes("===")) {
       bodyStart = i + 1;
       break;
+    }
+    const image = line.match(/^!\[([^\]]*)\]\(([^)\s]+)\)$/);
+    if (image) {
+      headerImage = image[2];
+      continue;
     }
     const colon = line.indexOf(":");
     if (colon > 0 && !line.startsWith("![")) {
@@ -51,7 +86,11 @@ function parseFile(raw: string): BlogFilePost | null {
     title: meta.title,
     category: meta.category,
     excerpt: meta.excerpt ?? "",
-    image: meta.image || undefined,
+    image: meta.image || headerImage,
+    ...(() => {
+      const size = localImageSize(meta.image || headerImage || "");
+      return size ? { imageWidth: size.width, imageHeight: size.height } : {};
+    })(),
     date: toIsoDate(meta.date),
     readTime: parseInt(meta["read time"], 10) || 5,
     body: lines.slice(bodyStart).join("\n").trim(),

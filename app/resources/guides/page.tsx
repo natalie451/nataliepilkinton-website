@@ -4,7 +4,7 @@ import { guides } from "@/lib/content/resources";
 import { buildMetadata } from "@/lib/seo/metadata";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Free Guides",
+  title: "Free Houston Real Estate Guides",
   description: "Free downloadable real estate guides from Natalie Pilkinton.",
   path: "/resources/guides",
 });

@@ -8,7 +8,7 @@ import { EndCta } from "@/components/cta/EndCta";
 import { buildMetadata } from "@/lib/seo/metadata";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Buyer Resources",
+  title: "Spring TX Buyer Resources",
   description: "Free guides and calculators for home buyers, from Natalie Pilkinton.",
   path: "/buyers/resources",
 });

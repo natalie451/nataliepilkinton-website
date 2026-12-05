@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { BreadcrumbBar } from "@/components/layout/BreadcrumbBar";
 import { buildMetadata } from "@/lib/seo/metadata";
 
 export const metadata: Metadata = buildMetadata({
   title: "Investor-Friendly Vendors",
-  description: "Vetted service providers trusted by our investor community.",
+  description:
+    "Investor-friendly vendors for Natalie Pilkinton's Spring and Woodlands investor community, including contractors, flooring, HVAC, and business services.",
   path: "/investors/vendors",
 });
 
@@ -63,6 +65,12 @@ export default function VendorDirectoryPage() {
 
   return (
     <div className="min-h-screen bg-gradient-to-b from-white to-gray-50 text-gray-900">
+      <BreadcrumbBar
+        items={[
+          { name: "Investors", path: "/investors" },
+          { name: "Vendors", path: "/investors/vendors" },
+        ]}
+      />
       {/* Hero Section */}
       <section className="bg-gradient-to-br from-blue-900 via-blue-800 to-indigo-900 px-4 py-20 text-white sm:py-32">
         <div className="mx-auto max-w-6xl">
@@ -80,7 +88,7 @@ export default function VendorDirectoryPage() {
         </div>
       </section>
 
-      <main>
+      <div>
         {/* Vendor Cards Grid */}
         <section className="px-4 py-20 sm:py-32">
           <div className="mx-auto max-w-6xl">
@@ -176,7 +184,7 @@ export default function VendorDirectoryPage() {
             </div>
           </div>
         </section>
-      </main>
+      </div>
     </div>
   );
 }

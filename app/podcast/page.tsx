@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { BreadcrumbBar } from "@/components/layout/BreadcrumbBar";
 import { Container } from "@/components/ui/Container";
@@ -31,6 +32,7 @@ export default function PodcastPage() {
         description:
           "Sugar Spice and Spirits is hosted by Natalie Pilkinton, Mindy Price, and Kelly Williams. New episodes are published on YouTube.",
         webFeed: podcastShow.rssUrl,
+        image: siteConfig.headshotUrl,
         author: { "@type": "Person", name: siteConfig.name, url: siteConfig.siteUrl },
         sameAs: [podcastShow.channelUrl, podcastShow.spotifyUrl, podcastShow.appleUrl],
       },
@@ -83,7 +85,7 @@ export default function PodcastPage() {
             Newest first. Each page has a short summary and the full transcript. When the episode is on YouTube, the player is at the top.
           </p>
           <ul className="list-none p-0 m-0 divide-y divide-gray-light border-y border-gray-light">
-            {episodes.map((episode) => {
+            {episodes.map((episode, index) => {
               const label = episodeLabel(episode.episodeNumber);
               return (
                 <li key={episode.slug}>
@@ -93,11 +95,13 @@ export default function PodcastPage() {
                   >
                     {episode.youtubeId ? (
                       <span className="relative block aspect-video w-full shrink-0 overflow-hidden rounded-xs bg-blue sm:w-40">
-                        {/* eslint-disable-next-line @next/next/no-img-element */}
-                        <img
+                        <Image
                           src={`https://i.ytimg.com/vi/${episode.youtubeId}/hqdefault.jpg`}
                           alt={`Video thumbnail: ${episode.title}`}
-                          className="absolute inset-0 h-full w-full object-cover"
+                          fill
+                          sizes="(min-width: 640px) 160px, 100vw"
+                          preload={index === 0}
+                          className="object-cover"
                         />
                       </span>
                     ) : (

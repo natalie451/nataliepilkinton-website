@@ -4,9 +4,14 @@ import { type ReactNode } from "react";
 import { motion, useReducedMotion } from "framer-motion";
 import { Section } from "@/components/ui/Section";
 import { Container } from "@/components/ui/Container";
+import dynamic from "next/dynamic";
 import { FloatingElement } from "@/components/motion/FloatingElement";
-import { HeroShowcase } from "@/components/three/HeroShowcase";
 import { cn } from "@/lib/utils/cn";
+
+const HeroShowcase = dynamic(
+  () => import("@/components/three/HeroShowcase").then((mod) => mod.HeroShowcase),
+  { ssr: false },
+);
 
 type HeroProps = {
   title: string;

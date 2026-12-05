@@ -36,7 +36,7 @@ export function CardCategory({ children, className }: { children: ReactNode; cla
 
 export function CardTitle({ children, className }: { children: ReactNode; className?: string }) {
   return (
-    <h4 className={cn("font-serif text-xl leading-snug text-navy mb-sm mt-0", className)}>{children}</h4>
+    <h3 className={cn("font-serif text-xl leading-snug text-navy mb-sm mt-0", className)}>{children}</h3>
   );
 }
 

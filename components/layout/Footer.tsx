@@ -50,7 +50,7 @@ export function Footer() {
           </div>
 
           <div className="lg:justify-self-end w-full max-w-[24rem]">
-            <h4 className="text-white mb-sm">Stay in the Loop</h4>
+            <p className="font-serif text-2xl font-semibold leading-[1.25] text-white mb-sm">Stay in the Loop</p>
             <p className="text-cream/70 text-sm mb-md">
               Market updates and real estate education, straight to your inbox.
             </p>
@@ -62,7 +62,7 @@ export function Footer() {
         <div className="grid grid-cols-4 max-md:grid-cols-2 gap-2xl py-2xl">
           {columns.map((column) => (
             <div key={column.title}>
-              <h4 className="text-white text-sm uppercase tracking-[0.08em] mb-lg">{column.title}</h4>
+              <p className="font-serif text-sm font-semibold uppercase tracking-[0.08em] leading-snug text-white mb-lg">{column.title}</p>
               <ul className="list-none space-y-sm">
                 {column.links.map((link) => (
                   <li key={link.href}>

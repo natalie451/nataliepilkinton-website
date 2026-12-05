@@ -91,12 +91,12 @@ function TestimonialPlaylist() {
           onClick={() => setPlaying(true)}
           className="absolute inset-0 cursor-pointer border-0 bg-blue p-0 text-left"
         >
-          <img
+          <Image
             src={`https://i.ytimg.com/vi/${testimonialVideoId}/hqdefault.jpg`}
-            alt=""
+            alt="Client testimonial video from Natalie Pilkinton"
             width={480}
             height={360}
-            loading="lazy"
+            sizes="(min-width: 768px) 40vw, 100vw"
             className="h-full w-full object-cover"
           />
           <span className="absolute inset-0 bg-[#0a1a33]/35" />
