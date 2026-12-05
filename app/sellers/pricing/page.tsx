@@ -3,7 +3,7 @@ import { PlaceholderPage } from "@/components/content/PlaceholderPage";
 import { buildMetadata } from "@/lib/seo/metadata";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Pricing Your Home",
+  title: "Pricing a Spring TX Home",
   description: "How to price your home to sell, with a comparative market analysis explainer.",
   path: "/sellers/pricing",
 });

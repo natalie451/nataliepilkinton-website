@@ -3,7 +3,7 @@ import { PlaceholderPage } from "@/components/content/PlaceholderPage";
 import { buildMetadata } from "@/lib/seo/metadata";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Staging Your Home",
+  title: "Staging a Spring TX Home",
   description: "Home staging tips before selling, room by room, from Natalie Pilkinton.",
   path: "/sellers/staging",
 });

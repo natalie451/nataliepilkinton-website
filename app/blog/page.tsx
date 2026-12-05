@@ -7,12 +7,12 @@ import { SearchBar } from "@/components/forms/SearchBar";
 import { categoryLabels, blogCategories } from "@/lib/content/blog";
 import { buildMetadata } from "@/lib/seo/metadata";
 import { getArticles } from "@/lib/sanity/client";
-import { mergeWithFilePosts } from "@/lib/content/blogFiles";
+import { mergeWithFilePosts, type ArticleListItem } from "@/lib/content/blogFiles";
 
 export const revalidate = 0;
 
 export const metadata: Metadata = buildMetadata({
-  title: "Blog",
+  title: "Spring TX Real Estate Blog",
   description: "Real estate education articles for Texas home buyers, sellers, investors, and realtors.",
   path: "/blog",
 });
@@ -79,7 +79,7 @@ export default async function BlogPage() {
 
               {/* Article list — minimal, divided rows */}
               <div className="grid grid-cols-1 md:grid-cols-2 gap-x-2xl">
-                {rest.map((article: any) => (
+                {rest.map((article: ArticleListItem) => (
                   <Link
                     key={article._id}
                     href={`/blog/${article.category}/${article.slug.current}`}
@@ -92,7 +92,7 @@ export default async function BlogPage() {
                       {article.title}
                     </h3>
                     <p className="text-xs text-gray-dark mb-sm">
-                      {new Date(article.publishedAt).toLocaleDateString()} · {article.readTime}
+                      {article.publishedAt ? new Date(article.publishedAt).toLocaleDateString() : null} · {article.readTime}
                     </p>
                     <p
                       className="text-sm text-gray-dark leading-relaxed"

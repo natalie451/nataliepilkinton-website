@@ -6,14 +6,17 @@ const allowAll = {
   disallow: "/api/",
 };
 
-/** Crawlers that should be named explicitly, in addition to the * rule. */
+/** Named crawlers, in addition to the * rule that already allows everyone else. */
 const namedBots = [
+  "Googlebot",
+  "Bingbot",
   "GPTBot",
   "OAI-SearchBot",
   "ChatGPT-User",
   "PerplexityBot",
   "ClaudeBot",
   "Google-Extended",
+  "Applebot",
   "Applebot-Extended",
 ];
 

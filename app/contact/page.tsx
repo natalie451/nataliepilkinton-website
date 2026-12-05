@@ -51,7 +51,7 @@ export default function ContactPage() {
               <h2>Contact Information</h2>
 
               <div className="mb-2xl">
-                <h4 className="mb-md text-lg">Office Location</h4>
+                <h3 className="mb-md font-serif text-lg font-semibold leading-snug text-ink">Office Location</h3>
                 <p className="mb-0">
                   {siteConfig.address.line1}
                   <br />
@@ -62,19 +62,19 @@ export default function ContactPage() {
               </div>
 
               <div className="mb-2xl">
-                <h4 className="mb-md text-lg">Phone and text</h4>
+                <h3 className="mb-md font-serif text-lg font-semibold leading-snug text-ink">Phone and text</h3>
                 <CallOrTextChoice variant="primary" size="small" />
               </div>
 
               <div className="mb-2xl">
-                <h4 className="mb-md text-lg">Email</h4>
+                <h3 className="mb-md font-serif text-lg font-semibold leading-snug text-ink">Email</h3>
                 <div className="mb-0">
                   <EmailAddress />
                 </div>
               </div>
 
               <div className="mb-2xl">
-                <h4 className="mb-md text-lg">Book a time</h4>
+                <h3 className="mb-md font-serif text-lg font-semibold leading-snug text-ink">Book a time</h3>
                 <p className="mb-sm">Pick a time on Natalie&rsquo;s calendar.</p>
                 <Button href={siteConfig.bookingUrl} external>
                   Book a time
@@ -82,7 +82,7 @@ export default function ContactPage() {
               </div>
 
               <div>
-                <h4 className="mb-md text-lg">Follow Us</h4>
+                <h3 className="mb-md font-serif text-lg font-semibold leading-snug text-ink">Follow Us</h3>
                 <div className="flex gap-md flex-wrap">
                   {socialLinks.map((link) => (
                     <Button key={link.label} href={link.href} external variant="secondary" size="small">

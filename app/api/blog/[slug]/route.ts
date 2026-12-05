@@ -20,7 +20,7 @@ export async function GET(
     const content = fs.readFileSync(path.join(blogContentDir, file), 'utf-8')
     const lines = content.split('\n')
     
-    const metadata: any = {}
+    const metadata: Record<string, string> = {}
     let bodyStartIndex = 0
     
     for (let i = 0; i < lines.length; i++) {

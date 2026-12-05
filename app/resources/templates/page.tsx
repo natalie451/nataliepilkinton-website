@@ -4,7 +4,7 @@ import { templates } from "@/lib/content/resources";
 import { buildMetadata } from "@/lib/seo/metadata";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Templates",
+  title: "Real Estate Client Templates",
   description: "Real estate templates and scripts for realtors, from Natalie Pilkinton.",
   path: "/resources/templates",
 });

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { BreadcrumbBar } from "@/components/layout/BreadcrumbBar";
 import { Hero } from "@/components/sections/Hero";
 import { Section } from "@/components/ui/Section";
@@ -11,7 +12,7 @@ import { marketUpdates } from "@/lib/content/market-updates";
 import { buildMetadata } from "@/lib/seo/metadata";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Market Updates",
+  title: "Houston Real Estate Market Updates",
   description: "Periodic Texas real estate market updates from Natalie Pilkinton.",
   path: "/market-updates",
 });
@@ -26,10 +27,13 @@ export default function MarketUpdatesPage() {
         <Container>
           {/* Latest Market Snapshot */}
           <div className="mb-16">
-            <img 
-              src="/market-updates/Natalie_Pilkinton_Houston_Market_Snapshot.png" 
-              alt="Houston Real Estate Market Snapshot Week 38 2026"
-              className="w-full rounded-lg shadow-lg"
+            <Image
+              src="/market-updates/Natalie_Pilkinton_Houston_Market_Snapshot.png"
+              alt="Houston real estate market snapshot for the week of September 15 to 21, 2026"
+              width={1254}
+              height={1254}
+              sizes="(min-width: 768px) 48rem, 100vw"
+              className="h-auto w-full rounded-lg shadow-lg"
             />
             <p className="text-sm text-gray-600 mt-3 text-center">Week 38, 2026 | 9/15/2026 - 9/21/2026</p>
           </div>

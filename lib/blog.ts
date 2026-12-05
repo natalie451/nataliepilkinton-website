@@ -22,7 +22,7 @@ export async function GET(
     const lines = content.split('\n')
     
     // Parse metadata
-    const metadata: any = {}
+    const metadata: Record<string, string> = {}
     let bodyStartIndex = 0
     
     for (let i = 0; i < lines.length; i++) {

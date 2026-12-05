@@ -8,7 +8,7 @@ import { buildMetadata } from "@/lib/seo/metadata";
 import { trainingModel, businessTools } from "@/lib/content/realtors";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Realtor Training",
+  title: "Spring TX Realtor Training",
   description: "Structured real estate agent training and business tools from Natalie Pilkinton and HomeRock Realty.",
   path: "/realtors/training",
 });

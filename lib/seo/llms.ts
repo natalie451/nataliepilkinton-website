@@ -85,6 +85,41 @@ const pages: { path: string; title: string; summary: string }[] = [
     title: "Blog",
     summary: "Articles for buyers, sellers, investors, and realtors.",
   },
+  {
+    path: "/market-updates",
+    title: "Market updates",
+    summary: "Periodic Texas real estate market notes from Natalie.",
+  },
+  {
+    path: "/resources",
+    title: "Resources",
+    summary: "Guides, calculators, checklists, downloads, and templates.",
+  },
+  {
+    path: "/webinar",
+    title: "Home buyer webinar",
+    summary: "Free live home buyer webinar, every 2nd and 4th Tuesday.",
+  },
+  {
+    path: "/vendor-sponsorship",
+    title: "Vendor sponsorship",
+    summary: "Sponsorship for Natalie's Spring and Woodlands investor meetup.",
+  },
+  {
+    path: "/investors/vendors",
+    title: "Investor vendors",
+    summary: "Investor-friendly vendors listed for the meetup community.",
+  },
+  {
+    path: "/buyers/first-time-buyers",
+    title: "First-time buyers",
+    summary: "First-time buyer guide for Texas and Houston.",
+  },
+  {
+    path: "/buyers/new-construction",
+    title: "New construction buyers",
+    summary: "How to buy a new construction home with your own agent.",
+  },
 ];
 
 function contactBlock() {

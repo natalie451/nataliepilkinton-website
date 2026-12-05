@@ -4,7 +4,7 @@ import { calculators } from "@/lib/content/resources";
 import { buildMetadata } from "@/lib/seo/metadata";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Calculators",
+  title: "Buyer and Seller Calculators",
   description: "Real estate calculators for buyers and investors, from Natalie Pilkinton.",
   path: "/resources/calculators",
 });

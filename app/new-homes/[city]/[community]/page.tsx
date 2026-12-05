@@ -49,11 +49,14 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   }
 
   const gallery = getCommunityGallery(community.slug);
+  const lead = `${community.name} new homes in ${city.name}, TX. ${community.developer}.`;
+  const withPrice = `${lead} ${community.priceNote}`.replace(/\s+/g, " ").trim();
   return buildMetadata({
     title: `${community.name} new homes in ${city.name}, TX`,
-    description: `${community.name} in ${city.name}: ${community.developer}. ${community.priceNote}`.slice(0, 180),
+    description: withPrice.length <= 160 ? withPrice : lead,
     path: `/new-homes/${city.slug}/${community.slug}`,
     image: gallery?.photos[0]?.src,
+    imageAlt: gallery?.photos[0]?.alt,
   });
 }
 

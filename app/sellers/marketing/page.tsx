@@ -3,7 +3,7 @@ import { PlaceholderPage } from "@/components/content/PlaceholderPage";
 import { buildMetadata } from "@/lib/seo/metadata";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Marketing Your Home",
+  title: "Marketing a Spring TX Home",
   description: "How Natalie Pilkinton markets a home for sale: photography, listing syndication, and social promotion.",
   path: "/sellers/marketing",
 });

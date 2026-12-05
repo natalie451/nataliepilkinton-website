@@ -4,7 +4,14 @@ import { incentivesAvailable } from "@/components/new-homes/BuilderPromotions";
 import { getCommunityGallery, publishedPriceLabel } from "@/lib/data/newHomePhotos";
 import type { NewHomeCommunity } from "@/lib/data/newHomes";
 
-export function CommunityPhotoCard({ community }: { community: NewHomeCommunity }) {
+export function CommunityPhotoCard({
+  community,
+  headingLevel = 3,
+}: {
+  community: NewHomeCommunity;
+  /** 4 when the card sits under a city h3. 3 when it sits under a page h2. */
+  headingLevel?: 3 | 4;
+}) {
   const photo = getCommunityGallery(community.slug)?.photos[0];
   const price = publishedPriceLabel(community.priceNote);
 
@@ -38,7 +45,13 @@ export function CommunityPhotoCard({ community }: { community: NewHomeCommunity 
         </div>
         <div className="flex flex-1 flex-col p-lg">
           <p className="mb-xs text-xs font-semibold uppercase tracking-[0.14em] text-blue">{community.developer}</p>
-          <h3 className="mb-sm mt-0 text-2xl transition-colors group-hover:text-blue">{community.name}</h3>
+          {headingLevel === 4 ? (
+            <h4 className="mb-sm mt-0 font-serif text-2xl font-semibold leading-[1.25] transition-colors group-hover:text-blue">
+              {community.name}
+            </h4>
+          ) : (
+            <h3 className="mb-sm mt-0 text-2xl transition-colors group-hover:text-blue">{community.name}</h3>
+          )}
           <p className="mb-0 line-clamp-3 text-gray-dark">{community.summary}</p>
         </div>
       </article>
