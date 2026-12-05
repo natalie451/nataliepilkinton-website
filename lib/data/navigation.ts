@@ -1,75 +1,130 @@
 export type NavChild = {
   label: string;
   href: string;
+  /** Shown once above the first link in this group. */
+  group?: string;
 };
 
 export type NavItem = {
   label: string;
   href: string;
   children?: NavChild[];
-  /** When true, the desktop menu does not add an "Overview" link to href. */
+  /** When true, the menu does not add an "Overview" link to href. */
   hideOverview?: boolean;
+  /** Open the desktop dropdown from the item's right edge. */
+  alignMenu?: "end";
 };
+
+const northHouston = "North Houston";
+const northwest = "Northwest";
+const westKaty = "West/Katy";
+const fortBend = "Southwest/Fort Bend";
+const southBrazoria = "South/Brazoria";
+const bayArea = "Bay Area/Galveston";
+const eastHouston = "East";
 
 export const primaryNav: NavItem[] = [
   {
-    label: "Buyers",
+    label: "Buy",
     href: "/buyers",
     children: [
+      { label: "Search Homes", href: "/listings" },
       { label: "First-Time Buyers", href: "/buyers/first-time-buyers" },
-      { label: "Credit", href: "/buyers/credit" },
       { label: "Financing", href: "/buyers/financing" },
-      { label: "New Construction", href: "/buyers/new-construction" },
-      { label: "New Homes by City", href: "/new-homes" },
-      { label: "Relocation", href: "/buyers/relocation" },
+      { label: "Credit", href: "/buyers/credit" },
       { label: "Home Buying Process", href: "/buyers/process" },
-      { label: "FAQ", href: "/buyers/faq" },
+      { label: "Buyer FAQ", href: "/buyers/faq" },
       { label: "Buyer Resources", href: "/buyers/resources" },
     ],
   },
   {
-    label: "Sellers",
+    label: "Sell",
     href: "/sellers",
     children: [
+      { label: "Home Value", href: "/sellers/home-value" },
       { label: "Selling Process", href: "/sellers/process" },
-      { label: "What's my home worth?", href: "/sellers/home-value" },
-      { label: "Pricing", href: "/sellers/pricing" },
       { label: "Marketing", href: "/sellers/marketing" },
+      { label: "Pricing", href: "/sellers/pricing" },
       { label: "Staging", href: "/sellers/staging" },
-      { label: "FAQ", href: "/sellers/faq" },
+      { label: "Seller FAQ", href: "/sellers/faq" },
     ],
   },
   {
-    label: "Investors",
+    label: "New Construction",
+    href: "/new-homes",
+    children: [
+      { label: "Buying Guide", href: "/buyers/new-construction" },
+      { label: "Conroe", href: "/new-homes/conroe", group: northHouston },
+      { label: "Montgomery", href: "/new-homes/montgomery", group: northHouston },
+      { label: "Willis", href: "/new-homes/willis", group: northHouston },
+      { label: "Spring", href: "/new-homes/spring", group: northHouston },
+      { label: "Huntsville", href: "/new-homes/huntsville", group: northHouston },
+      { label: "Porter", href: "/new-homes/porter", group: northHouston },
+      { label: "Splendora", href: "/new-homes/splendora", group: northHouston },
+      { label: "New Caney", href: "/new-homes/new-caney", group: northHouston },
+      { label: "Humble", href: "/new-homes/humble", group: northHouston },
+      { label: "Tomball", href: "/new-homes/tomball", group: northwest },
+      { label: "Cypress", href: "/new-homes/cypress", group: northwest },
+      { label: "Magnolia", href: "/new-homes/magnolia", group: northwest },
+      { label: "Waller", href: "/new-homes/waller", group: northwest },
+      { label: "Katy", href: "/new-homes/katy", group: westKaty },
+      { label: "Fulshear", href: "/new-homes/fulshear", group: westKaty },
+      { label: "Sugar Land", href: "/new-homes/sugar-land", group: fortBend },
+      { label: "Missouri City", href: "/new-homes/missouri-city", group: fortBend },
+      { label: "Richmond", href: "/new-homes/richmond", group: fortBend },
+      { label: "Manvel", href: "/new-homes/manvel", group: southBrazoria },
+      { label: "Pearland", href: "/new-homes/pearland", group: southBrazoria },
+      { label: "League City", href: "/new-homes/league-city", group: bayArea },
+      { label: "Texas City", href: "/new-homes/texas-city", group: bayArea },
+      { label: "Dickinson", href: "/new-homes/dickinson", group: bayArea },
+      { label: "Crosby", href: "/new-homes/crosby", group: eastHouston },
+      { label: "Dayton", href: "/new-homes/dayton", group: eastHouston },
+      { label: "Huffman", href: "/new-homes/huffman", group: eastHouston },
+      { label: "Mont Belvieu", href: "/new-homes/mont-belvieu", group: eastHouston },
+    ],
+  },
+  { label: "Relocation", href: "/buyers/relocation" },
+  {
+    label: "Invest",
     href: "/investors",
     children: [
-      { label: "Beginner Investing", href: "/investors/beginner" },
-      { label: "Passive Investing", href: "/investors/passive" },
+      { label: "First Rental", href: "/investors/beginner" },
       { label: "Multifamily", href: "/investors/multifamily" },
+      { label: "Passive Investing", href: "/investors/passive" },
       { label: "BRRRR", href: "/investors/brrrr" },
       { label: "Private Lending", href: "/investors/private-lending" },
       { label: "DSCR Loans", href: "/investors/dscr-loans-texas" },
       { label: "Case Studies", href: "/investors/case-studies" },
     ],
   },
-  { label: "Join My Team", href: "/join-my-team" },
-  { label: "Podcast", href: "/podcast" },
-  { label: "About", href: "/about" },
-  { label: "Contact", href: "/contact" },
   {
-    label: "More",
-    href: "/resources",
-    hideOverview: true,
+    label: "Join My Team",
+    href: "/join-my-team",
+    alignMenu: "end",
     children: [
-      { label: "Listings", href: "/listings" },
+      { label: "Realtor Academy", href: "/realtors" },
+      { label: "Join HomeRock", href: "/realtors/join" },
+      { label: "Agent Attraction", href: "/realtors/agent-attraction" },
+      { label: "Coaching", href: "/realtors/coaching" },
+      { label: "Training", href: "/realtors/training" },
+      { label: "Referral Agent", href: "/referral-agent" },
+    ],
+  },
+  {
+    label: "About",
+    href: "/about",
+    alignMenu: "end",
+    children: [
+      { label: "Reviews", href: "/#google-reviews" },
+      { label: "Podcast", href: "/podcast" },
+      { label: "Home Buyer Webinar", href: "/webinar" },
       { label: "Market Updates", href: "/market-updates" },
       { label: "Blog", href: "/blog" },
       { label: "Resources", href: "/resources" },
-      { label: "Realtors", href: "/realtors" },
-      { label: "Referral agent", href: "/referral-agent" },
-      { label: "Vendors", href: "/vendor-sponsorship" },
+      { label: "Vendor Sponsorship", href: "/vendor-sponsorship" },
     ],
   },
+  { label: "Contact", href: "/contact" },
 ];
 
 export const bookingCta: NavChild = { label: "Book a Call", href: "/booking" };
