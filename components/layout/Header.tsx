@@ -55,7 +55,7 @@ export function Header() {
     >
       <nav
         ref={navRef}
-        className="max-w-[80rem] mx-auto px-lg py-md flex justify-between items-center gap-md max-md:px-md max-sm:px-sm"
+        className="max-w-[80rem] mx-auto px-md py-md flex justify-between items-center gap-sm lg:px-sm lg:gap-xs xl:px-md xl:gap-md max-sm:px-sm"
       >
         <Link href="/" onClick={closeAll} className="shrink-0 inline-flex items-center gap-sm py-1" aria-label="Natalie Pilkinton home">
           <Image
@@ -72,6 +72,12 @@ export function Header() {
           </span>
         </Link>
 
+        {mobileOpen ? (
+          <div
+            aria-hidden
+            className="lg:hidden fixed top-[4.25rem] inset-x-0 z-[998] bg-white max-md:bottom-[calc(3.5rem+env(safe-area-inset-bottom))] md:bottom-0"
+          />
+        ) : null}
         <Navigation
           mobileOpen={mobileOpen}
           openSubmenu={openSubmenu}
@@ -79,7 +85,7 @@ export function Header() {
           onNavigate={closeAll}
         />
 
-        <div className="flex items-center gap-xs sm:gap-sm shrink-0">
+        <div className="flex items-center gap-xs xl:gap-sm shrink-0">
           <div className="hidden md:flex items-center">
             <CallOrTextChoice variant="primary" size="small" />
           </div>
