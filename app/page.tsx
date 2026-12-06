@@ -85,7 +85,7 @@ export default function HomePage() {
             <div className="absolute inset-0 bg-blue/88" />
             <div className="absolute inset-0 bg-gradient-to-r from-blue via-blue/90 to-blue/65" />
           </div>
-          <Container className="relative pt-lg pb-lg lg:pt-2xl lg:pb-0">
+          <Container className="relative pt-2 pb-lg lg:pt-2xl lg:pb-0">
             <div className="grid grid-cols-1 gap-md lg:grid-cols-[minmax(0,1.25fr)_minmax(15rem,22rem)] lg:items-center lg:gap-x-xl lg:gap-y-lg">
               <div className="lg:col-start-1 lg:row-start-1">
                 <p className="mb-sm text-xs font-semibold uppercase tracking-[0.16em] text-cream">
@@ -118,7 +118,7 @@ export default function HomePage() {
               </div>
 
               <div className="lg:col-span-2 lg:row-start-3">
-                <div className="relative left-1/2 w-screen -translate-x-1/2 bg-cream py-lg">
+                <div className="relative left-1/2 w-screen -translate-x-1/2 bg-cream py-md lg:py-lg">
                   <Container>
                     <ul className="m-0 grid list-none grid-cols-4 gap-xs p-0 sm:gap-md lg:gap-lg">
                       {homeStats.map((stat) => (
@@ -139,7 +139,7 @@ export default function HomePage() {
                 <p className="order-3 mb-0 text-xs font-semibold uppercase tracking-[0.14em] text-cream max-lg:pr-[7.75rem] lg:mb-md">
                   REALTOR® • INVESTOR • EDUCATOR
                 </p>
-                <div className="order-1 flex w-[calc(100%-8rem)] flex-col gap-1 max-lg:-mt-6 lg:mt-0 lg:w-auto lg:flex-row lg:flex-wrap lg:gap-sm">
+                <div className="order-1 flex w-[calc(100%-8rem)] flex-col gap-3 max-lg:mt-1 lg:mt-0 lg:w-auto lg:flex-row lg:flex-wrap lg:gap-sm">
                   <Button
                     href="/listings"
                     variant="on-blue"
