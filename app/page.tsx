@@ -76,8 +76,9 @@ export default function HomePage() {
           <div aria-hidden className="pointer-events-none absolute inset-0 overflow-hidden">
             <Image
               src={heroHomeImage.src}
-              alt=""
+              alt={heroHomeImage.alt}
               fill
+              preload
               quality={75}
               sizes="100vw"
               className="object-cover object-[center_30%]"

@@ -9,7 +9,7 @@ import { siteConfig } from "@/lib/data/navigation";
 import { buildMetadata } from "@/lib/seo/metadata";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Privacy Policy",
+  title: "Website Privacy Policy",
   description: "HomeRock Realty's privacy policy: what information we collect, how we use it, and your rights.",
   path: "/privacy-policy",
 });

@@ -3,15 +3,15 @@ import "./globals.css";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { MobileContactBar } from "@/components/cta/MobileContactBar";
-import { NatalieChat } from "@/components/chat/NatalieChat";
+import { DeferredNatalieChat } from "@/components/chat/DeferredNatalieChat";
 import { siteConfig } from "@/lib/data/navigation";
 import { jsonLdScriptProps, siteGraphSchema } from "@/lib/seo/schema";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.siteUrl),
   title: {
-    default: "Natalie Pilkinton, Spring TX REALTOR | Buyers, Sellers & Investors",
-    template: `%s | ${siteConfig.name} - ${siteConfig.brand}`,
+    default: "Spring TX REALTOR | Natalie Pilkinton | Buy, Sell, or Invest",
+    template: "%s | Natalie Pilkinton",
   },
   description:
     "Buy, sell, or invest in Spring, TX with REALTOR Natalie Pilkinton, HomeRock Realty. She serves Greater Houston north of I-10. Call or text (832) 981-5271.",
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: siteConfig.siteUrl,
     siteName: `${siteConfig.name} - ${siteConfig.brand}`,
-    title: "Natalie Pilkinton, Spring TX REALTOR | Buyers, Sellers & Investors",
+    title: "Spring TX REALTOR | Natalie Pilkinton | Buy, Sell, or Invest",
     description:
       "Buy, sell, or invest in Spring, TX with REALTOR Natalie Pilkinton. She serves Greater Houston, especially north of I-10 up to Huntsville.",
     images: [
@@ -39,8 +39,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Natalie Pilkinton, Houston REALTOR®",
-    description: "Expert real estate guidance for buyers, sellers & investors.",
+    title: "Spring TX REALTOR | Natalie Pilkinton | Buy, Sell, or Invest",
+    description:
+      "Buy, sell, or invest in Spring, TX with REALTOR Natalie Pilkinton, HomeRock Realty. She serves Greater Houston north of I-10. Call or text (832) 981-5271.",
     images: ["https://assets.cdn.filesafe.space/p6coQEMK9WucfxjPnduV/media/6a58be7f524a3ec4c61853f3.png"],
   },
   icons: {
@@ -80,7 +81,7 @@ export default function RootLayout({
         </main>
         <Footer />
         <MobileContactBar />
-        <NatalieChat />
+        <DeferredNatalieChat />
       </body>
     </html>
   );

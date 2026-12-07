@@ -9,7 +9,7 @@ import { buildMetadata } from "@/lib/seo/metadata";
 import { buyerFaq } from "@/lib/content/buyers";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Home Buyer FAQ",
+  title: "Spring TX Home Buyer FAQ",
   description: "Answers to the most common questions from home buyers, from Natalie Pilkinton's Home Buyer Masterclass.",
   path: "/buyers/faq",
 });

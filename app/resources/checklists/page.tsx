@@ -4,7 +4,7 @@ import { checklists } from "@/lib/content/resources";
 import { buildMetadata } from "@/lib/seo/metadata";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Checklists",
+  title: "Buyer and Seller Checklists",
   description: "Home buying and selling checklists from Natalie Pilkinton.",
   path: "/resources/checklists",
 });

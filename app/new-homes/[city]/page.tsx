@@ -37,13 +37,14 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   }
 
   const cover = communitiesForCity(city.slug).primary
-    .map((community) => getCommunityGallery(community.slug)?.photos[0]?.src)
+    .map((community) => getCommunityGallery(community.slug)?.photos[0])
     .find(Boolean);
   return buildMetadata({
     title: `New homes in ${city.name}, TX`,
     description: `New construction in ${city.name}, TX. ${city.headline}. Tour with Natalie before you register at a builder model.`,
     path: `/new-homes/${city.slug}`,
-    image: cover,
+    image: cover?.src,
+    imageAlt: cover?.alt,
   });
 }
 
@@ -117,6 +118,7 @@ export default async function NewHomeCityPage({ params }: { params: Promise<Para
       <Section>
         <Container>
           <p className="max-w-[46rem] text-gray-dark">{city.summary}</p>
+          <h2 className="sr-only">Communities in {city.name}</h2>
           <div className="mt-xl grid grid-cols-2 gap-lg max-md:grid-cols-1">
             {primary.map((community) => (
               <CommunityPhotoCard key={community.slug} community={community} />

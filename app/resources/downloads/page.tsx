@@ -4,7 +4,7 @@ import { downloads } from "@/lib/content/resources";
 import { buildMetadata } from "@/lib/seo/metadata";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Downloads",
+  title: "Free Buyer and Seller Downloads",
   description: "Downloadable real estate PDFs and worksheets from Natalie Pilkinton.",
   path: "/resources/downloads",
 });

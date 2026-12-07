@@ -17,7 +17,7 @@ export function Timeline({ steps }: { steps: TimelineStep[] }) {
             )}
           </div>
           <div>
-            <h4 className="font-semibold text-navy mb-md mt-0">{step.title}</h4>
+            <h3 className="font-serif text-2xl font-semibold leading-[1.25] text-navy mb-md mt-0">{step.title}</h3>
             <p className="mb-0">{step.description}</p>
           </div>
         </div>

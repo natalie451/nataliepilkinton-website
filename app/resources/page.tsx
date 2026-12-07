@@ -8,7 +8,7 @@ import { SearchBar } from "@/components/forms/SearchBar";
 import { buildMetadata } from "@/lib/seo/metadata";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Resources",
+  title: "Free Real Estate Resources",
   description: "Free guides, calculators, downloads, checklists, and templates for buyers, sellers, investors, and realtors.",
   path: "/resources",
 });

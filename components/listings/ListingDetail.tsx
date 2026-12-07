@@ -46,12 +46,14 @@ export function ListingDetail({ listing }: { listing: Listing }) {
                 )}
               </div>
 
-              <h1 className="mb-xs">{formatPrice(listing.price)}</h1>
-              <p className="text-lg text-gray-dark mb-lg">
+              <p className="mb-xs font-serif text-5xl font-semibold leading-[1.25] tracking-[-0.02em] text-ink">
+                {formatPrice(listing.price)}
+              </p>
+              <h1 className="mb-lg font-sans text-lg font-normal leading-normal tracking-normal text-gray-dark">
                 {listing.address.street}
                 {listing.address.unit ? `, ${listing.address.unit}` : ""}, {listing.address.city},{" "}
                 {listing.address.state} {listing.address.zip}
-              </p>
+              </h1>
 
               <div className="pb-lg border-b border-gray-light">
                 <PropertyFacts beds={listing.beds} baths={listing.baths} sqft={listing.sqft} size="lg" />
@@ -62,7 +64,7 @@ export function ListingDetail({ listing }: { listing: Listing }) {
                 full description — on desktop it becomes the sticky right rail. */}
             <div className="lg:col-start-2 lg:row-start-1 lg:row-span-2 lg:sticky lg:top-24">
               <div className="border border-gray-light rounded-xs p-lg">
-                <h3 className="mt-0 mb-md text-xl">Interested in This Home?</h3>
+                <h2 className="mt-0 mb-md font-serif text-xl font-semibold leading-snug text-ink">Interested in This Home?</h2>
                 <p className="text-sm mb-lg">
                   Schedule a private showing or ask Natalie a question about this property.
                 </p>

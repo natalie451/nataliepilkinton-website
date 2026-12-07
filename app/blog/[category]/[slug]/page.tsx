@@ -103,8 +103,9 @@ export default async function ArticlePage({ params }: { params: Params }) {
             <Image
               src={post.image}
               alt={post.title}
-              width={1200}
-              height={630}
+              width={post.imageWidth ?? 1200}
+              height={post.imageHeight ?? 630}
+              sizes="(min-width: 768px) 48rem, 100vw"
               className="max-w-[48rem] w-full h-auto rounded-lg mx-auto"
             />
           </Container>

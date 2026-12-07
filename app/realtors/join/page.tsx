@@ -8,7 +8,7 @@ import { buildMetadata } from "@/lib/seo/metadata";
 import { missionVision, commissionStructure, founders } from "@/lib/content/realtors";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Join HomeRock Realty",
+  title: "Join the HomeRock Realty Team",
   description: "Join HomeRock Realty as an individual agent or on a team. Mission, commission structure, and founders.",
   path: "/realtors/join",
 });

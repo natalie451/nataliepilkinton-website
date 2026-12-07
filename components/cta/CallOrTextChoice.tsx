@@ -28,10 +28,7 @@ export function CallOrTextChoice({ variant, size = "base", className, buttonClas
   const menuId = useId();
 
   useLayoutEffect(() => {
-    if (!open) {
-      setPlaced(false);
-      return;
-    }
+    if (!open) return;
     function place() {
       const button = buttonRef.current;
       const menu = menuRef.current;
@@ -93,7 +90,10 @@ export function CallOrTextChoice({ variant, size = "base", className, buttonClas
         aria-expanded={open}
         aria-haspopup="menu"
         aria-controls={menuId}
-        onClick={() => setOpen((value) => !value)}
+        onClick={() => {
+          setPlaced(false);
+          setOpen((value) => !value);
+        }}
         className={cn(buttonClass, buttonClassName ?? className)}
       >
         Call or text

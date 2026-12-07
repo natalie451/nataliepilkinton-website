@@ -92,9 +92,9 @@ export default async function MarketUpdatePage({ params }: { params: Promise<{ s
                         return (
                           <div key={sectionIdx}>
                             {section.heading && (
-                              <h3 className="text-2xl font-bold mt-2xl mb-md text-blue">
+                              <h2 className="font-serif text-2xl font-semibold leading-[1.25] mt-2xl mb-md text-blue">
                                 {section.heading}
-                              </h3>
+                              </h2>
                             )}
                             <div className="space-y-md">
                               {section.paragraphs.map((paragraph, paraIdx) => (
@@ -126,7 +126,7 @@ export default async function MarketUpdatePage({ params }: { params: Promise<{ s
                   <div className="w-24 h-24 rounded-full mb-md flex items-center justify-center text-4xl font-bold bg-cream text-blue">
                     NP
                   </div>
-                  <h3 className="text-lg font-bold mb-sm text-cream">Natalie Pilkinton</h3>
+                  <p className="font-serif text-lg font-semibold leading-snug mb-sm text-cream">Natalie Pilkinton</p>
                   <p className="text-sm text-cream mb-md font-semibold">REALTOR®</p>
                   <p className="text-xs text-cream mb-lg leading-relaxed">
                     Helping buyers, sellers, and investors across Greater Houston, especially north of I-10 up to Huntsville.
@@ -142,7 +142,7 @@ export default async function MarketUpdatePage({ params }: { params: Promise<{ s
 
               {otherUpdates.length > 0 && (
                 <div className="border border-gray-200 rounded-lg p-lg">
-                  <h4 className="font-bold mb-lg text-navy text-sm uppercase tracking-wide">More Market Updates</h4>
+                  <h2 className="font-serif font-semibold leading-snug mb-lg text-navy text-sm uppercase tracking-wide">More Market Updates</h2>
                   <div className="space-y-md">
                     {otherUpdates.map((item) => (
                       <Link
@@ -150,9 +150,9 @@ export default async function MarketUpdatePage({ params }: { params: Promise<{ s
                         href={`/market-updates/${item.slug}`}
                         className="block group pb-md border-b border-gray-100 last:border-b-0"
                       >
-                        <h5 className="font-semibold text-sm mb-xs group-hover:text-blue transition-colors line-clamp-2">
+                        <p className="font-serif font-semibold text-sm leading-snug mb-xs text-ink group-hover:text-blue transition-colors line-clamp-2">
                           {item.title}
-                        </h5>
+                        </p>
                         <p className="text-xs text-gray-600">{item.date}</p>
                       </Link>
                     ))}

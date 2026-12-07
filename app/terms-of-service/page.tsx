@@ -7,7 +7,7 @@ import { PlaceholderNotice } from "@/components/ui/PlaceholderNotice";
 import { buildMetadata } from "@/lib/seo/metadata";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Terms of Service",
+  title: "Website Terms of Service",
   description: "HomeRock Realty terms of service.",
   path: "/terms-of-service",
 });

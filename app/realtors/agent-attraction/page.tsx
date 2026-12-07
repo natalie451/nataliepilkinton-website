@@ -8,7 +8,7 @@ import { buildMetadata } from "@/lib/seo/metadata";
 import { dualLicensing } from "@/lib/content/realtors";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Agent Attraction",
+  title: "HomeRock Agent Attraction",
   description: "How HomeRock Realty's dual licensing and referral program helps agents grow, from Natalie Pilkinton.",
   path: "/realtors/agent-attraction",
 });

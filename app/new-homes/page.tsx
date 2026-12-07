@@ -43,9 +43,9 @@ export default function NewHomesPage() {
             <div key={item.community.slug} className="relative min-h-[40vh]">
               <Image
                 src={item.photo.src}
-                alt=""
+                alt={item.photo.alt}
                 fill
-                priority={item.community.slug === "bridgeland"}
+                preload={item.community.slug === "bridgeland"}
                 sizes="50vw"
                 className="object-cover"
               />
@@ -113,7 +113,7 @@ export default function NewHomesPage() {
                         </div>
                         <div className="grid grid-cols-3 gap-lg max-lg:grid-cols-2 max-sm:grid-cols-1">
                           {primary.map((community) => (
-                            <CommunityPhotoCard key={community.slug} community={community} />
+                            <CommunityPhotoCard key={community.slug} community={community} headingLevel={4} />
                           ))}
                         </div>
                       </div>
