@@ -2,6 +2,7 @@ import { formatCityList, serviceAreas, serviceRegion, siteConfig } from "@/lib/d
 import { joinTeamLlmsLine } from "@/lib/content/joinTeam";
 import { podcastShow } from "@/lib/data/podcast";
 import { newHomeCities, newHomeCommunities } from "@/lib/data/newHomes";
+import { relocationLlmsPages } from "@/lib/content/relocation";
 
 const pages: { path: string; title: string; summary: string }[] = [
   {
@@ -27,8 +28,9 @@ const pages: { path: string; title: string; summary: string }[] = [
   {
     path: "/buyers/relocation",
     title: "Relocation",
-    summary: "For buyers moving into Natalie's service area.",
+    summary: "Hub for people moving to north Houston, with city pages, corporate relocation, and a free guide.",
   },
+  ...relocationLlmsPages,
   {
     path: "/new-homes",
     title: "New homes",

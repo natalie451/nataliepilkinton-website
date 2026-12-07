@@ -1,96 +1,140 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Hero } from "@/components/sections/Hero";
-import { Section } from "@/components/ui/Section";
-import { Container } from "@/components/ui/Container";
 import { BreadcrumbBar } from "@/components/layout/BreadcrumbBar";
+import { RelocationGuideOffer } from "@/components/relocation/RelocationGuideOffer";
+import { RelocationHero } from "@/components/relocation/RelocationHero";
+import { NewHomesTrust } from "@/components/new-homes/NewHomesTrust";
 import { FAQ } from "@/components/sections/FAQ";
-import { ContactActions } from "@/components/cta/ContactActions";
+import { Timeline } from "@/components/sections/Timeline";
 import { EndCta } from "@/components/cta/EndCta";
-import { formatCityList, serviceAreas, serviceRegion, siteConfig } from "@/lib/data/navigation";
+import { Button } from "@/components/ui/Button";
+import { Container } from "@/components/ui/Container";
+import { Section } from "@/components/ui/Section";
+import {
+  hubPhoto,
+  relocationAudiences,
+  relocationCities,
+  relocationCorporatePath,
+  relocationGuidePath,
+  relocationHubFaqs,
+  relocationHubMeta,
+  relocationHubPath,
+  relocationSteps,
+} from "@/lib/content/relocation";
+import { serviceRegion, siteConfig } from "@/lib/data/navigation";
 import { buildMetadata } from "@/lib/seo/metadata";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Relocating to Spring and Greater Houston",
-  description:
-    "Moving to Spring, The Woodlands, Conroe, Tomball, Magnolia, Houston, or Huntsville? Natalie Pilkinton is a Spring, TX REALTOR with HomeRock Realty. Call or text (832) 981-5271.",
-  path: "/buyers/relocation",
+  title: relocationHubMeta.title,
+  description: relocationHubMeta.description,
+  path: relocationHubPath,
+  image: hubPhoto.src,
+  imageAlt: hubPhoto.alt,
 });
-
-const faqs = [
-  {
-    question: "Can Natalie help if I am moving to Spring or north Houston?",
-    answer: `Yes. She works with relocation buyers in ${serviceRegion}, including ${formatCityList(serviceAreas)}.`,
-  },
-  {
-    question: "Do I have to already be in Texas to start?",
-    answer: `No. Call or text ${siteConfig.phone}, email ${siteConfig.email}, or book a time, and tell her where you are moving from and your timing.`,
-  },
-  {
-    question: "What should I do first?",
-    answer:
-      "Contact Natalie, then use the buyer guides for financing, cash to close, and the buying process. She does not publish a required order beyond that conversation.",
-  },
-  {
-    question: "Can my current agent refer me?",
-    answer:
-      "Yes. Your agent can use the referral agent page to send you to Natalie. This site does not publish a standard outside-agent referral fee. The referring agent should contact Natalie before sending you.",
-  },
-];
 
 export default function RelocationPage() {
   return (
     <>
-      <BreadcrumbBar items={[{ name: "Home Buyers", path: "/buyers" }, { name: "Relocation", path: "/buyers/relocation" }]} />
-      <Hero
-        title="Relocating to Spring and Greater Houston"
-        subheading={`Natalie Pilkinton helps relocation buyers in ${serviceRegion}.`}
-        align="left"
+      <BreadcrumbBar items={[{ name: "Home Buyers", path: "/buyers" }, { name: "Relocation", path: relocationHubPath }]} />
+      <RelocationHero
+        eyebrow="North Houston relocation"
+        title="Moving to north Houston"
+        subheading={`Natalie Pilkinton helps people move to Spring, The Woodlands, Conroe, Tomball, Cypress, Katy, Magnolia, Montgomery, and the rest of ${serviceRegion}. Call or text Natalie at ${siteConfig.phone}.`}
+        photo={hubPhoto}
       >
-        <ContactActions tone="on-dark" />
-      </Hero>
+        <div className="mb-md flex flex-wrap gap-sm">
+          <Button href={siteConfig.phoneHref} variant="on-blue" size="small">
+            Call or text Natalie
+          </Button>
+          <Button href="#relocation-guide" variant="on-blue" size="small">
+            Free relocation guide
+          </Button>
+          <Button href={relocationCorporatePath} variant="on-blue" size="small">
+            Corporate relocation
+          </Button>
+        </div>
+      </RelocationHero>
 
       <Section>
-        <Container className="max-w-[48rem]">
-          <h2>What she can help with</h2>
-          <p className="text-base leading-relaxed text-gray-dark">
-            Relocation buyers are part of her published buyer work, along with first-time buyers and new construction
-            buyers. She is based in Spring with {siteConfig.brand} and serves {formatCityList(serviceAreas)}.
+        <Container>
+          <h2>Who she helps</h2>
+          <p className="max-w-[46rem] text-gray-dark">
+            Relocation is a core part of her buyer work. She is a REALTOR with {siteConfig.brand}, not a lender, and
+            she works with the lender you choose.
           </p>
-          <h2>Start here</h2>
-          <ul className="list-disc pl-lg">
-            <li className="mb-sm">
-              <Link href="/buyers" className="font-semibold text-navy underline underline-offset-2">
-                Buyer path
-              </Link>
-            </li>
-            <li className="mb-sm">
-              <Link href="/buyers/how-much-money-to-buy-a-house-houston" className="font-semibold text-navy underline underline-offset-2">
-                How much money you need
-              </Link>
-            </li>
-            <li className="mb-sm">
-              <Link href="/buyers/process" className="font-semibold text-navy underline underline-offset-2">
-                Home buying process
-              </Link>
-            </li>
-            <li className="mb-sm">
-              <Link href="/referral-agent" className="font-semibold text-navy underline underline-offset-2">
-                For the agent referring you
-              </Link>
-            </li>
-          </ul>
+          <div className="grid grid-cols-3 max-lg:grid-cols-2 max-sm:grid-cols-1 gap-lg">
+            {relocationAudiences.map((audience) => (
+              <article key={audience.title} className="rounded-xs border border-gray-light bg-white p-lg">
+                <h3 className="mt-0 text-navy">{audience.title}</h3>
+                <p className="mb-0 text-gray-dark">{audience.body}</p>
+              </article>
+            ))}
+          </div>
         </Container>
       </Section>
 
       <Section tone="light">
         <Container className="max-w-[48rem]">
-          <h2>Relocation questions</h2>
-          <FAQ items={faqs} />
+          <h2>How her relocation process works</h2>
+          <p className="text-gray-dark">
+            The order can change with your dates. These are the steps she uses with people who are not here yet, and
+            with people who just arrived.
+          </p>
+          <Timeline steps={relocationSteps} />
         </Container>
       </Section>
 
-      <EndCta audience="buyer" />
+      <Section>
+        <Container>
+          <h2>City pages</h2>
+          <p className="max-w-[46rem] text-gray-dark">
+            Start with the city you are considering. Each page has commute notes, lifestyle notes from this site,
+            school district names, and a link to new construction.
+          </p>
+          <div className="grid grid-cols-4 max-lg:grid-cols-2 max-sm:grid-cols-1 gap-md">
+            {relocationCities.map((city) => (
+              <Link
+                key={city.slug}
+                href={city.path}
+                className="block rounded-xs border border-gray-light bg-white p-lg font-semibold text-navy hover:border-blue"
+              >
+                Moving to {city.name}
+              </Link>
+            ))}
+          </div>
+          <div className="mt-xl rounded-xs border border-gray-light bg-cream p-lg">
+            <h3 className="mt-0">Corporate relocation</h3>
+            <p className="text-gray-dark">
+              Transferees, HR contacts, and relocation managers can start here. This site does not claim a partnership
+              with any employer.
+            </p>
+            <Button href={relocationCorporatePath}>Corporate relocation</Button>
+          </div>
+        </Container>
+      </Section>
+
+      <RelocationGuideOffer sourcePath={relocationHubPath} />
+
+      <NewHomesTrust />
+
+      <Section>
+        <Container className="max-w-[48rem]">
+          <h2>Relocation questions</h2>
+          <FAQ items={relocationHubFaqs} />
+          <p className="mt-lg">
+            <Link href={relocationGuidePath} className="font-semibold text-blue underline underline-offset-2">
+              Read what the free guide includes
+            </Link>
+          </p>
+        </Container>
+      </Section>
+
+      <EndCta
+        audience="buyer"
+        title="Ready to plan the move?"
+        description={`Call or text Natalie at ${siteConfig.phone}. She works with relocation buyers across ${serviceRegion}.`}
+        label="Book a call"
+      />
     </>
   );
 }

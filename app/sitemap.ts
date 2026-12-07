@@ -8,6 +8,7 @@ import { getPodcastEpisodeIndex } from "@/lib/content/podcastEpisodes";
 import { isPlaceholderPath } from "@/lib/seo/placeholders";
 import { newHomePaths, newHomesContentDate } from "@/lib/data/newHomes";
 import { joinTeamContentDate } from "@/lib/content/joinTeam";
+import { relocationPublicPaths } from "@/lib/content/relocation";
 
 const staticPaths = [
   "/",
@@ -26,6 +27,7 @@ const staticPaths = [
   "/buyers/financing",
   "/buyers/new-construction",
   "/buyers/relocation",
+  ...relocationPublicPaths,
   "/buyers/process",
   "/buyers/faq",
   "/buyers/resources",

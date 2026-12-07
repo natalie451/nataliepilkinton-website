@@ -55,7 +55,7 @@ export function Header() {
     >
       <nav
         ref={navRef}
-        className="max-w-[80rem] mx-auto px-md py-md flex justify-between items-center gap-sm lg:px-sm lg:gap-xs xl:px-md xl:gap-md max-sm:px-sm"
+        className="max-w-[80rem] mx-auto px-md py-md flex justify-between items-center gap-sm lg:px-3 lg:gap-1 xl:px-4 xl:gap-2 2xl:px-md 2xl:gap-md max-sm:px-sm"
       >
         <Link href="/" onClick={closeAll} className="shrink-0 inline-flex items-center gap-sm py-1" aria-label="Natalie Pilkinton home">
           <Image
@@ -63,10 +63,10 @@ export function Header() {
             alt={siteConfig.logoAlt}
             width={160}
             height={160}
-            className="h-10 w-10 max-md:h-8 max-md:w-8"
+            className="h-10 w-10 max-md:h-8 max-md:w-8 lg:h-9 lg:w-9 2xl:h-10 2xl:w-10"
             priority
           />
-          <span className="flex flex-col leading-tight">
+          <span className="flex flex-col leading-tight lg:hidden xl:flex">
             <span className="text-sm font-semibold text-navy">Natalie Pilkinton</span>
             <span className="hidden sm:block text-xs text-gray-dark">Spring, TX REALTOR</span>
           </span>
@@ -85,16 +85,20 @@ export function Header() {
           onNavigate={closeAll}
         />
 
-        <div className="flex items-center gap-xs xl:gap-sm shrink-0">
+        <div className="flex items-center gap-1 xl:gap-2 shrink-0">
           <div className="hidden md:flex items-center">
-            <CallOrTextChoice variant="primary" size="small" />
+            <CallOrTextChoice
+              variant="primary"
+              size="small"
+              buttonClassName="whitespace-nowrap lg:px-2 xl:px-3"
+            />
           </div>
           <Button
             href={siteConfig.bookingUrl}
             external
             variant="primary"
             size="small"
-            className="whitespace-nowrap max-sm:px-sm"
+            className="whitespace-nowrap max-sm:px-sm lg:px-2 xl:px-3"
           >
             Book a call
           </Button>

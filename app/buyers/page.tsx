@@ -28,7 +28,7 @@ const guides = [
   { title: "Closing Costs in Texas", description: "What you'll pay, who pays the title policy, how to lower it.", href: "/buyers/closing-costs-texas" },
   { title: "Buying New Construction", description: "Builders, incentives and why you need your own Realtor.", href: "/buyers/new-construction" },
   { title: "New Homes by City", description: "Conroe, Cypress, Spring, Porter, and six more north Houston cities.", href: "/new-homes" },
-  { title: "Relocating Here", description: "Moving into Spring or Greater Houston.", href: "/buyers/relocation" },
+  { title: "Relocating Here", description: "City guides, corporate moves, and a free relocation guide.", href: "/buyers/relocation" },
 ];
 
 const resources = [
