@@ -2,7 +2,7 @@
  * Current builder promotions, keyed by community slug.
  * Update this file weekly. Pages read it and do not hard-code offers.
  * Only include language printed on that community's or builder's official page.
- * Last checked: November 9, 2026.
+ * Last checked: December 7, 2026.
  */
 
 export type BuilderPromo = {
@@ -15,7 +15,7 @@ export type BuilderPromo = {
   sourceUrl: string;
 };
 
-export const promoLastChecked = "November 9, 2026";
+export const promoLastChecked = "December 7, 2026";
 
 /** Communities checked on a later date than promoLastChecked. */
 const promoLastCheckedByCommunity: Record<string, string> = {};
@@ -42,13 +42,6 @@ export const builderPromotions: Record<string, BuilderPromo[]> = {
       sourceLabel: "ARTAVIA David Weekley employee pricing flyer",
       sourceUrl:
         "https://artaviatx.com/wp-content/uploads/2026/06/HOU-26-005526-Employee-Pricing-promo-Holiday-Edition_Flyer-12.31.26.pdf",
-    },
-    {
-      builder: "David Weekley Homes",
-      text: "Half A Century of Home Sweet Home on 45-foot, 50-foot, and 65-foot lots. The ARTAVIA savings page titles this offer Save up to $25,000. The linked flyer says buyers who purchase between August 21, 2026 and December 31, 2026 and finance with Grace Home Lending receive $20,000 in financing incentives, plus up to an additional $5,000 toward closing and financing costs, for total savings of up to $25,000. The flyer says a buyer is not required to use Grace Home Lending to purchase the home.",
-      expires: "December 31, 2026",
-      sourceLabel: "ARTAVIA David Weekley 50th anniversary flyer",
-      sourceUrl: "https://artaviatx.com/wp-content/uploads/2026/09/DWH-HOU-26-005257-50th-Anniversary_Flyer_HIGH1.pdf",
     },
     {
       builder: "Highland Homes",
@@ -97,6 +90,12 @@ export const builderPromotions: Record<string, BuilderPromo[]> = {
       sourceLabel: "ARTAVIA Ravenna holiday flyer",
       sourceUrl: "https://artaviatx.com/wp-content/uploads/2026/06/Seeing-is-Believing-2026.pdf",
     },
+    {
+      builder: "Jamestown Estate Homes",
+      text: "Year End Sales Event, Adjusted Pricing, on 80-foot lots. The ARTAVIA savings page does not print a dollar amount or an end date.",
+      sourceLabel: "ARTAVIA builder savings",
+      sourceUrl: "https://artaviatx.com/available-homes/builder-savings/",
+    },
   ],
   "grand-central-park": [
     {
@@ -113,13 +112,7 @@ export const builderPromotions: Record<string, BuilderPromo[]> = {
     },
     {
       builder: "Drees Custom Homes",
-      text: "Spice Up Your Home and Save your Way: up to $50,000 when you purchase a Drees quick move-in or build-to-order home.",
-      sourceLabel: "Grand Central Park builder incentives",
-      sourceUrl: "https://www.grandcentralparktx.com/builder-incentives",
-    },
-    {
-      builder: "Drees Custom Homes",
-      text: "Spice Up Your Home Sales Event: qualified buyers can take advantage of a great rate on a 2-1 buydown option when financing a quick move-in home with First Equity Mortgage. The page does not print the rate.",
+      text: "Unwrap Holiday Savings with low rates starting at 4.25% (7.348% APR) in the first year. The Grand Central Park incentives page does not print an end date.",
       sourceLabel: "Grand Central Park builder incentives",
       sourceUrl: "https://www.grandcentralparktx.com/builder-incentives",
     },
@@ -143,8 +136,8 @@ export const builderPromotions: Record<string, BuilderPromo[]> = {
       sourceUrl: "https://www.grandcentralparktx.com/builder-incentives",
     },
     {
-      builder: "Perry Homes",
-      text: "Holiday Home Tour. Visit a Perry model home, tour an available inventory home, and be entered to win a $3,000 Holiday Shopping Spree.",
+      builder: "Jamestown Estate Homes",
+      text: "Year End Sales Event with adjusted pricing on move-in ready homes. The page does not print a dollar amount or an end date.",
       sourceLabel: "Grand Central Park builder incentives",
       sourceUrl: "https://www.grandcentralparktx.com/builder-incentives",
     },
@@ -200,30 +193,17 @@ export const builderPromotions: Record<string, BuilderPromo[]> = {
     },
     {
       builder: "Toll Brothers",
-      text: "5.49% (5.76% APR) 30-year fixed. Limited time only on select homes. No end date is printed on the community page.",
-      sourceLabel: "Toll Brothers, Woodson's Reserve",
-      sourceUrl: "https://www.tollbrothers.com/luxury-homes-for-sale/Texas/Woodson's-Reserve",
+      text: "Lock Your Rate While Your Home Is Built. 5.99% (6.28% APR) with a no-cost extended rate lock, with as little as 10% down. The rate stays the same from the day you lock through closing. The offer page says it is valid for new buyers who sign an Agreement of Sale on select homes on or after 12/4/26 and close by 8/13/27. FHA and VA loans are not eligible. The example uses a $555,556 sales price, a $500,000 loan, and a 740 credit score.",
+      expires: "Sign on or after 12/4/26. Close by 8/13/27.",
+      sourceLabel: "Toll Brothers rate lock, Woodson's Reserve",
+      sourceUrl: "https://www.tollbrothers.com/luxury-homes-for-sale/Texas/Woodson's-Reserve/event/5.99",
     },
   ],
   bridgeland: [
     {
-      builder: "Howard Hughes Communities",
-      text: "$5,000 incentive on new homes for buyers who sign a contract from October 1 to November 30, 2026. Funds may be used toward the price of the home, design center upgrades, or closing costs. The purchase must close by March 31, 2027. Not available for homes in Del Webb Bridgeland. The developer says this can be stacked with participating builder incentives.",
-      expires: "Contract by November 30, 2026. Close by March 31, 2027.",
-      sourceLabel: "Bridgeland $5,000 offer",
-      sourceUrl: "https://www.bridgeland.com/buy-a-new-home-and-receive-5000/",
-    },
-    {
       builder: "Beazer Homes",
       text: "National sales event through 12/31/26. The Bridgeland incentives page does not print the dollar amount.",
       expires: "12/31/26",
-      sourceLabel: "Bridgeland builder incentives",
-      sourceUrl: "https://www.bridgeland.com/homes/builder-incentives/",
-    },
-    {
-      builder: "Perry Homes",
-      text: "Holiday Home Tour. Visit a model home in any Houston community, tour an available inventory home, and be entered to win a $3,000 holiday shopping spree through 12/6/26.",
-      expires: "12/6/26",
       sourceLabel: "Bridgeland builder incentives",
       sourceUrl: "https://www.bridgeland.com/homes/builder-incentives/",
     },
@@ -236,8 +216,8 @@ export const builderPromotions: Record<string, BuilderPromo[]> = {
     },
     {
       builder: "DRB Homes",
-      text: "Up to $30,000 on select quick move-in homes through 11/30/26.",
-      expires: "11/30/26",
+      text: "Up to $30,000 on select quick move-in homes through 12/31/26.",
+      expires: "12/31/26",
       sourceLabel: "Bridgeland builder incentives",
       sourceUrl: "https://www.bridgeland.com/homes/builder-incentives/",
     },
@@ -277,23 +257,23 @@ export const builderPromotions: Record<string, BuilderPromo[]> = {
       sourceUrl: "https://www.bridgeland.com/homes/builder-incentives/",
     },
     {
-      builder: "Newmark Homes",
-      text: "Signature Series. Up to $95,000 in flex spending on to-be-built homes through 11/30/26.",
-      expires: "11/30/26",
+      builder: "Partners in Building",
+      text: "Year End Sales Event. $30,000 Design Center incentive on to-be-built custom homes through 12/31/26.",
+      expires: "12/31/26",
       sourceLabel: "Bridgeland builder incentives",
       sourceUrl: "https://www.bridgeland.com/homes/builder-incentives/",
     },
     {
-      builder: "Newmark Homes",
-      text: "Portrait Series. Up to $50,000 in flex spending and The Newmark Store on to-be-built homes through 11/30/26.",
-      expires: "11/30/26",
+      builder: "David Weekley Homes",
+      text: "New Employee Pricing. 7% of the base price, up to $40,000, in flex dollars through 12/31/26.",
+      expires: "12/31/26",
       sourceLabel: "Bridgeland builder incentives",
       sourceUrl: "https://www.bridgeland.com/homes/builder-incentives/",
     },
     {
-      builder: "Newmark Homes",
-      text: "Artisan Series. Up to $50,000 in flex spending and The Newmark Store on to-be-built homes through 11/30/26.",
-      expires: "11/30/26",
+      builder: "Del Webb",
+      text: "Bundle Up and Save. Save up to $50,000 through 12/31/26. The page prints an asterisk and does not explain it.",
+      expires: "12/31/26",
       sourceLabel: "Bridgeland builder incentives",
       sourceUrl: "https://www.bridgeland.com/homes/builder-incentives/",
     },
@@ -304,13 +284,6 @@ export const builderPromotions: Record<string, BuilderPromo[]> = {
       sourceLabel: "Century Communities Hometown Heroes",
       sourceUrl:
         "https://www.centurycommunities.com/promos/century-communities/texas/houston-metro/hometown-heroes-houston/",
-    },
-    {
-      builder: "Century Communities",
-      text: "Tour for a chance to win $10,000 from Wayfair. The official rules say one $10,000 Wayfair gift card will be given away by a random drawing. To be entered, tour a Century Communities or Century Complete home on or between November 4, 2026 and November 30, 2026. No purchase is necessary. The card is for Wayfair merchandise only.",
-      expires: "Tour by November 30, 2026",
-      sourceLabel: "Century Communities Wayfair tour drawing",
-      sourceUrl: "https://www.centurycommunities.com/promos/national/2026-wayfair-black-friday-10k/",
     },
   ],
   "towne-lake": [],
@@ -345,14 +318,6 @@ export const builderPromotions: Record<string, BuilderPromo[]> = {
       sourceLabel: "Century Communities Hometown Heroes",
       sourceUrl: "https://www.centurycommunities.com/promos/century-communities/texas/houston-metro/hometown-heroes-houston/?communityLinkID=1073745935",
     },
-    {
-      builder: "Century Communities",
-      text: "Tour for a chance to win $10,000 from Wayfair. The Sunterra Lakes page links to this drawing. The official rules say one $10,000 Wayfair gift card will be given away by a random drawing. To be entered, tour a Century Communities or Century Complete home on or between November 4, 2026 and November 30, 2026. No purchase is necessary. The card is for Wayfair merchandise only.",
-      expires: "Tour by November 30, 2026",
-      sourceLabel: "Century Communities Wayfair tour drawing",
-      sourceUrl:
-        "https://www.centurycommunities.com/promos/national/2026-wayfair-black-friday-10k/?communityLinkID=1073745935",
-    },
   ],
   "the-highlands": [
     {
@@ -362,15 +327,15 @@ export const builderPromotions: Record<string, BuilderPromo[]> = {
       sourceUrl: "https://thehighlands.com/home-builder-incentives/",
     },
     {
-      builder: "David Weekley Homes",
-      text: "Purchase a select home in the Houston area between October 19 and December 31, 2026 and receive 7% of the base price in flex dollars, up to $40,000, toward a home discount, Design Studio selections, flex options, or financing incentives.",
+      builder: "Caldwell Homes",
+      text: "Contract on one of the first 10 qualifying to-be-built homes between December 1 and December 31, 2026 and save up to 12% off the purchase price, excluding lot premiums, plus a 1% lower interest rate in year one when you finance with the preferred lender.",
       expires: "December 31, 2026",
       sourceLabel: "The Highlands builder incentives",
       sourceUrl: "https://thehighlands.com/home-builder-incentives/",
     },
     {
       builder: "David Weekley Homes",
-      text: "Same October 19 to December 31, 2026 flex-dollar offer, with financing incentives of up to $20,000 when the loan is from Grace Home Lending.",
+      text: "Purchase a select home in the Houston area between October 19 and December 31, 2026 and receive 7% of the base price in flex dollars, up to $40,000, toward a home discount, Design Studio selections, flex options, or financing incentives of up to $20,000 with a home loan from Grace Home Lending.",
       expires: "December 31, 2026",
       sourceLabel: "The Highlands builder incentives",
       sourceUrl: "https://thehighlands.com/home-builder-incentives/",
@@ -384,8 +349,8 @@ export const builderPromotions: Record<string, BuilderPromo[]> = {
     },
     {
       builder: "Drees Homes",
-      text: "Sign a purchase agreement on a quick move-in or build-to-order home between October 1 and November 22, 2026 and save up to $50,000 toward Design Center upgrades, a lower price, or financing incentives, plus up to $10,000 toward closing costs. Quick move-in homes must close by December 22.",
-      expires: "Sign by November 22, 2026. Quick move-in close by December 22, 2026.",
+      text: "Sign a firm purchase agreement on a select quick move-in home in the Houston area between November 23 and December 31, 2026 and close by January 31, 2027 for a 3-2-1 buydown when financing with First Equity Mortgage. Rates start at 4.25% (7.348% APR) in year one, 5.25% in year two, and 6.25% in year three, then the locked-in rate for years 4 through 30.",
+      expires: "Sign by December 31, 2026. Close by January 31, 2027.",
       sourceLabel: "The Highlands builder incentives",
       sourceUrl: "https://thehighlands.com/home-builder-incentives/",
     },
@@ -405,13 +370,6 @@ export const builderPromotions: Record<string, BuilderPromo[]> = {
       builder: "Perry Homes",
       text: "Close on your new home by December 31, 2026, and take advantage of up to $55,000 in flex cash along with a 4.99% interest rate (5.178% APR) on a 30-year fixed-rate loan, subject to credit approval, through Parkstone Mortgage or Crestmark Mortgage.",
       expires: "December 31, 2026",
-      sourceLabel: "The Highlands builder incentives",
-      sourceUrl: "https://thehighlands.com/home-builder-incentives/",
-    },
-    {
-      builder: "Drees Homes",
-      text: "Sign a purchase agreement on a quick move-in home between October 1 and November 22, 2026 and close by December 22 to use a 2-1 buydown starting at 4.625% (6.713% APR) in year one, 5.625% in year two, and 6.625% for years 3 through 30.",
-      expires: "Sign by November 22, 2026. Close by December 22, 2026.",
       sourceLabel: "The Highlands builder incentives",
       sourceUrl: "https://thehighlands.com/home-builder-incentives/",
     },
@@ -448,7 +406,7 @@ export const builderPromotions: Record<string, BuilderPromo[]> = {
     },
     {
       builder: "D.R. Horton",
-      text: "Limited time opportunity: 5.50% rate available on certain homes. The page says the offer is subject to terms and conditions and does not print an end date.",
+      text: "Limited time opportunity: 5.50% (6.022% APR) conventional 30-year fixed-rate mortgage on certain homes. The page says the offer is subject to terms and conditions and does not print an end date. The example uses a $315,990 sales price.",
       sourceLabel: "D.R. Horton, Harrington Trails at The Canopies",
       sourceUrl: "https://www.drhorton.com/texas/houston/new-caney/harrington-trails-at-the-canopies",
     },
@@ -457,19 +415,7 @@ export const builderPromotions: Record<string, BuilderPromo[]> = {
   "pinewood-trails": [
     {
       builder: "LGI Homes",
-      text: "The Pinewood Trails page says the Make Your Move National Sales Event is happening now, with interest rates as low as 4.99% (5.864% APR). The linked event page says buyers can save up to $50,000 on select homes toward interest rate incentives, builder-paid closing costs, and included upgrades. The same page says, Closing costs? We've got you covered. Ask your New Home Consultant for details. No end date is printed.",
-      sourceLabel: "LGI Homes Make Your Move",
-      sourceUrl: "https://www.lgihomes.com/make-your-move",
-    },
-    {
-      builder: "LGI Homes",
       text: "The Pinewood Trails community features list includes builder-paid closing costs. The page does not print the dollar amount.",
-      sourceLabel: "LGI Homes, Pinewood Trails",
-      sourceUrl: "https://www.lgihomes.com/texas/houston/pinewood-trails",
-    },
-    {
-      builder: "LGI Homes",
-      text: "3.99% interest rate. For a limited time, an interest rate as low as 3.99% (5.566 APR) exclusively in Houston area communities. The Pinewood Trails page prints the APR without a percent sign and does not print an end date. The button links to the Make Your Move page.",
       sourceLabel: "LGI Homes, Pinewood Trails",
       sourceUrl: "https://www.lgihomes.com/texas/houston/pinewood-trails",
     },
@@ -478,8 +424,8 @@ export const builderPromotions: Record<string, BuilderPromo[]> = {
   "massey-oaks": [
     {
       builder: "Meritage Homes",
-      text: "National Sales Event, November 2-15. 3.5% introductory rate (6.266% APR) plus $10,000 toward closing costs. The page does not print the year.",
-      expires: "November 15",
+      text: "Unwrap Big Holiday Savings. Now through December 15, savings up to $88,000, a monthly payment as low as $1,823, plus up to $15,000 in closing costs on eligible homes. The community page does not print the year on December 15. The Meritage national disclaimer page still prints the November 2 to November 15, 2026 rate event and does not print these December terms.",
+      expires: "December 15",
       sourceLabel: "Meritage, Massey Oaks Village",
       sourceUrl: "https://www.meritagehomes.com/state/tx/houston/massey-oaks-village",
     },
@@ -491,27 +437,8 @@ export const builderPromotions: Record<string, BuilderPromo[]> = {
       sourceLabel: "LGI Homes, Canterra Creek",
       sourceUrl: "https://www.lgihomes.com/texas/houston/canterra-creek",
     },
-    {
-      builder: "LGI Homes",
-      text: "3.99% interest rate. For a limited time, an interest rate as low as 3.99% (5.566 APR) exclusively in Houston area communities. The Canterra Creek page prints the APR without a percent sign and does not print an end date. The button links to the Make Your Move page.",
-      sourceLabel: "LGI Homes, Canterra Creek",
-      sourceUrl: "https://www.lgihomes.com/texas/houston/canterra-creek",
-    },
   ],
   colton: [
-    {
-      builder: "Beazer Homes",
-      text: "National Sales Event on the Beazer COLTON page. Rates as low as 2.99% (5.959% APR) through November 30, when financing through Jet HomeLoans. The page does not print the year on that date.",
-      sourceLabel: "Beazer Homes at COLTON",
-      sourceUrl: "https://www.beazer.com/houston-TX/todd-mission/colton",
-    },
-    {
-      builder: "Beazer Homes",
-      text: "The flyer linked from the COLTON incentives page shows an FHA 2/1 buydown example on a $400,000 purchase price: 2.99% in year 1, 3.99% in year 2, and 4.99% in years 3 to 30, each at 5.959% APR. It says the offer is for select homesites on loans closed on or before December 31, 2026, and that the incentive requires financing with Jet HomeLoans.",
-      expires: "Close by December 31, 2026",
-      sourceLabel: "COLTON Beazer sales event flyer",
-      sourceUrl: "https://coltontx.com/wp-content/uploads/2026/11/National-Sales-Event-with-Interest-Rate-offer.pdf",
-    },
     {
       builder: "Coventry Homes",
       text: "Hometown Heroes. $2,000 in options for currently serving or retired U.S. military, and for currently active firefighters, nurses, teachers, doctors, EMTs, and police officers, on a new Coventry home in the Houston area. Original contract dates run from January 1, 2026 through December 31, 2026. The flyer says this cannot be combined with the Homeowner Loyalty promotion.",
@@ -535,10 +462,10 @@ export const builderPromotions: Record<string, BuilderPromo[]> = {
     },
     {
       builder: "Drees Homes",
-      text: "2-1 buydown on a quick move-in home financed with First Equity Mortgage. The flyer prints year 1 at 4.625% (6.713% APR), year 2 at 5.625% (6.713% APR), and years 3 to 30 at 6.625% (6.713% APR). Purchase agreements accepted October 1 through November 22, 2026, and close by December 22, 2026. The example uses a $700,000 sales price.",
-      expires: "Sign by November 22, 2026. Close by December 22, 2026.",
-      sourceLabel: "COLTON Drees November flyer",
-      sourceUrl: "https://coltontx.com/wp-content/uploads/2026/11/NOV-Drees-Ad.pdf",
+      text: "Low holiday rates starting at 4.25% (7.348% APR) in the first year on 70-foot homes. The linked flyer is a 3-2-1 buydown with First Equity Mortgage: 4.25% in year 1, 5.25% in year 2, 6.25% in year 3, and 7.25% for the remaining 27 years, each at 7.348% APR. Purchase agreements must be accepted November 23 through December 31, 2026, and the home must close by January 31, 2027. The example uses a $700,000 sales price, a 760 credit score, and 20% down. A buyer is not required to use First Equity to purchase the home, and must use First Equity to take the incentive.",
+      expires: "Sign by December 31, 2026. Close by January 31, 2027.",
+      sourceLabel: "COLTON Drees holiday flyer",
+      sourceUrl: "https://coltontx.com/wp-content/uploads/2026/12/27-1296-101_2026_Holiday_Home_Sale_Flyers_HOU-1.pdf",
     },
     {
       builder: "Highland Homes",
@@ -580,21 +507,14 @@ export const builderPromotions: Record<string, BuilderPromo[]> = {
       text: "Year End Sales Event. Up to $55,000 in flex cash and a 4.99% interest rate (5.898% APR) on a 7-year ARM. The flyer says the home must close by December 31, 2026.",
       expires: "December 31, 2026",
       sourceLabel: "COLTON Perry Year End flyer",
-      sourceUrl: "https://coltontx.com/wp-content/uploads/2026/10/PH_YearEndSalesEvent_2026_Flyer_505600_HOU-10.14-scaled.jpg",
-    },
-    {
-      builder: "Perry Homes",
-      text: "Holiday Home Tour. Visit a Perry model home in any Houston community, tour an available inventory home, and be entered to win a $3,000 holiday shopping spree. The COLTON event runs from Sunday, November 1 through Sunday, December 6. Model hours on the event page are Monday through Saturday, 10am to 6pm, and Sunday, 12pm to 6pm.",
-      expires: "December 6, 2026",
-      sourceLabel: "COLTON Perry Holiday Home Tour",
-      sourceUrl: "https://coltontx.com/event/perry-homes-holiday-home-tour/",
+      sourceUrl: "https://coltontx.com/wp-content/uploads/2026/12/PH_YearEndSalesEvent_2026_Flyer_325150_HOU_Green.pdf",
     },
     {
       builder: "Westin Homes",
-      text: "Up to $75,000 in incentives on select move-in-ready inventory homes in COLTON. The flyer says the purchase agreement must be accepted by Westin Homes and the home must close by November 30, 2026.",
-      expires: "November 30, 2026",
-      sourceLabel: "COLTON Westin Give Thanks flyer",
-      sourceUrl: "https://coltontx.com/wp-content/uploads/2026/11/Give-Thanks-COLT.jpg",
+      text: "Westin Wonderland. Up to $75,000 in incentives on select inventory homes in COLTON. The flyer says the purchase agreement must be signed by the buyer, accepted by Westin Homes, and closed by December 31, 2026. It cannot be combined with any other offer.",
+      expires: "December 31, 2026",
+      sourceLabel: "COLTON Westin Wonderland flyer",
+      sourceUrl: "https://coltontx.com/wp-content/uploads/2026/12/Westin-Wonderland-COLT.jpg",
     },
   ],
   "cross-creek-west": [
@@ -611,14 +531,8 @@ export const builderPromotions: Record<string, BuilderPromo[]> = {
       sourceUrl: "https://www.crosscreekwesttx.com/builder-incentives",
     },
     {
-      builder: "Newmark Homes",
-      text: "Newmark Homes 50. Purchase a to-be-built home from the Artisan Series in November and receive up to $50,000 in flex spending. The page prints an asterisk and does not print the year.",
-      sourceLabel: "Cross Creek West builder incentives",
-      sourceUrl: "https://www.crosscreekwesttx.com/builder-incentives",
-    },
-    {
-      builder: "Newmark Homes",
-      text: "Newmark Homes 70. Purchase a to-be-built Signature Series home in November and receive up to $95,000 in flex spending. The page prints an asterisk and does not print the year.",
+      builder: "Highland Homes",
+      text: "Up to $75,000 to personalize your new home. The Cross Creek West incentives page lists this separately from the Highland Homes 60 card. The page prints an asterisk and does not explain it or print an end date.",
       sourceLabel: "Cross Creek West builder incentives",
       sourceUrl: "https://www.crosscreekwesttx.com/builder-incentives",
     },
@@ -641,8 +555,8 @@ export const builderPromotions: Record<string, BuilderPromo[]> = {
   evergreen: [
     {
       builder: "Chesmar Homes",
-      text: "The Chesmar incentives page, linked from the Evergreen pages, offers 4.999% (5.737% APR) FHA 30-year fixed-rate financing on select homes that close by 12/31/26. Available 10/19/26 through 11/15/26 with financing provided by HomeAmerican Mortgage. The page says Chesmar and HomeAmerican are affiliated, and that a buyer is not required to use HomeAmerican.",
-      expires: "Offer window 10/19/26 through 11/15/26. Close by 12/31/26.",
+      text: "The Chesmar incentives page, linked from the Evergreen pages, offers 30-year fixed rates on select homes that close by 12/31/26: 4.999% (5.737% APR) FHA, 5.375% (5.508% APR) conventional, and 4.999% (5.287% APR) VA. Purchase agreements must be signed between October 19, 2026 and December 15, 2026, with financing from HomeAmerican Mortgage. The page says Chesmar and HomeAmerican are affiliated, and that a buyer is not required to use HomeAmerican. The FHA example uses a $555,000 sales price.",
+      expires: "Sign by December 15, 2026. Close by December 31, 2026.",
       sourceLabel: "Chesmar Homes incentives",
       sourceUrl: "https://www.chesmar.com/incentives/",
     },
@@ -684,10 +598,10 @@ export const builderPromotions: Record<string, BuilderPromo[]> = {
   "stewarts-ranch": [
     {
       builder: "Meritage Homes",
-      text: "National Sales Event on the Stewart's Ranch page: through November 15, an introductory rate as low as 3.5% (6.266% APR) with a 2/1 buydown, plus up to $10,000 in closing costs, on select Houston-area homes. The Houston disclaimer says the contract must be accepted between November 2, 2026 and November 15, 2026, on a select quick move-in home, and must close on or before 60 days from the contract. If the buyer uses MTH Mortgage and Carefree Title, the rate example is 3.5% in year 1, 4.5% in year 2, and 5.5% after that (6.266% APR), on a 30-year conforming conventional, VA, or FHA owner-occupied loan. The example uses a $400,000 price, an FHA loan, 3.5% down, and a 640+ FICO score. Credits cannot exceed 3% of the base price plus any lot premium. A buyer may use another lender or pay cash, and this promotion does not apply in that case.",
-      expires: "Contract November 2, 2026 to November 15, 2026. Close within 60 days of the contract.",
-      sourceLabel: "Meritage Homes Houston sales-event disclaimer",
-      sourceUrl: "https://www.meritagehomes.com/company/legal/national-sales-event-disclaimers",
+      text: "Unwrap Big Holiday Savings. Now through December 15, savings up to $88,000, a monthly payment as low as $1,823, plus up to $15,000 in closing costs on eligible homes. The community page does not print the year on December 15. The Meritage national disclaimer page still prints the November 2 to November 15, 2026 rate event and does not print these December terms.",
+      expires: "December 15",
+      sourceLabel: "Meritage Homes, Stewart's Ranch",
+      sourceUrl: "https://www.meritagehomes.com/state/tx/houston/stewarts-ranch",
     },
   ],
   tamarron: [
@@ -702,25 +616,13 @@ export const builderPromotions: Record<string, BuilderPromo[]> = {
   balmoral: [
     {
       builder: "Chesmar Homes",
-      text: "The Chesmar Balmoral page shows a banner for 4.999% (5.737% APR) FHA 30-year fixed-rate special financing on select homes. The Chesmar incentives page says the rate is on select homes that close by 12/31/26, available 10/19/26 through 11/15/26, with financing from HomeAmerican Mortgage. Chesmar and HomeAmerican are affiliated, and a buyer is not required to use HomeAmerican.",
-      expires: "Offer window 10/19/26 through 11/15/26. Close by 12/31/26.",
+      text: "The Chesmar Balmoral page shows a banner for 4.999% (5.737% APR) FHA 30-year fixed-rate special financing on select homes. The Chesmar incentives page also prints 5.375% (5.508% APR) conventional and 4.999% (5.287% APR) VA, on select homes that close by 12/31/26. Purchase agreements must be signed between October 19, 2026 and December 15, 2026, with financing from HomeAmerican Mortgage. Chesmar and HomeAmerican are affiliated, and a buyer is not required to use HomeAmerican.",
+      expires: "Sign by December 15, 2026. Close by December 31, 2026.",
       sourceLabel: "Chesmar Homes incentives",
       sourceUrl: "https://www.chesmar.com/incentives/",
     },
   ],
   sienna: [
-    {
-      builder: "Beazer Homes",
-      text: "Biggest savings and lowest prices of the year, with rates as low as 2.99% (5.959% APR) on select quick move-in homes. The Sienna incentives page prints an asterisk and does not print an end date.",
-      sourceLabel: "Sienna builder incentives",
-      sourceUrl: "https://www.siennatx.com/builder-incentives",
-    },
-    {
-      builder: "Chesmar Homes",
-      text: "Imagine Happier Bonus. Upgrade and personalize your new home with fixtures, finishes, and other features. The Sienna incentives page prints an asterisk and does not print a dollar amount or an end date.",
-      sourceLabel: "Sienna builder incentives",
-      sourceUrl: "https://www.siennatx.com/builder-incentives",
-    },
     {
       builder: "J. Patrick Homes",
       text: "Receive $20,000 in financing incentives when you work with a J. Patrick Homes preferred lender. Use it to buy down the interest rate, toward closing costs, or to pay for an interest rate lock. The Sienna incentives page prints an asterisk and does not print an end date.",
@@ -742,13 +644,6 @@ export const builderPromotions: Record<string, BuilderPromo[]> = {
     {
       builder: "Partners in Building",
       text: "Year End Sales Event. Save on select custom homes with a $30,000 Design Center incentive on to-be-built homes only, and discounted pricing on select available homes. The page prints an asterisk and does not print an end date.",
-      sourceLabel: "Sienna builder incentives",
-      sourceUrl: "https://www.siennatx.com/builder-incentives",
-    },
-    {
-      builder: "Perry Homes",
-      text: "Year End Sales Event. Up to $55,000 for a limited time, as flex cash and a 4.99% interest rate, 5.898% APR, on a 7-year ARM. Must close by 12/31/2026.",
-      expires: "12/31/2026",
       sourceLabel: "Sienna builder incentives",
       sourceUrl: "https://www.siennatx.com/builder-incentives",
     },
@@ -776,22 +671,6 @@ export const builderPromotions: Record<string, BuilderPromo[]> = {
       sourceUrl:
         "https://www.jordanranchtexas.com/wp-content/uploads/2024/07/Incentive-332-CHESMAR-Imagine-Happier-Bonus-flyer-AugDec2026.pdf",
     },
-    {
-      builder: "Beazer Homes",
-      text: "Biggest savings and lowest prices of the year, with rates as low as 2.99% (5.959% APR) on select quick move-in homes. The linked flyer shows an FHA 2/1 buydown example on a $400,000 purchase price: 2.99% in year 1, 3.99% in year 2, and 4.99% in years 3 to 30, each at 5.959% APR. The offer is for select homesites on loans closed on or before December 31, 2026, and the incentive requires financing with Jet HomeLoans. A buyer is not required to use Jet to purchase the home.",
-      expires: "Close by December 31, 2026",
-      sourceLabel: "Jordan Ranch Beazer sales event flyer",
-      sourceUrl:
-        "https://www.jordanranchtexas.com/wp-content/uploads/2024/07/Incentive-844-BEAZER-Q4FY26-Sales-Event-Houston-Flyer-OctNov2026.pdf",
-    },
-    {
-      builder: "Perry Homes",
-      text: "Holiday Home Tour. Visit a Perry model home, tour an available inventory home, and be entered to win a $3,000 holiday shopping spree. The linked flyer says visits run from Sunday, November 1 through Sunday, December 6. Model hours on the flyer are Monday through Saturday, 10am to 6pm, and Sunday, 12pm to 6pm.",
-      expires: "December 6",
-      sourceLabel: "Jordan Ranch Perry Holiday Home Tour flyer",
-      sourceUrl:
-        "https://www.jordanranchtexas.com/wp-content/uploads/2024/07/Incentive-880-PERRY-HOU-HolidayHomeTour_523222_Invite-NovDec2026.pdf",
-    },
   ],
   "oakhill-reserve": [
     {
@@ -814,16 +693,17 @@ export const builderPromotions: Record<string, BuilderPromo[]> = {
     },
     {
       builder: "Toll Brothers",
-      text: "5.49% (6.27% APR) FHA 30-year fixed. Limited time only on select homes. No end date is printed on the community page.",
-      sourceLabel: "Toll Brothers at Oakhill Reserve",
-      sourceUrl: "https://www.tollbrothers.com/luxury-homes-for-sale/Texas/Toll-Brothers-at-Oakhill-Reserve",
+      text: "Lock Your Rate While Your Home Is Built. 5.99% (6.28% APR) with a no-cost extended rate lock, with as little as 10% down. The rate stays the same from the day you lock through closing. The offer page says it is valid for new buyers who sign an Agreement of Sale on select homes on or after 12/4/26 and close by 8/13/27. FHA and VA loans are not eligible. The example uses a $555,556 sales price, a $500,000 loan, and a 740 credit score.",
+      expires: "Sign on or after 12/4/26. Close by 8/13/27.",
+      sourceLabel: "Toll Brothers rate lock, Oakhill Reserve",
+      sourceUrl: "https://www.tollbrothers.com/luxury-homes-for-sale/Texas/Toll-Brothers-at-Oakhill-Reserve/event/5.99",
     },
   ],
   "briscoe-falls": [
     {
       builder: "KB Home",
-      text: "The Briscoe Falls page links to a special rate of 4.99% (5.781% APR) on a 5/1 FHA ARM through KBHS Home Loans. Qualified buyers lock the rate when they sign a purchase agreement by November 30. The rate page does not print the year on that date, and it says the advertised rate is effective as of September 24, 2026. The example uses a $471,797 loan amount. That example is not a Briscoe Falls price. A buyer is not required to use KBHS Home Loans.",
-      expires: "Sign by November 30",
+      text: "The Briscoe Falls page links to a special rate of 4.99% (5.781% APR) on a 5/1 FHA ARM through KBHS Home Loans. The page says qualified buyers lock the rate when they sign a purchase agreement by 12/31/2026. A later paragraph says the rate buydown contribution is valid only for buyers who sign a purchase agreement by 11/30/26 and finance with KBHS. The example uses a $471,797 loan amount. That example is not a Briscoe Falls price. A buyer is not required to use KBHS Home Loans.",
+      expires: "12/31/2026",
       sourceLabel: "KB Home special low rate",
       sourceUrl: "https://www.kbhome.com/special-low-rate",
     },
@@ -831,21 +711,15 @@ export const builderPromotions: Record<string, BuilderPromo[]> = {
   "enclave-at-newport": [
     {
       builder: "Davidson Homes",
-      text: "Find Your Place to Gather. A 4.5% rate (6.380% APR) plus $10,000 flex cash on select homes, and a free move-in package. The Enclave at Newport page dates this card November 3, 2026 to November 15, 2026 and labels it Multiple Communities.",
-      expires: "November 15, 2026",
+      text: "Gift Yourself 6% Flex Cash This Season. Get 6% flex cash to use your way. The Enclave at Newport page dates this card December 2, 2026 to December 31, 2026 and labels it Multiple Communities.",
+      expires: "December 31, 2026",
       sourceLabel: "Davidson Homes, Enclave at Newport",
       sourceUrl: "https://www.davidsonhomes.com/states/texas/houston-market-area/crosby/enclave-at-newport/",
     },
     {
       builder: "Davidson Homes",
-      text: "Build Your Future. $25,000 flex cash to personalize the home, cover luxury homesite premiums, or assist with closing costs. The Enclave at Newport page dates this card November 3, 2026 to November 15, 2026 and labels it Multiple Communities.",
-      expires: "November 15, 2026",
-      sourceLabel: "Davidson Homes, Enclave at Newport",
-      sourceUrl: "https://www.davidsonhomes.com/states/texas/houston-market-area/crosby/enclave-at-newport/",
-    },
-    {
-      builder: "Davidson Homes",
-      text: "Tour On Your Time. Tour a Davidson home, write a contract, and get an extra $1,000 toward closing costs. The Enclave at Newport page labels this card Multiple Communities and does not print an end date.",
+      text: "Unwrap a 3.99% rate (4.342% APR) plus $10,000 flex cash on select homes. The Enclave at Newport page dates this card December 2, 2026 to December 31, 2026, says the offer ends 12/31/26, and labels it Multiple Communities.",
+      expires: "12/31/26",
       sourceLabel: "Davidson Homes, Enclave at Newport",
       sourceUrl: "https://www.davidsonhomes.com/states/texas/houston-market-area/crosby/enclave-at-newport/",
     },
@@ -866,13 +740,6 @@ export const builderPromotions: Record<string, BuilderPromo[]> = {
       sourceLabel: "Century Communities Hometown Heroes",
       sourceUrl:
         "https://www.centurycommunities.com/promos/century-communities/texas/houston-metro/hometown-heroes-houston/",
-    },
-    {
-      builder: "Century Communities",
-      text: "Tour for a chance to win $10,000 from Wayfair. The Grand Oaks page shows this drawing. The official rules say one $10,000 Wayfair gift card will be given away by a random drawing. To be entered, tour a Century Communities or Century Complete home on or between November 4, 2026 and November 30, 2026. No purchase is necessary. The card is for Wayfair merchandise only.",
-      expires: "Tour by November 30, 2026",
-      sourceLabel: "Century Communities Wayfair tour drawing",
-      sourceUrl: "https://www.centurycommunities.com/promos/national/2026-wayfair-black-friday-10k/",
     },
   ],
 };
