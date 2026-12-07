@@ -83,7 +83,7 @@ export function Navigation({ mobileOpen, openSubmenu, onToggleSubmenu, onNavigat
     <ul
       id="primary-navigation"
       className={cn(
-        "hidden lg:flex lg:flex-nowrap lg:items-center lg:gap-2 xl:gap-3 list-none",
+        "hidden lg:flex lg:flex-nowrap lg:items-center lg:gap-1 xl:gap-1.5 2xl:gap-3 list-none",
         mobileOpen &&
           "max-lg:flex max-lg:flex-col max-lg:fixed max-lg:top-[4.25rem] max-lg:left-0 max-lg:right-0 max-lg:bg-white max-lg:border-b max-lg:border-gray-light max-lg:px-lg max-lg:pt-lg max-lg:pb-md max-lg:gap-xs max-lg:z-[999] max-lg:shadow-brand-md max-lg:overflow-y-auto max-lg:overscroll-contain max-lg:animate-[fade-in_0.15s_ease-out] max-md:bottom-[calc(9.5rem+env(safe-area-inset-bottom))] md:max-lg:bottom-24",
       )}
@@ -119,7 +119,7 @@ export function Navigation({ mobileOpen, openSubmenu, onToggleSubmenu, onNavigat
                   aria-haspopup="true"
                   aria-expanded={open}
                   className={cn(
-                    "flex w-full items-center justify-between gap-1 whitespace-nowrap text-[0.8125rem] xl:text-sm font-medium py-md lg:py-2 transition-colors cursor-pointer bg-transparent border-0",
+                    "flex w-full items-center justify-between gap-0.5 whitespace-nowrap text-xs xl:text-[0.8125rem] 2xl:text-sm font-medium py-md lg:py-1.5 transition-colors cursor-pointer bg-transparent border-0",
                     active ? "text-navy font-semibold" : "text-navy/90 hover:text-blue",
                   )}
                   onClick={() => onToggleSubmenu(item.href)}
@@ -176,7 +176,7 @@ export function Navigation({ mobileOpen, openSubmenu, onToggleSubmenu, onNavigat
                 href={item.href}
                 aria-current={active ? "page" : undefined}
                 className={cn(
-                  "block whitespace-nowrap text-[0.8125rem] xl:text-sm font-medium py-md lg:py-2 transition-colors relative",
+                  "block whitespace-nowrap text-xs xl:text-[0.8125rem] 2xl:text-sm font-medium py-md lg:py-1.5 transition-colors relative",
                   "after:content-[''] after:absolute after:-bottom-1 after:left-0 after:h-[2px] after:bg-blue after:transition-[width] after:duration-200",
                   active ? "text-navy font-semibold after:w-full" : "text-navy/90 hover:text-blue after:w-0 hover:after:w-full",
                 )}
