@@ -111,11 +111,22 @@ export default function NewHomesPage() {
                             {city.name} overview
                           </Link>
                         </div>
-                        <div className="grid grid-cols-3 gap-lg max-lg:grid-cols-2 max-sm:grid-cols-1">
-                          {primary.map((community) => (
-                            <CommunityPhotoCard key={community.slug} community={community} headingLevel={4} />
-                          ))}
-                        </div>
+                        {primary.length > 0 ? (
+                          <div className="grid grid-cols-3 gap-lg max-lg:grid-cols-2 max-sm:grid-cols-1">
+                            {primary.map((community) => (
+                              <CommunityPhotoCard key={community.slug} community={community} headingLevel={4} />
+                            ))}
+                          </div>
+                        ) : (
+                          <p className="mb-0 max-w-[46rem] text-gray-dark">
+                            {city.summary}{" "}
+                            {city.emptyCommunityLink ? (
+                              <Link href={city.emptyCommunityLink.href} className="font-semibold text-blue">
+                                {city.emptyCommunityLink.label}.
+                              </Link>
+                            ) : null}
+                          </p>
+                        )}
                       </div>
                     );
                   })}
