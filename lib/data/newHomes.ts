@@ -73,14 +73,14 @@ export const newHomeCities: NewHomeCity[] = [
     name: "Conroe",
     headline: "SH 242, I-45, and the north side of The Woodlands",
     summary:
-      "Conroe's largest new-home searches cluster along SH 242 and I-45. This page covers ARTAVIA, Evergreen, Grand Central Park, Harper's Preserve, and Stewart's Ranch, plus a link to The Woodlands Hills, which sits in both Conroe and Willis.",
+      "Conroe's largest new-home searches cluster along SH 242 and I-45. This page covers ARTAVIA, Evergreen, Grand Central Park, Harper's Preserve, and Stewart's Ranch, plus Cielo, Madeley Creek Preserve, Hills of Westlake, Silverthorne, Stonebrooke, and Pine Rock South. It also links to The Woodlands Hills, which sits in both Conroe and Willis.",
   },
   {
     slug: "montgomery",
     name: "Montgomery",
     headline: "Lake Conroe, FM 2854, and FM 1488",
     summary:
-      "Woodforest and Fairwater sit south of Lake Conroe. Woodforest is the large Johnson Development community. Fairwater is the smaller Forestar community on FM 2854. Two Step Farm is the Oxland Group community north of FM 1488, between I-45 and Highway 249.",
+      "Woodforest and Fairwater sit south of Lake Conroe. Woodforest is the large Johnson Development community. Fairwater is the smaller Forestar community on FM 2854. Two Step Farm is the Oxland Group community north of FM 1488, between I-45 and Highway 249. Briarley is the J. Patrick Homes community in Montgomery, minutes from Lake Conroe.",
   },
   {
     slug: "willis",
@@ -606,6 +606,404 @@ const communities: NewHomeCommunity[] = [
     ],
   },
   {
+    slug: "cielo",
+    citySlug: "conroe",
+    name: "Cielo",
+    developer: "The Signorelli Co.",
+    address: "Off Airport Road, Conroe, TX 77303",
+    location:
+      "Cielo is just off Airport Road in Conroe, with access to I-45 and Loop 336. First America Homes gives these directions: I-45 North to Exit 90 (League Line Road), right on League Line for 2.5 miles, left on FM 1484 for about 1.5 miles, then right on Airport Boulevard. Cielo is on the left.",
+    summary:
+      "Cielo is a Signorelli Company community just off Airport Road in Conroe. The community site says it covers more than 256 acres, with 837 single-family homes planned. CastleRock Communities, Brohn Homes, DRB Homes, and First America Homes sell homes. The Village at Cielo by Invitation Homes is a build-to-rent section. CastleRock's page calls the amenity center future. The Cielo gallery already shows The Landing, so this page follows the community's own amenity list. The July 2026 community information sheet lists a $650 annual HOA assessment managed by Inframark, a $650 HOA cap fee, and a $275 transfer fee. That sheet also lists a 2026 estimated total tax rate of 2.929900, including Airport Road MUD at 1.3500, and says the tax rates are estimates. Confirm the rate for the homesite.",
+    priceNote:
+      "Builder pages checked December 9, 2026 list homes from $221,990 (CastleRock), from $232,990 (DRB), from the $240s (Brohn), and from $249,427 (First America). Prices change.",
+    homes:
+      "More than 256 acres, with 837 single-family homes planned. The for-sale models on the community site are on Flight Deck Court. The Village at Cielo by Invitation Homes is lease only, at 11005 Inflow Drive.",
+    builders: [
+      {
+        name: "CastleRock Communities",
+        detail:
+          "Model at 10610 Flight Deck Ct. The builder page says homes start at $221,990, and the embedded listing data on that page runs from $221,990 to $355,502. No current promotion text was retrieved from the CastleRock site. Ask Natalie about current incentives.",
+      },
+      {
+        name: "Brohn Homes",
+        detail:
+          "Traditions collection on 40-foot homesites. Model at 10602 Flight Deck Ct. Starting in the $240s. Plans run from the Cielo 1657 at $244,990 (1,657 square feet) to the Cielo 3007 at $324,990. The page lists five quick move-ins from $269,990 to $329,990, marked December 2026.",
+      },
+      {
+        name: "DRB Homes",
+        detail:
+          "Model at 10606 Flight Deck Ct. Homes from $232,990 on 50-foot homesites, about 1,550 to 2,740 square feet, with 3 to 5 bedrooms. Quick move-ins on the page: 11721 Airspeed Dr at $249,990, 11819 Stratosphere St at $254,990, and 11834 Stratosphere St at $264,990.",
+      },
+      {
+        name: "First America Homes",
+        detail:
+          "Model at 10607 Flight Deck Ct. Homes from $249,427. Six floor plans, about 1,556 to 2,416 square feet, with 3 to 6 bedrooms. Available homes on Avian Avenue are listed from $249,427 to $352,317.",
+      },
+      {
+        name: "Invitation Homes",
+        detail:
+          "The Village at Cielo is build-to-rent and lease only, at 11005 Inflow Dr. Listed from $1,899 a month all-in, with 3 to 5 bedrooms. These homes are for lease, not for sale. Ask Natalie about current incentives.",
+      },
+    ],
+    amenities: [
+      "Walking paths, about 10 miles as the community site lists them",
+      "Green spaces and lakes",
+      "On-site elementary school",
+      "The Landing amenity park, with a playground, covered pavilion, dog park, pickleball courts, and an activity lawn",
+    ],
+    schoolDistrict: "Conroe ISD",
+    schools:
+      "The community information sheet, as of July 2026, lists Bartlett Elementary (Pre-K through 4th, on site), Anderson Elementary (Pre-K through 4th), Bozman Intermediate (5th through 6th), Stockton Junior High (7th through 8th), and Conroe High School (9th through 12th). Confirm the lot with Conroe ISD.",
+    sources: [
+      { label: "Cielo community site", url: "https://www.cieloconroe.com/" },
+      {
+        label: "Cielo community information sheet, July 2026",
+        url: "https://www.cieloconroe.com/uploads/Cielo_CommunityInformation_06172026_Proof1.pdf",
+      },
+      { label: "CastleRock at Cielo", url: "https://www.c-rock.com/community/texas/houston/cielo" },
+      { label: "Brohn Homes at Cielo", url: "https://brohnhomes.com/communities/texas/houston/conroe/cielo/" },
+      {
+        label: "DRB Homes at Cielo",
+        url: "https://www.drbhomes.com/drbhomes/find-your-home/communities/texas/houston/cielo/overview",
+      },
+      { label: "First America Homes at Cielo", url: "https://www.firstamericahomes.com/new-homes/tx/conroe/cielo/" },
+      { label: "Invitation Homes at Cielo", url: "https://www.invitationhomes.com/communities/houston/cielo/" },
+    ],
+    faqs: [
+      {
+        question: "Who builds in Cielo?",
+        answer:
+          "CastleRock Communities, Brohn Homes, DRB Homes, and First America Homes build homes for sale. The Village at Cielo by Invitation Homes is a build-to-rent section.",
+      },
+      {
+        question: "What do homes in Cielo start at?",
+        answer:
+          "Builder pages checked December 9, 2026 list homes from $221,990 (CastleRock), from $232,990 (DRB), from the $240s (Brohn), and from $249,427 (First America). Prices change.",
+      },
+      {
+        question: "What schools serve Cielo?",
+        answer:
+          "Conroe ISD. The community information sheet lists Bartlett Elementary (on site), Anderson Elementary, Bozman Intermediate, Stockton Junior High, and Conroe High School. Confirm the lot with the district.",
+      },
+      {
+        question: "What amenities does Cielo have?",
+        answer:
+          "The community site lists miles of walking paths, green spaces, lakes, an on-site elementary school, and The Landing amenity park with a playground, covered pavilion, dog park, pickleball courts, and an activity lawn.",
+      },
+      {
+        question: "What are the HOA fees in Cielo?",
+        answer:
+          "The community information sheet lists a $650 annual HOA assessment managed by Inframark, a $650 HOA cap fee, and a $275 transfer fee. The same sheet lists a 2026 estimated total tax rate of 2.929900, including Airport Road MUD at 1.3500, and says tax rates are estimates. Confirm the homesite.",
+      },
+    ],
+  },
+  {
+    slug: "madeley-creek-preserve",
+    citySlug: "conroe",
+    name: "Madeley Creek Preserve",
+    developer: "Beazer Homes and D.R. Horton",
+    address: "2112 Madeley Creek Drive, Conroe, TX 77304",
+    location:
+      "Beazer Homes publishes 2112 Madeley Creek Drive, Conroe, TX 77304. D.R. Horton publishes 7235 Rolling Valley Lane, Conroe, TX 77304. D.R. Horton's community URL spells the name Madely Creek.",
+    summary:
+      "Madeley Creek Preserve is in Conroe, with homes from Beazer Homes and D.R. Horton. D.R. Horton labels its section Coming Soon. The builder pages do not name a separate developer. A November 2026 Montgomery County MUD 138 financial statement, which is not a builder page, names Beazer Homes Texas, L.P. Ask Natalie to confirm the developer. Beazer's HOA information lists a $1,000 annual fee managed by Goodwin & Co. and a tax rate of 2.87%. Confirm both before you rely on them.",
+    priceNote:
+      "D.R. Horton lists homes from $274,990. Beazer Homes lists homes from $289,990. Those figures were on the builder pages checked December 9, 2026. Prices change.",
+    homes:
+      "Builder pages do not publish acreage or a lot count. A November 2026 MUD 138 financial statement describes 104 single-family lots on about 26 acres. An EHRA engineering description says the site is about 53.4 acres. Those figures are not on the builder pages. Ask Natalie. The homesite width also conflicts: Beazer's HOA document dated November 23, 2026 says 60-foot homesites in the header, and a Beazer feature sheet linked from the page says 45-foot homesites. Confirm the width with Beazer.",
+    builders: [
+      {
+        name: "Beazer Homes",
+        detail:
+          "Sales address 2112 Madeley Creek Drive, Conroe, TX 77304. Homes from $289,990, with 3 to 4 bedrooms, 2 to 3 bathrooms, and about 1,767 to 2,501 square feet. Plans on the page: Maxwell $289,990, Quintera $295,990, Abilene $315,990, Meridian $322,990, and Alder $328,990. The page says Beazer Homes is now part of Dream Finders Homes. No promotion was published on the Madeley Creek Preserve page. Ask Natalie about current incentives.",
+      },
+      {
+        name: "D.R. Horton",
+        detail:
+          "7235 Rolling Valley Lane, Conroe, TX 77304. The page is labeled Coming Soon, Express Series, from $274,990, from 1,409 square feet, with 3 to 4 bedrooms and 2 to 3 bathrooms. Homes listed: 7412 Forest Stream Ct at $295,990, 7416 Forest Stream Ct at $274,990, and 7420 Forest Stream Ct at $324,990. Plans run from the Baxter in the $275s (1,409 square feet) to the Pierce in the $326s (2,336 square feet).",
+      },
+    ],
+    amenities: [
+      "Walking trails, which Beazer says are coming soon as a scenic network",
+      "Community park and HOA landscaping",
+      "Playground on the Horton page",
+    ],
+    schoolDistrict: "Willis ISD",
+    schools:
+      "The district is Willis ISD on the Beazer and D.R. Horton pages. The campus names do not match. Beazer's HOA document lists Eddie Ruth Lagway Elementary, Calfee Middle School, and Willis High School. The Beazer school block and the D.R. Horton page list Turner Elementary (Pre-K through 5th), Brabham Middle School (6th through 8th), and Willis High School (9th through 12th). Confirm the zoned campuses with Willis ISD.",
+    sources: [
+      { label: "Beazer Homes, Madeley Creek Preserve", url: "https://www.beazer.com/houston-TX/conroe/madeley-creek" },
+      { label: "D.R. Horton, Madeley Creek", url: "https://www.drhorton.com/texas/houston/conroe/madely-creek" },
+    ],
+    faqs: [
+      {
+        question: "Who builds in Madeley Creek Preserve?",
+        answer: "Beazer Homes and D.R. Horton. D.R. Horton labels its section Coming Soon.",
+      },
+      {
+        question: "What do homes in Madeley Creek Preserve start at?",
+        answer:
+          "On December 9, 2026, D.R. Horton listed homes from $274,990 and Beazer listed homes from $289,990. Prices change.",
+      },
+      {
+        question: "What school district is Madeley Creek Preserve in?",
+        answer:
+          "Willis ISD. Builder documents list different elementary and middle school names, so confirm the zoned campuses with Willis ISD.",
+      },
+      {
+        question: "What are the HOA dues in Madeley Creek Preserve?",
+        answer:
+          "Beazer's HOA information lists a $1,000 annual fee managed by Goodwin & Co., covering the community park, landscaped walking trails, and landscaping. The same information lists a tax rate of 2.87%. Confirm both.",
+      },
+      {
+        question: "How wide are the homesites in Madeley Creek Preserve?",
+        answer:
+          "The documents do not agree. Beazer's HOA document header says 60-foot homesites. A Beazer feature sheet linked from the page says 45-foot homesites. Confirm the homesite with Beazer.",
+      },
+    ],
+  },
+  {
+    slug: "hills-of-westlake",
+    citySlug: "conroe",
+    name: "Hills of Westlake",
+    developer: "D.R. Horton",
+    address: "602 Paisley Harbor Court, Conroe, TX 77304",
+    location:
+      "602 Paisley Harbor Court, Conroe, TX 77304. D.R. Horton says Hills of Westlake is off Highway 105, minutes from Lake Conroe, with access to Interstate 45. The page does not name a developer separate from D.R. Horton.",
+    summary:
+      "Hills of Westlake is in Final Opportunities. D.R. Horton's page shows 0 homes for sale and two homes under contract. Ask Natalie about current availability before you plan a visit. It is a Tradition Series community off Highway 105 in Conroe, minutes from Lake Conroe. The description says the community will include a large pool, playground, and walking trails. D.R. Horton does not publish HOA dues or a tax rate. Ask Natalie.",
+    priceNote:
+      "D.R. Horton lists homes from $323,990. The page says Final Opportunities, with 0 homes for sale and two homes under contract. Ask Natalie about current availability. Prices were checked December 9, 2026 and they change.",
+    homes:
+      "Floor plans from about 1,612 to 2,766 square feet, one and two stories, with 3 to 5 bedrooms. The page says 0 homes for sale. Two homes are shown under contract, at 437 Summerset Landing Ct and 611 Paisley Harbor Ct. Lot width is not stated in the page text. Ask Natalie.",
+    builders: [
+      {
+        name: "D.R. Horton",
+        detail:
+          "Tradition Series. Homes from $323,990, with 3 to 5 bedrooms, 2 to 3 bathrooms, a 2-car garage, and plans from 1,612 square feet. The description says floor plans run about 1,620 to 2,733 square feet. Plans on the page include Opal in the $324s (1,612), Pearl in the $334s (1,859), Onyx in the $349s (2,060), Garnet in the $356s (2,243), Amethyst in the $360s (2,258), Emerald in the $360s (2,255), Tourmaline in the $386s (2,596), and Sapphire in the $400s (2,766). The page says 0 homes for sale.",
+      },
+    ],
+    amenities: [
+      "Park",
+      "Pool",
+      "Cabana",
+      "Playground",
+      "Sidewalks",
+      "Community pier",
+    ],
+    schoolDistrict: "Conroe ISD",
+    schools:
+      "D.R. Horton says students attend Conroe ISD schools, all less than 4 miles away. The page lists Gordon Reed Elementary (Pre-K through 6th, 3.4 miles), Peet Junior High (7th through 8th, 2.6 miles), and Conroe High School (9th through 12th, 3.8 miles). Confirm the lot with Conroe ISD.",
+    sources: [
+      { label: "D.R. Horton, Hills of Westlake", url: "https://www.drhorton.com/texas/houston/conroe/hills-of-westlake" },
+    ],
+    faqs: [
+      {
+        question: "Who builds in Hills of Westlake?",
+        answer: "D.R. Horton, in the Tradition Series. The page does not name a separate developer.",
+      },
+      {
+        question: "Is Hills of Westlake still for sale?",
+        answer:
+          "D.R. Horton labels the community Final Opportunities. On December 9, 2026 the page showed 0 homes for sale and two homes under contract, at 437 Summerset Landing Ct and 611 Paisley Harbor Ct. Ask Natalie about current availability.",
+      },
+      {
+        question: "What do homes in Hills of Westlake start at?",
+        answer:
+          "D.R. Horton lists homes from $323,990, with floor plans from about 1,612 to 2,766 square feet. That was the published range on December 9, 2026. Prices change, and inventory may already be under contract.",
+      },
+      {
+        question: "Where is Hills of Westlake?",
+        answer:
+          "602 Paisley Harbor Court, Conroe, TX 77304, off Highway 105, minutes from Lake Conroe, with access to I-45.",
+      },
+      {
+        question: "What schools serve Hills of Westlake?",
+        answer:
+          "Conroe ISD. D.R. Horton lists Gordon Reed Elementary, Peet Junior High, and Conroe High School. Confirm the lot with the district.",
+      },
+      {
+        question: "What amenities are in Hills of Westlake?",
+        answer:
+          "D.R. Horton lists an HOA, park, pool, cabana, playground, sidewalks, and a community pier. HOA dues and the tax rate are not published. Ask Natalie.",
+      },
+    ],
+  },
+  {
+    slug: "silverthorne",
+    citySlug: "conroe",
+    name: "Silverthorne",
+    developer: "D.R. Horton",
+    address: "4212 Marigold Meadows Ct., Conroe, TX 77303",
+    location:
+      "4212 Marigold Meadows Ct., Conroe, TX 77303. D.R. Horton says Silverthorne is at FM 1484 and E. Wally Wilkerson Parkway, about 3 miles east of I-45. The page does not name a developer separate from D.R. Horton.",
+    summary:
+      "Silverthorne is now selling. D.R. Horton calls it a Tradition Series community and its newest flagship in Conroe, at FM 1484 and E. Wally Wilkerson Parkway, about 3 miles east of I-45. Acreage, a planned home count, HOA dues, and the tax rate are not on the official pages. Ask Natalie. A third-party home count is not used on this page.",
+    priceNote:
+      "D.R. Horton lists homes from $244,990, and says floor plans range in price from the $230s to $500s. A landing page says new homes from the $300s. Checked December 9, 2026. Prices change.",
+    homes:
+      "The page said 29 homes for sale, with some marked under contract. Plans start at 1,156 square feet, with 3 to 6 bedrooms, 2 to 3.5 bathrooms, and 2 to 4 car garages, in one and two stories. The page says homesite lots of all sizes. D.R. Horton's photo folders use 50-foot and 60-foot names. Confirm the section. Plans on the page run from the Atlanta in the $245s to the Diamond in the $500s.",
+    builders: [
+      {
+        name: "D.R. Horton",
+        detail:
+          "Tradition Series, now selling, at 4212 Marigold Meadows Ct., Conroe, TX 77303. Homes from $244,990. The description says floor plans range from the $230s to $500s. HOA dues and the tax rate are not published. Ask Natalie.",
+      },
+    ],
+    amenities: [
+      "Resort-style pool and an amenity center",
+      "Playgrounds and pickleball courts",
+      "Community fire pit, outdoor fitness equipment, ponds, and nature walking trails",
+    ],
+    schoolDistrict: "Conroe ISD",
+    schools:
+      "D.R. Horton lists Bartlett Elementary (kindergarten through 4th), Bozman Intermediate (5th through 6th), Stockton Junior High (7th through 8th), and Conroe High School (9th through 12th). A landing page says Bartlett Elementary opened for the 2024-2025 school year. Confirm the lot with Conroe ISD.",
+    sources: [
+      { label: "D.R. Horton, Silverthorne", url: "https://www.drhorton.com/texas/houston/conroe/silverthorne" },
+      { label: "D.R. Horton, Silverthorne landing page", url: "https://www.drhorton.com/texas/houston/conroe/silverthornetx" },
+    ],
+    faqs: [
+      {
+        question: "Where is Silverthorne?",
+        answer:
+          "At FM 1484 and E. Wally Wilkerson Parkway in Conroe, about 3 miles east of I-45. The published address is 4212 Marigold Meadows Ct., Conroe, TX 77303.",
+      },
+      {
+        question: "What do homes in Silverthorne start at?",
+        answer:
+          "D.R. Horton lists homes from $244,990, and says floor plans range in price from the $230s to $500s. A landing page says new homes from the $300s. Prices change.",
+      },
+      {
+        question: "What amenities does Silverthorne have?",
+        answer:
+          "D.R. Horton lists a resort-style pool, an amenity center, playgrounds, pickleball courts, a community fire pit, outdoor fitness equipment, ponds, and nature walking trails.",
+      },
+      {
+        question: "What schools serve Silverthorne?",
+        answer:
+          "Conroe ISD. D.R. Horton lists Bartlett Elementary, Bozman Intermediate, Stockton Junior High, and Conroe High School. Confirm the lot with the district.",
+      },
+      {
+        question: "Are HOA dues published for Silverthorne?",
+        answer: "No. D.R. Horton does not print HOA dues or a tax rate for Silverthorne. Ask Natalie.",
+      },
+    ],
+  },
+  {
+    slug: "stonebrooke",
+    citySlug: "conroe",
+    name: "Stonebrooke",
+    developer: "Starlight Homes, an Ashton Woods company",
+    address: "9116 Stonebrooke Chase Dr, Conroe, TX 77303",
+    location:
+      "The sales office is 9116 Stonebrooke Chase Dr, Conroe, TX 77303. Starlight Homes says Stonebrooke is near Highway 59 and Interstate 45. The page does not name a developer separate from Starlight Homes.",
+    summary:
+      "Stonebrooke is a Starlight Homes community in Conroe. Starlight Homes is an Ashton Woods company. The page is written for move-in ready homes and, on December 9, 2026, listed six homes marked Ready Now. Starlight lists a neighborhood park. The page says Stonebrooke may include a municipal utility district, along with HOA costs that fund the roads and amenities, and it does not print the amounts. Ask Natalie.",
+    priceNote:
+      "Starlight Homes lists six move-in ready homes from $209,990 to $274,800 (December 2026). The page header shows a monthly payment and does not publish one community starting list price. Prices change.",
+    homes:
+      "Six homes were marked Ready Now on December 9, 2026. Starlight lists 3 to 4 bedroom plans from 1,412 to 2,258 square feet, one and two stories, with 2 to 3 bathrooms and a 2-car garage. Plan names on the page: Odyssey (1,412), Athena (1,499), Voyager (1,826), Discovery (2,121), and Magellan (2,258).",
+    builders: [
+      {
+        name: "Starlight Homes",
+        detail:
+          "An Ashton Woods company. Sales office at 9116 Stonebrooke Chase Dr, Conroe, TX 77303. The header shows a payment starting at $1,564 a month and does not publish one starting list price. Ready Now homes on December 9, 2026: 9510 Travertine Ct reduced from $262,790 to $209,990; 9350 Boulder Blvd reduced from $313,500 to $224,990; 9108 Stonebrooke Chase Dr reduced from $265,800 to $234,990; 9120 Stonebrooke Chase Dr reduced from $272,000 to $239,990; 9112 Stonebrooke Chase Dr reduced from $289,500 to $259,990; and 9380 Boulder Blvd at $274,800. The FAQ mentions $0 down payment options for eligible buyers and does not print the terms. Ask Natalie.",
+      },
+    ],
+    amenities: ["A neighborhood park, which is the amenity Starlight Homes lists"],
+    schoolDistrict: "Confirm zoning with Conroe ISD",
+    schools:
+      "Starlight's Explore Your Area list names nearby schools with distances. It does not call them the zoned schools, and it does not name a district. The nearby names are Bartlett Elementary (3.1 miles), Stockton Junior High (3.9 miles), Bozman Intermediate (4.1 miles), Conroe High School 9th Grade Campus (7.7 miles), and Conroe High School (10.1 miles). Confirm zoning with Conroe ISD. This page does not rate schools.",
+    sources: [
+      { label: "Starlight Homes, Stonebrooke", url: "https://www.starlighthomes.com/houston/stonebrooke" },
+    ],
+    faqs: [
+      {
+        question: "Who builds in Stonebrooke?",
+        answer: "Starlight Homes, an Ashton Woods company. The page does not name a separate developer.",
+      },
+      {
+        question: "Are there move-in ready homes in Stonebrooke?",
+        answer:
+          "Yes. On December 9, 2026 Starlight Homes listed six homes marked Ready Now, priced from $209,990 to $274,800. Inventory changes.",
+      },
+      {
+        question: "What sizes are Stonebrooke homes?",
+        answer: "Starlight lists three to four bedroom homes from 1,412 to 2,258 square feet.",
+      },
+      {
+        question: "What amenities does Stonebrooke have?",
+        answer: "Starlight lists a neighborhood park.",
+      },
+      {
+        question: "What schools serve Stonebrooke?",
+        answer:
+          "Starlight lists nearby schools with distances and does not label them as the zoned schools. Confirm zoning with Conroe ISD. The nearby names on the page are Bartlett Elementary, Stockton Junior High, Bozman Intermediate, the Conroe High School 9th Grade Campus, and Conroe High School.",
+      },
+      {
+        question: "What are the HOA dues in Stonebrooke?",
+        answer:
+          "Starlight says Stonebrooke may include a municipal utility district, along with HOA costs that fund the roads and amenities. The page does not print the amounts. Ask Natalie.",
+      },
+    ],
+  },
+  {
+    slug: "pine-rock-south",
+    citySlug: "conroe",
+    name: "Pine Rock South",
+    developer: "K. Hovnanian Homes",
+    address: "Crockett Martin Road, Conroe, TX 77306",
+    location:
+      "K. Hovnanian's page data lists the street address as Crockett Martin Road, Conroe, TX 77306. The community is offered by K. Hovnanian of Houston II, L.L.C. It is not Steward Estates, which is a different K. Hovnanian community in Conroe.",
+    summary:
+      "Pine Rock South is coming soon. K. Hovnanian says it is a community of new-construction homes coming soon to Conroe, on Crockett Martin Road, with an interest list. Homes are listed from the low $500s on homesites up to 1 acre. The page says low taxes and no MUD tax, and it does not print a tax rate or HOA dues. Ask Natalie. The builder page did not publish a usable photograph of this community. Images there are labeled as other communities or as stock, so this page does not use them.",
+    priceNote:
+      "K. Hovnanian lists single-family homes from the low $500s. The community is coming soon. That wording was on the page checked December 9, 2026. Prices change.",
+    homes:
+      "Coming soon. Single-family homes from the low $500s. The page says homesites up to 1 acre, and also says oversized homesites just under 1 acre. It lists 4 floor plans of up to 2 stories, 5 bedrooms, 4.5 bathrooms, and 3-car or 4-car garages. Select plans feature an extra suite. Interior looks named on the page are Loft, Farmhouse, and Classic.",
+    builders: [
+      {
+        name: "K. Hovnanian Homes",
+        detail:
+          "Coming soon on Crockett Martin Road, offered by K. Hovnanian of Houston II, L.L.C. Single-family homes from the low $500s. The page says low taxes and no MUD tax and does not print a figure. HOA dues are not published. Ask Natalie. No community-specific promotion was published. Ask Natalie about current incentives.",
+      },
+    ],
+    amenities: [
+      "Ask Natalie what is planned. The coming-soon page does not publish an amenity list.",
+    ],
+    schoolDistrict: "Conroe ISD",
+    schools:
+      "K. Hovnanian says Pine Rock South is zoned to Conroe ISD and lists Creighton Elementary, Veterans Memorial Intermediate, Moorhead Junior High, and Caney Creek High School. Confirm the lot with Conroe ISD. This page does not publish school ratings.",
+    sources: [
+      {
+        label: "K. Hovnanian, Pine Rock South",
+        url: "https://www.khov.com/new-construction-homes/texas/conroe/pine-rock-south/",
+      },
+    ],
+    faqs: [
+      {
+        question: "What is Pine Rock South?",
+        answer:
+          "A K. Hovnanian Homes community coming soon on Crockett Martin Road in Conroe, with homes on homesites up to 1 acre. The page says the homesites are also just under 1 acre. Join the builder's interest list, or ask Natalie to watch it with you.",
+      },
+      {
+        question: "What do homes in Pine Rock South start at?",
+        answer: "K. Hovnanian lists single-family homes from the low $500s. The community is coming soon, so that figure can change.",
+      },
+      {
+        question: "What schools serve Pine Rock South?",
+        answer:
+          "Conroe ISD. K. Hovnanian lists Creighton Elementary, Veterans Memorial Intermediate, Moorhead Junior High, and Caney Creek High School. Confirm the lot with the district.",
+      },
+      {
+        question: "Is there a MUD tax in Pine Rock South?",
+        answer:
+          "K. Hovnanian says the community has low taxes and no MUD tax. The page does not print a tax rate, and it does not publish HOA dues. Ask Natalie.",
+      },
+    ],
+  },
+  {
     slug: "woodforest",
     citySlug: "montgomery",
     name: "Woodforest",
@@ -812,6 +1210,72 @@ const communities: NewHomeCommunity[] = [
         question: "What schools does Two Step Farm name?",
         answer:
           "The homepage says Montgomery ISD and does not list campuses. A Perry Homes plan page lists Keenan Elementary, Oak Hills Junior High, and Lake Creek High School. Confirm the lot with the district.",
+      },
+    ],
+  },
+  {
+    slug: "briarley",
+    citySlug: "montgomery",
+    name: "Briarley",
+    developer: "J. Patrick Homes",
+    address: "126 Plott Hound Drive, Montgomery, TX 77316",
+    location:
+      "J. Patrick Homes says Briarley is a planned community in Montgomery, just minutes from Lake Conroe. The model is 126 Plott Hound Drive, Montgomery, TX 77316. Directions on the page: take TX-249 North to FM 149 North, continue to Plott Hound Drive, and follow signs to the model home park.",
+    summary:
+      "Briarley is a J. Patrick Homes community in Montgomery, just minutes from Lake Conroe. The model is at 126 Plott Hound Drive. Homes are listed from the $680s, at about 3,488 to 5,580 square feet. The page lists nature trails, a future pool, a future amenity center, a future fitness center, and a location near Lake Conroe. HOA dues are $1,200 a year through Sterling Association Services. The tax rate is not published. Ask Natalie.",
+    priceNote:
+      "J. Patrick Homes lists single-family homes from the $680s. Plans on the same page include the McKenzie II at $674,990. Checked December 9, 2026. Prices change.",
+    homes:
+      "From the $680s, about 3,488 to 5,580 square feet, with 3 to 6 bedrooms, 2.5 to 6 bathrooms, 3-car or 4-car garages, one and two stories, and 14 floor plans. Plans shown on December 9, 2026 include the McKenzie II at $674,990 (3,578 square feet), the Oxford at $682,990 (3,600 square feet), the Madison at $683,990 (3,488 square feet), and the Raleigh at $688,990 (3,530 square feet).",
+    builders: [
+      {
+        name: "J. Patrick Homes",
+        detail:
+          "Model at 126 Plott Hound Drive, Montgomery, TX 77316. Single-family homes from the $680s, about 3,488 to 5,580 square feet. HOA dues are $1,200 a year through Sterling Association Services. The tax rate is not published. Ask Natalie. No promotion with terms was printed on the Briarley page. Ask Natalie about current incentives.",
+      },
+    ],
+    amenities: [
+      "Nature trails",
+      "Future pool",
+      "Future amenity center",
+      "Future fitness center",
+      "Near Lake Conroe",
+    ],
+    schoolDistrict: "Montgomery ISD",
+    schools:
+      "J. Patrick Homes lists Montgomery Elementary, Montgomery Junior High, and Montgomery High School. Confirm the lot with Montgomery ISD. This page does not publish school ratings.",
+    sources: [
+      { label: "J. Patrick Homes, Briarley", url: "https://www.jpatrickhomes.com/communities/briarley/" },
+    ],
+    faqs: [
+      {
+        question: "Who builds in Briarley?",
+        answer: "J. Patrick Homes. The model is at 126 Plott Hound Drive, Montgomery, TX 77316.",
+      },
+      {
+        question: "What do homes in Briarley start at?",
+        answer:
+          "J. Patrick Homes says single-family homes start from the $680s, at about 3,488 to 5,580 square feet, with 3 to 6 bedrooms. The plans shown on December 9, 2026 include the McKenzie II at $674,990. Prices change.",
+      },
+      {
+        question: "Where is Briarley?",
+        answer:
+          "126 Plott Hound Drive, Montgomery, TX 77316, minutes from Lake Conroe. From TX-249 North, take FM 149 North to Plott Hound Drive.",
+      },
+      {
+        question: "What schools serve Briarley?",
+        answer:
+          "Montgomery ISD. J. Patrick Homes lists Montgomery Elementary, Montgomery Junior High, and Montgomery High School. Confirm the lot with the district.",
+      },
+      {
+        question: "What are the HOA dues in Briarley?",
+        answer:
+          "J. Patrick Homes lists Sterling Association Services and dues of $1,200 a year. The tax rate is not published. Ask Natalie.",
+      },
+      {
+        question: "What amenities does Briarley list?",
+        answer:
+          "Nature trails, a future pool, a future amenity center, a future fitness center, and a location near Lake Conroe.",
       },
     ],
   },
@@ -2588,7 +3052,7 @@ export function communitiesForCity(citySlug: string) {
 }
 
 /** Content date for sitemap lastmod. Not a build clock. */
-export const newHomesContentDate = "2026-11-08";
+export const newHomesContentDate = "2026-12-09";
 
 export function newHomePaths() {
   return [
