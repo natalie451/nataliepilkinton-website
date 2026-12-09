@@ -339,7 +339,7 @@ export const relocationCities: RelocationCity[] = [
     },
     newHomesPath: "/new-homes/conroe",
     overview: [
-      "Conroe's new-home pages on this site cluster along SH 242 and I-45, on the north side of The Woodlands. They cover ARTAVIA, Evergreen, Grand Central Park, Harper's Preserve, and Stewart's Ranch, plus a link to The Woodlands Hills.",
+      "Conroe's new-home pages on this site cluster along SH 242 and I-45, on the north side of The Woodlands. They cover ARTAVIA, Evergreen, Grand Central Park, Harper's Preserve, Stewart's Ranch, Cielo, Madeley Creek Preserve, Hills of Westlake, Silverthorne, Stonebrooke, and Pine Rock South, plus a link to The Woodlands Hills.",
       "Natalie is based in Spring and works with buyers moving to Conroe. She is a REALTOR, not a lender.",
     ],
     commute: [
@@ -347,12 +347,12 @@ export const relocationCities: RelocationCity[] = [
       "This page does not publish drive times. Ask Natalie about the community and the office you need to reach.",
     ],
     lifestyle: [
-      "Lake Conroe is north of the SH 242 corridor these pages cover. The Woodlands is to the south. The Woodlands Hills, linked from the Conroe page, is in both Conroe and Willis and is not the same as The Woodlands.",
+      "Lake Conroe is north of the SH 242 corridor these pages cover. Hills of Westlake is the Conroe community D.R. Horton places off Highway 105, minutes from the lake. The Woodlands is to the south. The Woodlands Hills, linked from the Conroe page, is in both Conroe and Willis and is not the same as The Woodlands.",
       "Ask Natalie if you want to be closer to the lake, closer to The Woodlands, or along SH 242. This page does not rank those choices.",
     ],
     districts: ["Conroe ISD", "Willis ISD"],
     schools: [
-      "ARTAVIA and Evergreen name Conroe ISD on this site. The Woodlands Hills names Willis ISD. Other Conroe communities on this site tell buyers to confirm the homesite.",
+      "ARTAVIA, Evergreen, Cielo, Hills of Westlake, Silverthorne, and Pine Rock South name Conroe ISD on this site. Madeley Creek Preserve names Willis ISD, and the builder documents do not agree on the elementary and middle school names. Stonebrooke lists nearby schools and does not label them as zoned. The Woodlands Hills names Willis ISD. Grand Central Park, Harper's Preserve, and Stewart's Ranch tell buyers to confirm the homesite.",
       "Ask Natalie to confirm the district and campus. This page does not rate schools.",
     ],
   },
@@ -509,7 +509,7 @@ export const relocationCities: RelocationCity[] = [
     },
     newHomesPath: "/new-homes/montgomery",
     overview: [
-      "Montgomery's new-home pages name Lake Conroe, FM 2854, and FM 1488. Woodforest and Fairwater sit south of Lake Conroe. Two Step Farm is north of FM 1488, between I-45 and Highway 249.",
+      "Montgomery's new-home pages name Lake Conroe, FM 2854, and FM 1488. Woodforest and Fairwater sit south of Lake Conroe. Two Step Farm is north of FM 1488, between I-45 and Highway 249. Briarley is minutes from Lake Conroe, with a model on Plott Hound Drive.",
       "Natalie helps people moving to Montgomery. She is a REALTOR with HomeRock Realty in Spring.",
     ],
     commute: [
@@ -517,12 +517,12 @@ export const relocationCities: RelocationCity[] = [
       "This page does not publish drive times. Ask Natalie about the side of Lake Conroe, or the FM 1488 address, you are considering.",
     ],
     lifestyle: [
-      "Woodforest is the large Johnson Development community. Fairwater is the smaller community on FM 2854. Two Step Farm is the community north of FM 1488.",
+      "Woodforest is the large Johnson Development community. Fairwater is the smaller community on FM 2854. Two Step Farm is the community north of FM 1488. Briarley is the J. Patrick Homes community minutes from Lake Conroe.",
       "Ask Natalie whether you want to be near the lake or farther south toward The Woodlands. This page does not rank them.",
     ],
     districts: ["Conroe ISD", "Montgomery ISD"],
     schools: [
-      "Woodforest names both Conroe ISD and Montgomery ISD and tells buyers to confirm which side of the line a homesite is on. Two Step Farm names Montgomery ISD. Fairwater's page says Montgomery ISD was named in a 2020 opening notice and tells buyers to confirm the current zone.",
+      "Woodforest names both Conroe ISD and Montgomery ISD and tells buyers to confirm which side of the line a homesite is on. Two Step Farm names Montgomery ISD. Fairwater's page says Montgomery ISD was named in a 2020 opening notice and tells buyers to confirm the current zone. Briarley names Montgomery ISD, including Montgomery Elementary, Montgomery Junior High, and Montgomery High School. Confirm the lot.",
       "Ask Natalie to confirm the address. This page does not rate schools.",
     ],
   },

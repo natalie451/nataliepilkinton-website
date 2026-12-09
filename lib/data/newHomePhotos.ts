@@ -292,6 +292,69 @@ export const communityGalleries: Record<string, CommunityGallery> = {
       {"src":"/new-homes/stewarts-ranch/hero.webp","alt":"Single-story stone home published on the Meritage Homes Stewart's Ranch page","width":1600,"height":1200},
     ],
   },
+  cielo: {
+    creditName: "Cielo",
+    creditUrl: "https://www.cieloconroe.com/",
+    photos: [
+      {"src":"/new-homes/cielo/hero.webp","alt":"Two-story brick and white home published on the Cielo site","width":1800,"height":1200},
+      {"src":"/new-homes/cielo/home-stone.webp","alt":"Two-story brick and stone home published on the Cielo site","width":1800,"height":1192},
+      {"src":"/new-homes/cielo/landing.webp","alt":"Covered pavilion and picnic tables at The Landing in Cielo","width":1800,"height":1012},
+      {"src":"/new-homes/cielo/aerial-amenity.webp","alt":"Aerial of the pickleball courts and The Landing at Cielo","width":550,"height":310},
+      {"src":"/new-homes/cielo/playground.webp","alt":"Playground at The Landing in Cielo","width":553,"height":310},
+      {"src":"/new-homes/cielo/aerial.webp","alt":"Aerial of Cielo with the community monument, homes, and the on-site school","width":1800,"height":1350},
+      {"src":"/new-homes/cielo/green.webp","alt":"Walking path and lawn in a Cielo community photo","width":1800,"height":1202},
+      {"src":"/new-homes/cielo/school.webp","alt":"Janet Bartlett Elementary in a photo from the Cielo gallery","width":1800,"height":1202},
+    ],
+  },
+  "madeley-creek-preserve": {
+    creditName: "Beazer Homes",
+    creditUrl: "https://www.beazer.com/houston-TX/conroe/madeley-creek",
+    photos: [
+      {"src":"/new-homes/madeley-creek-preserve/hero.webp","alt":"Two-story brick home published on the Beazer Homes Madeley Creek Preserve page","width":1800,"height":1350},
+    ],
+  },
+  "hills-of-westlake": {
+    creditName: "D.R. Horton",
+    creditUrl: "https://www.drhorton.com/texas/houston/conroe/hills-of-westlake",
+    photos: [
+      {"src":"/new-homes/hills-of-westlake/hero.webp","alt":"Brick and stone home published by D.R. Horton for Hills of Westlake","width":1150,"height":648},
+      {"src":"/new-homes/hills-of-westlake/pool.webp","alt":"Community pool at Hills of Westlake, published by D.R. Horton","width":1150,"height":648},
+      {"src":"/new-homes/hills-of-westlake/pool-pavilion.webp","alt":"Pool and pavilion at Hills of Westlake, published by D.R. Horton","width":1150,"height":648},
+      {"src":"/new-homes/hills-of-westlake/playground.webp","alt":"Playground at Hills of Westlake, published by D.R. Horton","width":1150,"height":648},
+      {"src":"/new-homes/hills-of-westlake/swings.webp","alt":"Playground and swings at Hills of Westlake, published by D.R. Horton","width":1150,"height":648},
+    ],
+  },
+  silverthorne: {
+    creditName: "D.R. Horton",
+    creditUrl: "https://www.drhorton.com/texas/houston/conroe/silverthorne",
+    photos: [
+      {"src":"/new-homes/silverthorne/hero.webp","alt":"White farmhouse-style home published by D.R. Horton for Silverthorne","width":1149,"height":648},
+      {"src":"/new-homes/silverthorne/monument.webp","alt":"Silverthorne community monument","width":1040,"height":586},
+      {"src":"/new-homes/silverthorne/amenity.webp","alt":"Amenity center published on the D.R. Horton Silverthorne page","width":1072,"height":604},
+      {"src":"/new-homes/silverthorne/pool.webp","alt":"Resort-style pool at Silverthorne, published by D.R. Horton","width":1150,"height":648},
+      {"src":"/new-homes/silverthorne/pickleball.webp","alt":"Pickleball court at Silverthorne, published by D.R. Horton","width":1150,"height":648},
+      {"src":"/new-homes/silverthorne/playground.webp","alt":"Playground at Silverthorne, published by D.R. Horton","width":1150,"height":648},
+      {"src":"/new-homes/silverthorne/fire-pit.webp","alt":"Community fire pit at Silverthorne, published by D.R. Horton","width":1150,"height":648},
+      {"src":"/new-homes/silverthorne/fitness.webp","alt":"Outdoor fitness equipment at Silverthorne, published by D.R. Horton","width":1600,"height":900},
+    ],
+  },
+  stonebrooke: {
+    creditName: "Starlight Homes",
+    creditUrl: "https://www.starlighthomes.com/houston/stonebrooke",
+    photos: [
+      {"src":"/new-homes/stonebrooke/hero.webp","alt":"Voyager elevation published on the Starlight Homes Stonebrooke page","width":1800,"height":1198},
+      {"src":"/new-homes/stonebrooke/discovery.webp","alt":"Discovery elevation published on the Starlight Homes Stonebrooke page","width":1800,"height":1250},
+      {"src":"/new-homes/stonebrooke/magellan.webp","alt":"Magellan elevation published on the Starlight Homes Stonebrooke page","width":1800,"height":1120},
+      {"src":"/new-homes/stonebrooke/monument.webp","alt":"Stonebrooke community monument","width":1800,"height":1350},
+    ],
+  },
+  briarley: {
+    creditName: "J. Patrick Homes",
+    creditUrl: "https://www.jpatrickhomes.com/communities/briarley/",
+    photos: [
+      {"src":"/new-homes/briarley/hero.webp","alt":"Rear exterior of a Briarley home published by J. Patrick Homes","width":1800,"height":1200},
+    ],
+  },
   "two-step-farm": {
     creditName: "Two Step Farm",
     creditUrl: "https://twostepfarm.com/",
