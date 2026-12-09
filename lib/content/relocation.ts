@@ -25,6 +25,8 @@ export type RelocationCity = {
   photo?: RelocationPhoto;
   /** New-construction city page when one exists. */
   newHomesPath: string | null;
+  /** Community pages to link from the new-construction section. */
+  communityLinks?: { href: string; label: string }[];
   overview: string[];
   commute: string[];
   lifestyle: string[];
@@ -319,7 +321,7 @@ export const relocationCities: RelocationCity[] = [
     districts: [],
     schools: [
       "This site does not publish a school-district list for The Woodlands itself. Nearby pages name Conroe ISD for some Spring and Conroe communities, and Willis ISD for The Woodlands Hills.",
-      "The Woodlands Hills is a different place. It sits in Conroe and Willis, not in The Woodlands. Ask Natalie which district covers the address you are considering. This page does not rate schools.",
+      "The Woodlands Hills is a different place. It is a Conroe community, not part of The Woodlands. Ask Natalie which district covers the address you are considering. This page does not rate schools.",
     ],
   },
   {
@@ -338,8 +340,14 @@ export const relocationCities: RelocationCity[] = [
       creditUrl: "https://artaviatx.com/",
     },
     newHomesPath: "/new-homes/conroe",
+    communityLinks: [
+      {
+        href: "/new-homes/conroe/the-woodlands-hills",
+        label: "The Woodlands Hills, a Conroe new-construction community",
+      },
+    ],
     overview: [
-      "Conroe's new-home pages on this site cluster along SH 242 and I-45, on the north side of The Woodlands. They cover ARTAVIA, Evergreen, Grand Central Park, Harper's Preserve, and Stewart's Ranch, plus a link to The Woodlands Hills.",
+      "Conroe's new-home pages on this site cluster along SH 242 and I-45, on the north side of The Woodlands. They cover ARTAVIA, Evergreen, Grand Central Park, Harper's Preserve, Stewart's Ranch, and The Woodlands Hills.",
       "Natalie is based in Spring and works with buyers moving to Conroe. She is a REALTOR, not a lender.",
     ],
     commute: [
@@ -347,7 +355,7 @@ export const relocationCities: RelocationCity[] = [
       "This page does not publish drive times. Ask Natalie about the community and the office you need to reach.",
     ],
     lifestyle: [
-      "Lake Conroe is north of the SH 242 corridor these pages cover. The Woodlands is to the south. The Woodlands Hills, linked from the Conroe page, is in both Conroe and Willis and is not the same as The Woodlands.",
+      "Lake Conroe is north of the SH 242 corridor these pages cover. The Woodlands is to the south. The Woodlands Hills is a Conroe new-construction community on this site, and it is not the same as The Woodlands.",
       "Ask Natalie if you want to be closer to the lake, closer to The Woodlands, or along SH 242. This page does not rank those choices.",
     ],
     districts: ["Conroe ISD", "Willis ISD"],

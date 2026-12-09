@@ -119,11 +119,19 @@ export default async function NewHomeCityPage({ params }: { params: Promise<Para
         <Container>
           <p className="max-w-[46rem] text-gray-dark">{city.summary}</p>
           <h2 className="sr-only">Communities in {city.name}</h2>
-          <div className="mt-xl grid grid-cols-2 gap-lg max-md:grid-cols-1">
-            {primary.map((community) => (
-              <CommunityPhotoCard key={community.slug} community={community} />
-            ))}
-          </div>
+          {primary.length > 0 ? (
+            <div className="mt-xl grid grid-cols-2 gap-lg max-md:grid-cols-1">
+              {primary.map((community) => (
+                <CommunityPhotoCard key={community.slug} community={community} />
+              ))}
+            </div>
+          ) : city.emptyCommunityLink ? (
+            <p className="mt-lg mb-0 max-w-[46rem]">
+              <Link href={city.emptyCommunityLink.href} className="font-semibold text-blue">
+                {city.emptyCommunityLink.label}
+              </Link>
+            </p>
+          ) : null}
         </Container>
       </Section>
 
