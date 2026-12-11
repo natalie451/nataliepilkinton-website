@@ -5,6 +5,7 @@
  */
 
 import { pass2Communities } from "@/lib/data/newHomesPass2";
+import { tollPerryCommunities } from "@/lib/data/newHomesTollPerry";
 
 export type NewHomeSource = {
   label: string;
@@ -14,6 +15,8 @@ export type NewHomeSource = {
 export type NewHomeBuilder = {
   name: string;
   detail: string;
+  /** Optional in-page anchor, used when one card covers a second section. */
+  id?: string;
 };
 
 export type NewHomeFaq = {
@@ -80,14 +83,14 @@ export const newHomeCities: NewHomeCity[] = [
     name: "Montgomery",
     headline: "Lake Conroe, FM 2854, and FM 1488",
     summary:
-      "Woodforest and Fairwater sit south of Lake Conroe. Woodforest is the large Johnson Development community. Fairwater is the smaller Forestar community on FM 2854. Two Step Farm is the Oxland Group community north of FM 1488, between I-45 and Highway 249. Briarley is the J. Patrick Homes community in Montgomery, minutes from Lake Conroe.",
+      "Woodforest and Fairwater sit south of Lake Conroe. Woodforest is the large Johnson Development community. Fairwater is the smaller Forestar community on FM 2854. Two Step Farm is the Oxland Group community north of FM 1488, between I-45 and Highway 249. Briarley is the J. Patrick Homes community in Montgomery, minutes from Lake Conroe, and Perry Homes also publishes homes there. Walden Creek is the Lake Conroe-area community where Perry Homes and David Weekley publish homes.",
   },
   {
     slug: "willis",
     name: "Willis",
     headline: "I-45 north of Conroe, along FM 830",
     summary:
-      "Willis is the north end of this new-home corridor. The Woodlands Hills, a Howard Hughes community, has neighborhoods in both Willis and Conroe and is zoned to Willis ISD.",
+      "Willis is the north end of this new-home corridor. The Woodlands Hills, a Howard Hughes community, has neighborhoods in both Willis and Conroe and is zoned to Willis ISD. Regency at Chambers Creek is a Toll Brothers 55+ community in Willis.",
   },
   {
     slug: "spring",
@@ -101,14 +104,14 @@ export const newHomeCities: NewHomeCity[] = [
     name: "Cypress",
     headline: "Northwest Houston, from FM 529 to Tuckerton",
     summary:
-      "Cypress new construction here means Bridgeland, Towne Lake, and Marvida. Elyson uses a Katy address and has its own page under Katy.",
+      "Cypress new construction here means Bridgeland, Towne Lake, and Marvida, plus Toll Brothers at Dunham Pointe and the coming-soon Watersong community announced December 10, 2026. Elyson uses a Katy address and has its own page under Katy.",
   },
   {
     slug: "waller",
     name: "Waller",
     headline: "Waller ISD and Waller County, including Hockley and Brookshire",
     summary:
-      "The City of Waller is small. The new-home searches that use the Waller name usually mean Waller ISD in Hockley, or Waller County communities sold from Brookshire and the west Katy edge. Dellrose and Everly use Hockley addresses and Waller ISD. Sunterra and Sunterra Lakes are the Waller County communities.",
+      "The City of Waller is small. The new-home searches that use the Waller name usually mean Waller ISD in Hockley, or Waller County communities sold from Brookshire and the west Katy edge. Dellrose, Everly, Jubilee, and The Grand Prairie use Hockley addresses and Waller ISD. Sunterra and Sunterra Lakes are the Waller County communities.",
   },
   {
     slug: "porter",
@@ -143,14 +146,14 @@ export const newHomeCities: NewHomeCity[] = [
     name: "Katy",
     headline: "FM 529, the Grand Parkway, and Fulshear south of I-10",
     summary:
-      "Elyson and Cane Island are north of Interstate 10. Sunterra and Sunterra Lakes are linked here and filed under Waller. Cross Creek West, Tamarron, and Jordan Ranch are in Fulshear, south of I-10, and are linked here with their full pages under Fulshear.",
+      "Elyson, Cane Island, Grange, and Legacy Prairie at Katy Court are the Katy-address communities. Sunterra and Sunterra Lakes are linked here and filed under Waller. Cross Creek West, Tamarron, Jordan Ranch, Pecan Ridge, Heritage Bend, and Fulshear Lakes are in Fulshear, south of I-10, and are linked here with their full pages under Fulshear.",
   },
   {
     slug: "magnolia",
     name: "Magnolia",
     headline: "SH 249, FM 1488, and FM 1486",
     summary:
-      "Audubon and COLTON are the Magnolia-area master plans with current community sites. Audubon uses a Magnolia address at SH 249 and FM 1488. COLTON uses a Todd Mission address at SH 249 and FM 1486 and publishes Magnolia ISD schools.",
+      "Audubon, COLTON, Kresston, Wildtree, Woodhavyn, and Escondido are the Magnolia-area communities with pages here. Audubon uses a Magnolia address at SH 249 and FM 1488. COLTON uses a Todd Mission address at SH 249 and FM 1486 and publishes Magnolia ISD schools. Kresston's welcome center uses a Montgomery address.",
   },
   {
     slug: "humble",
@@ -178,14 +181,14 @@ export const newHomeCities: NewHomeCity[] = [
     name: "Fulshear",
     headline: "FM 359, Jordan Road, and the Katy Freeway",
     summary:
-      "Cross Creek West, Tamarron, and Jordan Ranch are Fulshear communities with current builder pages that name prices and Lamar CISD. All three are south of I-10 and are also linked from the Katy page.",
+      "Cross Creek West, Tamarron, Jordan Ranch, Pecan Ridge, Heritage Bend, and Fulshear Lakes are Fulshear communities with pages here. Heritage Bend is coming soon. The established pages name Lamar CISD. They are south of I-10 and are also linked from the Katy page.",
   },
   {
     slug: "missouri-city",
     name: "Missouri City",
     headline: "Fort Bend Parkway and Highway 6",
     summary:
-      "Sienna is the Johnson Development community in Missouri City with a current builder directory, published prices, and Fort Bend ISD schools inside the community. Riverstone's sales office is in Sugar Land and is linked here.",
+      "Sienna is the Johnson Development community in Missouri City with a current builder directory, published prices, and Fort Bend ISD schools inside the community. Regency at Sienna, a Toll Brothers 55+ section, is described on the Sienna page. Riverstone's sales office is in Sugar Land and is linked here.",
   },
   {
     slug: "manvel",
@@ -206,7 +209,7 @@ export const newHomeCities: NewHomeCity[] = [
     name: "Richmond",
     headline: "Fort Bend County, along the Grand Parkway and US 59",
     summary:
-      "Harvest Green, Veranda, and Briscoe Falls have official pages that name a builder, a from-price, and a school district. Harvest Green and Veranda name Fort Bend ISD or Lamar CISD on their own sites. Briscoe Falls is a KB Home community in Lamar CISD.",
+      "Harvest Green, Veranda, and Briscoe Falls have official pages that name a builder, a from-price, and a school district. Evergrove, Revera, and StoneCreek Estates are the additional Richmond pages, with Toll Brothers, and with Perry Homes at Revera and StoneCreek Estates. Briscoe Falls is a KB Home community in Lamar CISD.",
   },
   {
     slug: "pearland",
@@ -241,7 +244,7 @@ export const newHomeCities: NewHomeCity[] = [
     name: "Mont Belvieu",
     headline: "Barbers Hill ISD, near the Grand Parkway",
     summary:
-      "Grand Oaks by Century Communities and Riceland by Autograph Homes both publish a from-price and Barbers Hill ISD.",
+      "Grand Oaks by Century Communities and Riceland by Autograph Homes both publish a from-price and Barbers Hill ISD. Perry Homes also publishes homes at Riceland.",
   },
   {
     slug: "huntsville",
@@ -474,7 +477,7 @@ const communities: NewHomeCommunity[] = [
     location:
       "The Evergreen homepage says the community is a 740-acre Shea Homes community at the northwest corner of FM 242 and FM 1314 in Conroe. From I-45, the connect page says to take FM 242 east and proceed 5 miles. Evergreen is on the left. Shea lists The Arbor amenity village at 16305 Gulf Coast Road, Conroe, TX 77302, and a Trilogy model gallery at 16135 Reunion Rd., Conroe, TX 77302.",
     summary:
-      "Evergreen is Shea Homes' 740-acre master-planned community in Conroe, at FM 242 and FM 1314. The community map says about 2,000 homes at completion, on homesites from 40 feet to 70 feet, with Shea Homes, Perry Homes, Highland Homes, and Chesmar Homes. Trilogy Evergreen is the 55+ section Shea calls Converde on the builders page.",
+      "Evergreen is Shea Homes' 740-acre master-planned community in Conroe, at FM 242 and FM 1314. The community map says about 2,000 homes at completion, on homesites from 40 feet to 70 feet, with Shea Homes, Perry Homes, Highland Homes, and Chesmar Homes. Toll Brothers lists a coming-soon section here, anticipated in the mid $500s. Trilogy Evergreen is the 55+ section Shea calls Converde on the builders page.",
     priceNote:
       "Trilogy Evergreen is priced from $334,950. Shea Homes lists the 40-foot collection from $334,990, the 45-foot from $361,990, the 50-foot from $386,990, the 55-foot from $439,990, the 60-foot from $505,990, and the 70-foot from $605,990. Highland Homes lists the Portofino plan starting at $346,990. Chesmar lists the 40-foot collection from $350,000 and the 60-foot collection from $490,000. Perry Homes lists the 50-foot section from the $440s and the 70-foot section from the $670s. Prices change.",
     homes:
@@ -505,6 +508,11 @@ const communities: NewHomeCommunity[] = [
         detail:
           "Shea's 55+ section, also called Converde on the Evergreen builders page. Priced from $334,950, about 1,514 to 2,524 square feet, single story. Model gallery at 16135 Reunion Rd., Conroe, TX 77302. The collection pages print Founders Circle credits of $20,000, $25,000, and $35,000.",
       },
+      {
+        name: "Toll Brothers",
+        detail:
+          "Coming soon, checked December 10, 2026. Anticipated in the mid $500s, about 3,078 to 3,634 square feet. Sales address 12433 Everleaf Ln, Conroe, TX 77302. Conroe ISD, with Mittie J. Campbell Elementary on site and The Arbor amenity complex. No Year-End Savings Event was listed. Ask Natalie about current incentives.",
+      },
     ],
     amenities: [
       "The Arbor amenity village at 16305 Gulf Coast Road, with a clubhouse, playground, pickleball courts, and event space",
@@ -532,6 +540,7 @@ const communities: NewHomeCommunity[] = [
       { label: "Chesmar Homes Evergreen 40s", url: "https://www.chesmar.com/texas/houston-new-homes/conroe/evergreen-40s/" },
       { label: "Chesmar Homes Evergreen 60s", url: "https://www.chesmar.com/texas/houston-new-homes/conroe/evergreen-60s/" },
       { label: "Chesmar Homes incentives", url: "https://www.chesmar.com/incentives/" },
+      { label: "Toll Brothers at Evergreen", url: "https://www.tollbrothers.com/luxury-homes-for-sale/Texas/Toll-Brothers-at-Evergreen" },
     ],
     faqs: [
       {
@@ -542,7 +551,7 @@ const communities: NewHomeCommunity[] = [
       {
         question: "What do new homes in Evergreen cost?",
         answer:
-          "Shea Homes lists collections from $334,990, and Trilogy Evergreen from $334,950. Highland, Chesmar, and Perry publish their own starting prices on their Evergreen pages. Confirm the homesite.",
+          "Shea Homes lists collections from $334,990, and Trilogy Evergreen from $334,950. Highland, Chesmar, and Perry publish their own starting prices on their Evergreen pages. Toll Brothers lists a coming-soon section anticipated in the mid $500s. Confirm the homesite.",
       },
       {
         question: "What schools does Evergreen name?",
@@ -1231,7 +1240,12 @@ const communities: NewHomeCommunity[] = [
       {
         name: "J. Patrick Homes",
         detail:
-          "Model at 126 Plott Hound Drive, Montgomery, TX 77316. Single-family homes from the $680s, about 3,488 to 5,580 square feet. HOA dues are $1,200 a year through Sterling Association Services. The tax rate is not published. Ask Natalie. No promotion with terms was printed on the Briarley page. Ask Natalie about current incentives.",
+          "Model at 126 Plott Hound Drive, Montgomery, TX 77316. Single-family homes from the $680s, about 3,488 to 5,580 square feet. HOA dues are $1,200 a year through Sterling Association Services. The tax rate is not published. Ask Natalie. No promotion with terms was printed on the Briarley page. Ask Natalie about current J. Patrick incentives.",
+      },
+      {
+        name: "Perry Homes",
+        detail:
+          "Checked December 10, 2026. Now open. 60-foot homesites from the $530s and 70-foot homesites from the $600s. Ask Natalie for the Perry model address.",
       },
     ],
     amenities: [
@@ -1246,11 +1260,13 @@ const communities: NewHomeCommunity[] = [
       "J. Patrick Homes lists Montgomery Elementary, Montgomery Junior High, and Montgomery High School. Confirm the lot with Montgomery ISD. This page does not publish school ratings.",
     sources: [
       { label: "J. Patrick Homes, Briarley", url: "https://www.jpatrickhomes.com/communities/briarley/" },
+      { label: "Perry Homes at Briarley", url: "https://www.perryhomes.com/new-homes/texas/houston/briarley" },
     ],
     faqs: [
       {
         question: "Who builds in Briarley?",
-        answer: "J. Patrick Homes. The model is at 126 Plott Hound Drive, Montgomery, TX 77316.",
+        answer:
+          "J. Patrick Homes lists the model at 126 Plott Hound Drive. Perry Homes also publishes homes here, checked December 10, 2026: 60-foot homesites from the $530s and 70-foot homesites from the $600s, marked Now Open. Ask Natalie which model to see first.",
       },
       {
         question: "What do homes in Briarley start at?",
@@ -1408,11 +1424,15 @@ const communities: NewHomeCommunity[] = [
     summary:
       "Woodson's Reserve is a 692-acre community in Spring with two builders still publishing new homes: Toll Brothers and Tri Pointe Homes. The community site says Grand Oaks High School and Clark Intermediate School are on site.",
     priceNote:
-      "The community builder page says Toll Brothers homes start in the mid $400s and Tri Pointe Homes start in the low $400s. Tri Pointe's own page says plans run about 2,128 to 5,316 square feet, with 3 to 5 bedrooms. Prices change.",
+      "Checked December 10, 2026, Toll Brothers lists homes from $404,995, with five collections. The community builder page had said Toll starts in the mid $400s and Tri Pointe Homes starts in the low $400s. Tri Pointe's own page says plans run about 2,128 to 5,316 square feet, with 3 to 5 bedrooms. Prices change.",
     homes:
       "692 acres, with Toll Brothers describing 4.7 acres of amenities and more than 115 acres of preserved nature. Tri Pointe says it sells 45-foot, 50-foot, 60-foot, 70-foot, and 80-foot home collections.",
     builders: [
-      { name: "Toll Brothers", detail: "New homes starting in the mid $400s, as listed on the community builder page" },
+      {
+        name: "Toll Brothers",
+        detail:
+          "Checked December 10, 2026. From $404,995, with five collections. The community builder page had listed Toll from the mid $400s.",
+      },
       {
         name: "Tri Pointe Homes",
         detail: "From the low $400s. About 2,128 to 5,316 square feet, 3 to 5 bedrooms, 2 to 5 baths",
@@ -1438,7 +1458,7 @@ const communities: NewHomeCommunity[] = [
       {
         question: "Who is building in Woodson's Reserve?",
         answer:
-          "The community builder page lists Toll Brothers, from the mid $400s, and Tri Pointe Homes, from the low $400s. Tri Pointe publishes plans of about 2,128 to 5,316 square feet on 45-foot to 80-foot collections.",
+          "Checked December 10, 2026, Toll Brothers lists five collections from $404,995. Tri Pointe Homes is listed from the low $400s, with plans of about 2,128 to 5,316 square feet on 45-foot to 80-foot collections.",
       },
       {
         question: "Which schools are inside Woodson's Reserve?",
@@ -2182,7 +2202,11 @@ const communities: NewHomeCommunity[] = [
     builders: [
       { name: "Lennar", detail: "From the $210s on 40-foot homesites, with other Lennar collections listed from the $220s, $280s, $320s, and $400s" },
       { name: "M/I Homes", detail: "From the $300s on 50-foot homesites. A model address on the page is 23408 Sentosa Bluff Court" },
-      { name: "Perry Homes", detail: "From the $460s on 55-foot homesites and from the $480s on 65-foot homesites" },
+      {
+        name: "Perry Homes",
+        detail:
+          "The Friendswood page prints Perry from the $460s on 55-foot homesites and from the $480s on 65-foot homesites. Perry's Tavola sales-center page returned a 404 on December 10, 2026, and Tavola is not on Perry's active Houston community list. Ask Natalie about current availability rather than assuming Perry is selling here.",
+      },
       { name: "Westin Homes", detail: "From the $490s on 55-foot homesites" },
     ],
     amenities: [
@@ -2200,7 +2224,7 @@ const communities: NewHomeCommunity[] = [
       {
         question: "Who is building in Tavola?",
         answer:
-          "The Friendswood Development page lists Lennar, M/I Homes, Perry Homes, and Westin Homes. Printed starting prices run from the $210s for a Lennar 40-foot homesite to the $490s for Westin. Confirm which of those collections are still selling.",
+          "The Friendswood Development page lists Lennar, M/I Homes, Perry Homes, and Westin Homes. Perry's Tavola page returned a 404 on December 10, 2026, and Tavola is not on Perry's active Houston list. Ask Natalie about current Perry availability. Confirm which of the other collections are still selling.",
       },
       {
         question: "What schools does Tavola name?",
@@ -2274,12 +2298,16 @@ const communities: NewHomeCommunity[] = [
     summary:
       "Oakhill Reserve is a new Tomball community with Tri Pointe Homes and Toll Brothers both publishing homes. Both say the community is in Tomball ISD.",
     priceNote:
-      "Tri Pointe lists homes from the high $300s, with a 50-foot collection from the mid $400s. Toll Brothers lists the Foxtail Collection from $349,995 and the Longleaf Collection from $449,995. An April 2026 Toll Brothers announcement said pricing starts from the upper $300,000s.",
+      "Tri Pointe lists homes from the high $300s, with a 50-foot collection from the mid $400s. Checked December 10, 2026, Toll Brothers lists the Foxtail Collection from $339,995. Longleaf was previously listed from $449,995. Ask Natalie for the current Longleaf price.",
     homes:
       "Tri Pointe: 45-foot plans about 2,128 to 2,931 square feet, and 50-foot plans about 2,391 to 3,289 square feet. Toll Brothers: Foxtail about 1,884 to 3,039 square feet and Longleaf about 2,230 to 3,436 square feet, on 45-foot and 50-foot homesites.",
     builders: [
       { name: "Tri Pointe Homes", detail: "From the high $300s on 45-foot homesites and from the mid $400s on 50-foot homesites. Address 22514 Pearl Valley Drive." },
-      { name: "Toll Brothers", detail: "Foxtail Collection from $349,995. Longleaf Collection from $449,995." },
+      {
+        name: "Toll Brothers",
+        detail:
+          "Checked December 10, 2026. Foxtail Collection from $339,995. Longleaf was previously listed from $449,995. Ask Natalie for the current Longleaf price.",
+      },
     ],
     amenities: [
       "Toll Brothers' April 2026 opening note describes a resort-style pool, green space, walking and biking trails, pickleball, and a playground",
@@ -2297,7 +2325,7 @@ const communities: NewHomeCommunity[] = [
       {
         question: "Who is selling in Oakhill Reserve?",
         answer:
-          "Tri Pointe Homes publishes homes from the high $300s. Toll Brothers publishes the Foxtail Collection from $349,995 and the Longleaf Collection from $449,995.",
+          "Tri Pointe Homes publishes homes from the high $300s. Checked December 10, 2026, Toll Brothers lists the Foxtail Collection from $339,995. Ask Natalie for the current Longleaf price.",
       },
       {
         question: "What school district is Oakhill Reserve in?",
@@ -2330,7 +2358,16 @@ const communities: NewHomeCommunity[] = [
       { name: "Chesmar Homes", detail: "About 1,474 to 4,011 square feet, from the low $300s" },
       { name: "David Weekley Homes", detail: "About 1,639 to 2,795 square feet, from the mid $300s" },
       { name: "Highland Homes", detail: "Collections from the low $400s and the mid $400s, with plans up to about 4,994 square feet" },
-      { name: "Toll Brothers", detail: "Collections from the mid $400s, about 2,210 to 4,634 square feet and about 2,410 to 3,905 square feet" },
+      {
+        name: "Toll Brothers",
+        detail:
+          "Checked December 10, 2026. Cypress, Sycamore, and Aspen collections, from $404,995. Earlier Elyson copy listed collections from the mid $400s, about 2,210 to 4,634 square feet and about 2,410 to 3,905 square feet.",
+      },
+      {
+        name: "Perry Homes",
+        detail:
+          "Checked December 10, 2026. 45-foot homesites from the $440s, 55-foot from the $540s, 65-foot from the $670s, 70-foot from the $730s, and Valencia 65-foot from the $850s.",
+      },
     ],
     amenities: [
       "The homepage describes parks and a new neighborhood where Brookfield and David Weekley models start in the low $300s",
@@ -2343,6 +2380,8 @@ const communities: NewHomeCommunity[] = [
       { label: "Elyson homepage", url: "https://www.elyson.com/" },
       { label: "Elyson builders", url: "https://www.elyson.com/homes/homebuilders/" },
       { label: "Elyson schools", url: "https://www.elyson.com/schools/" },
+      { label: "Toll Brothers at Elyson", url: "https://www.tollbrothers.com/luxury-homes-for-sale/Texas/Toll-Brothers-at-Elyson" },
+      { label: "Perry Homes at Elyson", url: "https://www.perryhomes.com/new-homes/texas/houston/elyson" },
     ],
     faqs: [
       {
@@ -2353,7 +2392,7 @@ const communities: NewHomeCommunity[] = [
       {
         question: "Who is building in Elyson?",
         answer:
-          "The builders page names Beazer Homes, Brookfield Residential, Chesmar Homes, David Weekley Homes, Highland Homes, and Toll Brothers, with starting prices from the low $300s to the mid $400s. The homepage says the community has 9 builders.",
+          "The builders page names Beazer Homes, Brookfield Residential, Chesmar Homes, David Weekley Homes, Highland Homes, and Toll Brothers, with starting prices from the low $300s to the mid $400s. Toll Brothers lists Cypress, Sycamore, and Aspen collections from $404,995 as of December 10, 2026. Perry Homes also publishes 45-foot through 70-foot sections, plus a Valencia 65-foot section. The homepage says the community has 9 builders.",
       },
       {
         question: "Which school district is Elyson in?",
@@ -2379,6 +2418,11 @@ const communities: NewHomeCommunity[] = [
     builders: [
       { name: "Six premier builders", detail: "The current hometown page says six builders and 14 models, with homes from the $400s to the millions. It does not print all six names in the text." },
       { name: "William David Custom Homes", detail: "From $1.75 million and up, listed on the builders page." },
+      {
+        name: "Perry Homes",
+        detail:
+          "Checked December 10, 2026. Perry calls this section Lakes of Cane Island and marks it Coming Soon. 45-foot homesites from the $430s, 55-foot from the $570s, 60-foot from the $600s, and 80-foot from the $820s. Ask Natalie whether any homes are open to tour.",
+      },
     ],
     amenities: [
       "The hometown page lists an on-site Katy ISD elementary, a yoga studio, and an on-site restaurant",
@@ -2391,6 +2435,7 @@ const communities: NewHomeCommunity[] = [
       { label: "Cane Island hometown", url: "https://caneisland.com/hometown" },
       { label: "Cane Island builders", url: "https://caneisland.com/homes/builders" },
       { label: "Cane Island schools", url: "https://caneisland.com/schools" },
+      { label: "Perry Homes at Lakes of Cane Island", url: "https://www.perryhomes.com/new-homes/texas/houston/cane-island" },
     ],
     faqs: [
       {
@@ -2428,6 +2473,16 @@ const communities: NewHomeCommunity[] = [
       { name: "Creekside North", detail: "The FAQ names Anglia Homes and Smith Douglas Homes on 40-foot and 50-foot homesites. The districts page also names Century Communities, David Weekley, Drees, Newmark, Perry, and Sitterle in the Creekside districts." },
       { name: "Audubon Park", detail: "The FAQ names Drees Custom Homes, Empire, Perry Homes, and Ravenna Homes on 60-foot and 70-foot homesites." },
       { name: "Creekside South", detail: "The FAQ names David Weekley Homes, Drees Custom Homes, Newmark Homes, Perry Homes, and Sitterle Homes." },
+      {
+        name: "Perry Homes",
+        detail:
+          "Checked December 10, 2026. Perry Homes lists the Park section at 45-foot homesites from the $390s, 60-foot homesites from the $500s, and 70-foot homesites from the $580s. The district cards above also name Perry in Creekside and Audubon Park.",
+      },
+      {
+        name: "Toll Brothers",
+        detail:
+          "Checked December 10, 2026. 80-foot lots from $719,995. Toll's Audubon community page lists about 3,623 to over 6,145 square feet. The Houston list card shows 4,033 to 5,989 square feet. Ask Natalie which range matches the plan. Sales address 38549 Dancing Pair Way, Magnolia, TX 77354. Magnolia ISD.",
+      },
     ],
     amenities: [
       "Screech Park in Heron Heights, with a play structure, swings, lawns, and trails",
@@ -2441,6 +2496,9 @@ const communities: NewHomeCommunity[] = [
     sources: [
       { label: "Audubon FAQ", url: "https://audubonliving.com/faq/" },
       { label: "Audubon districts", url: "https://audubonliving.com/districts/" },
+      { label: "Toll Brothers at Audubon", url: "https://www.tollbrothers.com/luxury-homes-for-sale/Texas/Toll-Brothers-at-Audubon" },
+      { label: "Perry Homes at Audubon", url: "https://www.perryhomes.com/new-homes/texas/houston/audubon" },
+      { label: "Toll Brothers Year-End Savings", url: "https://www.tollbrothers.com/year-end-savings" },
     ],
     faqs: [
       {
@@ -2721,7 +2779,7 @@ const communities: NewHomeCommunity[] = [
     summary:
       "Cross Creek West is a Johnson Development community in Fulshear planned for more than 3,000 homes on 1,258 acres. The builder page lists homes from the $390s, and the schools page places it in Lamar CISD with Haygood Elementary on site.",
     priceNote:
-      "The builder directory prints Perry Homes 45-foot homesites from the $390s, Newmark 50-foot from the $430s, Westin 45-foot from the $450s, Coventry 50-foot from the $450s, Village Builders 60-foot from the $470s, Perry 55-foot from the $490s, Westin 55-foot from the $560s, Highland 60-foot from the $580s, Ravenna 60-foot from the $600s, Toll Brothers 65-foot from the $600s, and Highland 70-foot from the $700s.",
+      "The builder directory prints Perry Homes 45-foot homesites from the $390s, Newmark 50-foot from the $430s, Westin 45-foot from the $450s, Coventry 50-foot from the $450s, Village Builders 60-foot from the $470s, Perry 55-foot from the $490s, Westin 55-foot from the $560s, Highland 60-foot from the $580s, Ravenna 60-foot from the $600s, Toll Brothers 65-foot from the $600s, and Highland 70-foot from the $700s. Toll Brothers is not on Toll's current Houston list, checked December 10, 2026. Ask Natalie before you treat that Toll line as an active sale.",
     homes:
       "Johnson Development says the 1,258-acre plan is for more than 3,000 homes. The north phase adds 65-, 70-, and 80-foot homesites. The south tract is still selling.",
     builders: [
@@ -2733,7 +2791,11 @@ const communities: NewHomeCommunity[] = [
       { name: "David Weekley Homes", detail: "65-foot model listed at 32015 Monarch Skies Dr. That line does not print a from-price." },
       { name: "Highland Homes", detail: "60-foot from the $580s at 31523 Wild Yukon Court. 70-foot from the $700s at 32003 Monarch Skies Dr." },
       { name: "Ravenna Homes", detail: "60-foot from the $600s at 31511 Wild Yukon Ct. The page says the model is coming soon." },
-      { name: "Toll Brothers", detail: "65-foot from the $600s at 32011 Monarch Skies Dr." },
+      {
+        name: "Toll Brothers",
+        detail:
+          "The community directory still prints a 65-foot line from the $600s at 32011 Monarch Skies Dr. Toll Brothers is not on Toll's current Houston-area community list, checked December 10, 2026. Ask Natalie whether that model is still selling before you plan a Toll tour here.",
+      },
     ],
     amenities: [
       "Resort-style pool, 3-lane lap pool, kids splash park, tennis or pickleball courts, playground, and fitness center at The Waterhole",
@@ -2754,7 +2816,7 @@ const communities: NewHomeCommunity[] = [
       {
         question: "Who builds in Cross Creek West?",
         answer:
-          "The builder directory lists Perry Homes, Newmark Homes, Westin Homes, Coventry Homes, Village Builders, David Weekley Homes, Highland Homes, Ravenna Homes, and Toll Brothers, with published from-prices starting at the $390s.",
+          "The builder directory lists Perry Homes, Newmark Homes, Westin Homes, Coventry Homes, Village Builders, David Weekley Homes, Highland Homes, Ravenna Homes, and a Toll Brothers line. Toll Brothers is not on Toll's current Houston list, checked December 10, 2026. Ask Natalie before you plan a Toll tour.",
       },
       {
         question: "What school district is Cross Creek West in?",
@@ -2825,14 +2887,19 @@ const communities: NewHomeCommunity[] = [
     summary:
       "Sienna is a 10,800-acre Johnson Development community in Missouri City. The facts page says homes start from the $250s. The FAQ says prices typically run from the $300s to more than $1 million. Fort Bend ISD campuses are inside the community.",
     priceNote:
-      "The facts page says homes from the $250s. The FAQ says prices typically range from the $300s to more than $1 million. The builders page prints Beazer from the $290s and a Toll Brothers ladder from the $380s on 45-foot homesites through from the $850s on 90-foot homesites.",
+      "The facts page says homes from the $250s. The FAQ says prices typically range from the $300s to more than $1 million. Checked December 10, 2026, Toll Brothers lists six collections from $383,995. Regency at Sienna, the 55+ section, is listed from $359,995. The builders page also prints Beazer from the $290s and an older Toll ladder from the $380s on 45-foot homesites through from the $850s on 90-foot homesites.",
     homes:
       "The FAQ describes single-family homes, luxury estates, duets, and townhomes. Builder sections on the directory run from about 1,474 square feet in a Chesmar courtyard collection to about 6,092 square feet on Toll Brothers 90-foot homesites.",
     builders: [
       { name: "Beazer Homes", detail: "From the $290s. Signature Collection about 1,610 to 2,572 square feet." },
       { name: "Chesmar Homes", detail: "Courtyard Collection about 1,474 to 2,746 square feet. Chateau Collection about 1,710 to 1,901 square feet. The page also prints from the $330s and from the $400s on the Chesmar block." },
       { name: "David Weekley Homes", detail: "40-foot homesites about 1,592 to 2,502 square feet, with from the $320s printed on that section. 42-foot about 1,544 to 3,073 square feet. 65-foot about 2,564 to 4,537 square feet." },
-      { name: "Toll Brothers", detail: "45-foot from the $380s, 50-foot from the $420s, 60-foot from the $540s, 70-foot from the $640s, 80-foot from the $760s, and 90-foot from the $850s." },
+      {
+        id: "regency-at-sienna",
+        name: "Toll Brothers",
+        detail:
+          "Checked December 10, 2026. Six collections in Sienna, from $383,995. The builder directory also prints a ladder from the $380s on 45-foot homesites through from the $850s on 90-foot homesites. Regency at Sienna is the 55+ section: from $359,995, on 50-foot, 60-foot, and 70-foot lots, at 2231 Radiant Shore. The Year-End Savings headline for Regency at Sienna is up to $60,000 to $100,000 plus 2 years of HOA dues.",
+      },
       { name: "Newmark Homes", detail: "45-foot about 2,134 to 2,650 square feet. 50-foot about 1,926 to 2,989 square feet, with from the $470s printed beside the 50-foot line." },
       { name: "Westin Homes", detail: "45-foot about 2,599 to 2,800 square feet. 60-foot about 3,429 to 3,800 square feet, with from the $630s printed on the Westin block." },
       { name: "Tri Pointe Homes", detail: "45-foot about 2,125 to 2,688 square feet. 60-foot about 3,039 to 4,091 square feet. 80-foot about 3,799 to 5,344 square feet." },
@@ -2947,8 +3014,16 @@ const communities: NewHomeCommunity[] = [
       { name: "David Weekley Homes", detail: "Named on the Pomona FAQ builder list. The site plan price bands do not print a separate Weekley from-price." },
       { name: "Highland Homes", detail: "Named on the FAQ. The site plan pairs Highland with Perry from the $290s to the $360s and with other builders in higher bands." },
       { name: "Lennar", detail: "Named on the Pomona FAQ builder list." },
-      { name: "Toll Brothers", detail: "Named on the FAQ. The site plan shows a gated Toll section from the $410s to the $500s and a Coventry and Toll band from the $490s to the $670s." },
-      { name: "Perry Homes", detail: "Named on the site plan with Highland from the $290s to the $360s and in other bands. The FAQ builder list does not include Perry." },
+      {
+        name: "Toll Brothers",
+        detail:
+          "Toll Brothers says Pomona is sold out, checked December 10, 2026. The older site plan showed a gated Toll section from the $410s to the $500s and a Coventry and Toll band from the $490s to the $670s. Those are not current Toll sales. Ask Natalie before you plan a Toll tour here.",
+      },
+      {
+        name: "Perry Homes",
+        detail:
+          "Perry's Pomona sales-center page returned a 404 on December 10, 2026, and Pomona is not on Perry's active Houston community list. The older site plan named Perry in published price bands. Ask Natalie about current availability rather than assuming Perry is selling here.",
+      },
     ],
     amenities: [
       "The FAQ describes pocket parks, a fitness center, a lake with a Fish Camp and The Dock for electric boats, kayaks, and paddleboards",
@@ -2968,7 +3043,7 @@ const communities: NewHomeCommunity[] = [
       {
         question: "Who builds in Pomona?",
         answer:
-          "The FAQ names Coventry Homes, David Weekley Homes, Highland Homes, Lennar, and Toll Brothers. The site plan also names Perry Homes in published price bands.",
+          "The FAQ names Coventry Homes, David Weekley Homes, Highland Homes, Lennar, and Toll Brothers. Toll Brothers says Pomona is sold out. Perry's Pomona page returned a 404 on December 10, 2026. Ask Natalie about current availability for those two builders. The older site plan is not a current sales list.",
       },
       {
         question: "What is the Pomona contact address?",
@@ -3030,6 +3105,7 @@ const communities: NewHomeCommunity[] = [
     ],
   },
   ...pass2Communities,
+  ...tollPerryCommunities,
 ];
 
 export const newHomeCommunities: NewHomeCommunity[] = communities.map((community) => ({
@@ -3052,11 +3128,14 @@ export function communitiesForCity(citySlug: string) {
 }
 
 /** Content date for sitemap lastmod. Not a build clock. */
-export const newHomesContentDate = "2026-12-09";
+export const newHomesContentDate = "2026-12-10";
 
 export function newHomePaths() {
   return [
     "/new-homes",
+    "/new-homes/builders",
+    "/new-homes/builders/toll-brothers",
+    "/new-homes/builders/perry-homes",
     ...newHomeCities.map((city) => `/new-homes/${city.slug}`),
     ...newHomeCommunities.map((community) => `/new-homes/${community.citySlug}/${community.slug}`),
   ];
