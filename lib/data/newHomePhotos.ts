@@ -1,5 +1,6 @@
 import fs from "fs";
 import path from "path";
+import { tollPerryGalleries } from "@/lib/data/newHomePhotosTollPerry";
 
 export type CommunityPhoto = {
   src: string;
@@ -590,7 +591,7 @@ function natalieElysonPhotos(): CommunityPhoto[] {
 }
 
 export function getCommunityGallery(slug: string) {
-  const gallery = communityGalleries[slug];
+  const gallery = communityGalleries[slug] ?? tollPerryGalleries[slug];
   if (!gallery) return undefined;
   if (slug !== "elyson") return gallery;
   const natalie = natalieElysonPhotos();

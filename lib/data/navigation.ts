@@ -54,6 +54,8 @@ export const primaryNav: NavItem[] = [
     href: "/new-homes",
     children: [
       { label: "Buying Guide", href: "/buyers/new-construction" },
+      { label: "Toll Brothers", href: "/new-homes/builders/toll-brothers", group: "Builders" },
+      { label: "Perry Homes", href: "/new-homes/builders/perry-homes", group: "Builders" },
       { label: "Conroe", href: "/new-homes/conroe", group: northHouston },
       { label: "Montgomery", href: "/new-homes/montgomery", group: northHouston },
       { label: "Willis", href: "/new-homes/willis", group: northHouston },

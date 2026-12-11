@@ -150,6 +150,12 @@ function newHomesLines() {
   return [
     `${siteConfig.siteUrl}/new-homes`,
     "Hub for new construction across Greater Houston. Cities are grouped by region.",
+    `${siteConfig.siteUrl}/new-homes/builders`,
+    "Toll Brothers and Perry Homes guides, with links to community pages on this site.",
+    `${siteConfig.siteUrl}/new-homes/builders/toll-brothers`,
+    "Toll Brothers around Houston. Year-End Savings Event checked December 10, 2026. Natalie is a REALTOR, not a lender.",
+    `${siteConfig.siteUrl}/new-homes/builders/perry-homes`,
+    "Perry Homes around Houston. Year End Sales Event checked December 10, 2026. Natalie is a REALTOR, not a lender.",
     ...newHomeCities.map(
       (city) =>
         `${siteConfig.siteUrl}/new-homes/${city.slug}\nNew homes in ${city.name}, TX. ${city.headline}`,
