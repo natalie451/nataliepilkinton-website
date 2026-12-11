@@ -99,7 +99,7 @@ export const builderPages: BuilderPageData[] = [
       {
         question: "Which Houston-area communities does Toll Brothers build in?",
         answer:
-          "Toll's Houston section lists 19 communities. This page links the ones that have a page on this site first. Midline in Webster is on Toll's list and does not have a page here. Ask Natalie about Midline.",
+          "Toll's Houston section lists 19 communities. This page links the ones that have a page on this site, including Midline in Webster.",
       },
       {
         question: "What is the Year-End Savings Event and when does it end?",
@@ -112,17 +112,9 @@ export const builderPages: BuilderPageData[] = [
           "Natalie can come with you to your first visit. Ask Natalie how registration works for the community you like. This page does not state a Toll Brothers registration rule.",
       },
     ],
-    offSite: [
-      {
-        name: "Midline",
-        place: "Webster",
-        note: "On Toll's Houston list, from $689,995 on 70-foot lots, Clear Creek ISD. Outside the communities with pages on this site. The Year-End Savings headline was up to $60,000 plus $15,000. Ask Natalie.",
-        url: "https://www.tollbrothers.com/luxury-homes-for-sale/Texas/Toll-Brothers-at-Midline",
-        sourceLabel: "Toll Brothers at Midline",
-      },
-    ],
+    offSite: [],
     offSiteIntro:
-      "One Houston-area Toll Brothers community does not have its own page on this site. The link below goes to Toll Brothers, not to a page here.",
+      "Toll Brothers communities with a page on this site are listed above, including Midline in Webster.",
     sources: [
       { label: "Toll Brothers about", url: "https://www.tollbrothers.com/about" },
       { label: "Toll Brothers Houston communities", url: "https://www.tollbrothers.com/luxury-homes-for-sale/Texas/Houston" },
@@ -191,69 +183,12 @@ export const builderPages: BuilderPageData[] = [
       {
         question: "Which Houston-area communities does Perry Homes build in?",
         answer:
-          "Perry's Houston list has 41 communities. This page links the ones with a page on this site first. A later group, including Candela, Austin Point, Brookewater, Valencia, Midline, and Legacy, does not have its own page here yet. Ask Natalie about those.",
+          "Perry's Houston list has 41 communities. This page links the ones with a page on this site, including Candela, Candela South, Austin Point, The George, Brookewater, Valencia by Hillwood, Midline, and Legacy by Hillwood.",
       },
     ],
-    offSite: [
-      {
-        name: "Candela",
-        place: "Richmond",
-        note: "40-foot from the $380s, 50-foot from the $490s, 60-foot from the $620s. Perry marks it Final Opportunity. No page on this site yet.",
-        url: "https://www.perryhomes.com/new-homes/texas/houston/candela",
-        sourceLabel: "Perry Homes at Candela",
-      },
-      {
-        name: "Candela South",
-        place: "Richmond",
-        note: "40-foot from the $370s. Perry marks it Now Open. No page on this site yet.",
-        url: "https://www.perryhomes.com/new-homes/texas/houston/candela-south",
-        sourceLabel: "Perry Homes at Candela South",
-      },
-      {
-        name: "Austin Point",
-        place: "Richmond",
-        note: "40-foot from the $350s and 60-foot from the $550s. No page on this site yet.",
-        url: "https://www.perryhomes.com/new-homes/texas/houston/austin-point",
-        sourceLabel: "Perry Homes at Austin Point",
-      },
-      {
-        name: "The George",
-        place: "Ask Natalie to confirm the city",
-        note: "45-foot from the $460s. Perry marks it Now Open. The sales address was not captured. Ask Natalie.",
-        url: "https://www.perryhomes.com/new-homes/texas/houston/the-george",
-        sourceLabel: "Perry Homes at The George",
-      },
-      {
-        name: "Brookewater",
-        place: "Rosenberg",
-        note: "40-foot from the $320s. Sales at 5202 Eloise Harper Ln. No page on this site yet.",
-        url: "https://www.perryhomes.com/new-homes/texas/houston/brookewater",
-        sourceLabel: "Perry Homes at Brookewater",
-      },
-      {
-        name: "Valencia",
-        place: "Manvel",
-        note: "45-foot from the $440s, 50-foot from the $460s, 60-foot from the $570s, 70-foot from the $740s. Now Open. No page on this site yet.",
-        url: "https://www.perryhomes.com/new-homes/texas/houston/valencia",
-        sourceLabel: "Perry Homes at Valencia",
-      },
-      {
-        name: "Midline",
-        place: "Webster",
-        note: "55-foot from the $590s. Now Open. Toll Brothers also builds here. No page on this site yet.",
-        url: "https://www.perryhomes.com/new-homes/texas/houston/midline",
-        sourceLabel: "Perry Homes at Midline",
-      },
-      {
-        name: "Legacy",
-        place: "League City",
-        note: "50-foot from the $550s. Now Open. No page on this site yet.",
-        url: "https://www.perryhomes.com/new-homes/texas/houston/legacy",
-        sourceLabel: "Perry Homes at Legacy",
-      },
-    ],
+    offSite: [],
     offSiteIntro:
-      "These Perry Homes communities are on Perry's Houston list and do not have their own page on this site yet. Links go to Perry Homes. Ask Natalie before you plan a tour.",
+      "Perry Homes communities with a page on this site are listed above, including Candela, Candela South, Austin Point, The George, Brookewater, Valencia by Hillwood, Midline, and Legacy by Hillwood.",
     sources: [
       { label: "About Perry Homes", url: "https://www.perryhomes.com/about-perry-homes" },
       { label: "Tradition of excellence", url: "https://www.perryhomes.com/tradition-excellence" },

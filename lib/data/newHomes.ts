@@ -5,6 +5,7 @@
  */
 
 import { pass2Communities } from "@/lib/data/newHomesPass2";
+import { perryOuterCommunities } from "@/lib/data/newHomesPerryOuter";
 import { tollPerryCommunities } from "@/lib/data/newHomesTollPerry";
 
 export type NewHomeSource = {
@@ -53,6 +54,12 @@ export type NewHomeCommunity = {
   schools: string;
   sources: NewHomeSource[];
   faqs: NewHomeFaq[];
+  /** Exact title, 50 to 60 characters. Passed through with absoluteTitle. */
+  seoTitle?: string;
+  /** Exact meta description, 140 to 160 characters. */
+  metaDescription?: string;
+  /** Visible note that needs an internal link, such as a neighboring community. */
+  callouts?: { href: string; label: string; text: string }[];
 };
 
 const phone = "(832) 981-5271";
@@ -195,7 +202,7 @@ export const newHomeCities: NewHomeCity[] = [
     name: "Manvel",
     headline: "Highway 288, south of Pearland",
     summary:
-      "Meridiana and Pomona publish current builder lists, prices, and Alvin ISD schools. Meridiana's information center address is in Iowa Colony. Pomona's contact address is in Manvel.",
+      "Meridiana and Pomona publish current builder lists, prices, and Alvin ISD schools. Meridiana's information center address is in Iowa Colony. Pomona's contact address is in Manvel. Valencia by Hillwood is also in Manvel, in Alvin ISD. The page uses the full name so it is not confused with Perry's Valencia product in other communities.",
   },
   {
     slug: "sugar-land",
@@ -209,7 +216,7 @@ export const newHomeCities: NewHomeCity[] = [
     name: "Richmond",
     headline: "Fort Bend County, along the Grand Parkway and US 59",
     summary:
-      "Harvest Green, Veranda, and Briscoe Falls have official pages that name a builder, a from-price, and a school district. Evergrove, Revera, and StoneCreek Estates are the additional Richmond pages, with Toll Brothers, and with Perry Homes at Revera and StoneCreek Estates. Briscoe Falls is a KB Home community in Lamar CISD.",
+      "Harvest Green, Veranda, and Briscoe Falls have official pages that name a builder, a from-price, and a school district. Candela, Candela South, Austin Point, The George, Evergrove, Revera, and StoneCreek Estates are also in Richmond. Harvest Green names Fort Bend ISD. Veranda, Briscoe Falls, Candela, Candela South, Austin Point, and The George name Lamar CISD. Evergrove, Revera, and StoneCreek Estates include Toll Brothers, and Perry Homes builds at Revera and StoneCreek Estates.",
   },
   {
     slug: "pearland",
@@ -223,7 +230,7 @@ export const newHomeCities: NewHomeCity[] = [
     name: "League City",
     headline: "I-45, between Houston and Galveston",
     summary:
-      "Westland Ranch is a Forestar community in League City with new homes from the $270,000s. The community site says it is in Clear Creek ISD and Santa Fe ISD.",
+      "Westland Ranch is a Forestar community in League City with new homes from the $270,000s. The community site says it is in Clear Creek ISD and Santa Fe ISD. Legacy by Hillwood is a separate League City community at League City Parkway and Legacy Drive, with Clear Creek ISD schools.",
   },
   {
     slug: "texas-city",
@@ -260,6 +267,20 @@ export const newHomeCities: NewHomeCity[] = [
     summary:
       "Sila is a Lennar community in Huffman. Lennar lists homes from $132,990. The Lennar page does not name a school district.",
   },
+  {
+    slug: "rosenberg",
+    name: "Rosenberg",
+    headline: "US 59 and Finney Valley Road, Fort Bend County",
+    summary:
+      "Brookewater is the community on file. It is in Lamar CISD. The information center address is in Rosenberg 77471.",
+  },
+  {
+    slug: "webster",
+    name: "Webster",
+    headline: "I-45 South and Bay Area Boulevard, Harris County",
+    summary:
+      "Midline is the community on file. Brookfield Residential and CDC Houston are the developers. It is in Clear Creek ISD, near Baybrook Mall.",
+  },
 ];
 
 export const newHomeRegions: { name: string; citySlugs: string[] }[] = [
@@ -277,7 +298,7 @@ export const newHomeRegions: { name: string; citySlugs: string[] }[] = [
   },
   {
     name: "Southwest/Fort Bend",
-    citySlugs: ["sugar-land", "missouri-city", "richmond"],
+    citySlugs: ["sugar-land", "missouri-city", "richmond", "rosenberg"],
   },
   {
     name: "South/Brazoria",
@@ -285,7 +306,7 @@ export const newHomeRegions: { name: string; citySlugs: string[] }[] = [
   },
   {
     name: "Bay Area/Galveston",
-    citySlugs: ["league-city", "texas-city", "dickinson"],
+    citySlugs: ["league-city", "texas-city", "dickinson", "webster"],
   },
   {
     name: "East",
@@ -3106,6 +3127,7 @@ const communities: NewHomeCommunity[] = [
   },
   ...pass2Communities,
   ...tollPerryCommunities,
+  ...perryOuterCommunities,
 ];
 
 export const newHomeCommunities: NewHomeCommunity[] = communities.map((community) => ({
@@ -3129,6 +3151,30 @@ export function communitiesForCity(citySlug: string) {
 
 /** Content date for sitemap lastmod. Not a build clock. */
 export const newHomesContentDate = "2026-12-10";
+
+/** Outer-Houston Perry and Toll batch, checked December 10, 2026. */
+export const newHomesBatchDate = "2026-12-10";
+
+const newHomesBatchPaths = new Set([
+  "/new-homes",
+  "/new-homes/richmond",
+  "/new-homes/manvel",
+  "/new-homes/league-city",
+  "/new-homes/rosenberg",
+  "/new-homes/webster",
+  "/new-homes/richmond/candela",
+  "/new-homes/richmond/candela-south",
+  "/new-homes/richmond/austin-point",
+  "/new-homes/richmond/the-george",
+  "/new-homes/rosenberg/brookewater",
+  "/new-homes/manvel/valencia",
+  "/new-homes/webster/midline",
+  "/new-homes/league-city/legacy",
+]);
+
+export function newHomeLastModified(path: string) {
+  return newHomesBatchPaths.has(path) ? newHomesBatchDate : newHomesContentDate;
+}
 
 export function newHomePaths() {
   return [

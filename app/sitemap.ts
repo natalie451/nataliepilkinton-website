@@ -6,7 +6,7 @@ import { marketUpdates } from "@/lib/content/market-updates";
 import { getListingSlugs } from "@/lib/listings";
 import { getPodcastEpisodeIndex } from "@/lib/content/podcastEpisodes";
 import { isPlaceholderPath } from "@/lib/seo/placeholders";
-import { newHomePaths, newHomesContentDate } from "@/lib/data/newHomes";
+import { newHomeLastModified, newHomePaths } from "@/lib/data/newHomes";
 import { joinTeamContentDate } from "@/lib/content/joinTeam";
 import { relocationPublicPaths } from "@/lib/content/relocation";
 
@@ -89,15 +89,13 @@ type Entry = { path: string; lastModified?: Date };
 export default function sitemap(): MetadataRoute.Sitemap {
   // lastModified is only set where a real content date exists; a build timestamp
   // on every URL tells search engines nothing and gets ignored.
-  const newHomesUpdated = parseDate(newHomesContentDate);
-
   const staticContentDates: Record<string, string> = {
     "/join-my-team": joinTeamContentDate,
   };
 
   const entries: Entry[] = [
     ...staticPaths.map((path) => ({ path, lastModified: parseDate(staticContentDates[path]) })),
-    ...newHomePaths().map((path) => ({ path, lastModified: newHomesUpdated })),
+    ...newHomePaths().map((path) => ({ path, lastModified: parseDate(newHomeLastModified(path)) })),
     ...blogCategories.map((category) => ({ path: `/blog/${category}` })),
     ...getAllBlogFilePosts().map((post) => ({
       path: `/blog/${post.category}/${post.slug}`,

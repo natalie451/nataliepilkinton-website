@@ -31,7 +31,7 @@ export function NewHomesTrust() {
   return (
     <Section tone="light">
       <Container>
-        <h2>What clients say</h2>
+        <h2>Google reviews</h2>
         <div className="grid grid-cols-3 max-lg:grid-cols-1 gap-lg">
           {reviews.map((review) => (
             <Testimonial key={review.author} {...review} onWhite />
@@ -41,7 +41,7 @@ export function NewHomesTrust() {
           Read all reviews
         </Button>
 
-        <h2 className="mt-3xl">Client stories</h2>
+        <h2 className="mt-3xl">YouTube testimonials</h2>
         <p className="max-w-[42rem] text-gray-dark">
           Testimonials from Natalie Pilkinton&apos;s YouTube channel. The video loads when you press play.
         </p>
@@ -89,19 +89,11 @@ function TestimonialPlaylist() {
         <button
           type="button"
           onClick={() => setPlaying(true)}
-          className="absolute inset-0 cursor-pointer border-0 bg-blue p-0 text-left"
+          className="absolute inset-0 cursor-pointer border-0 bg-[#0a1a33] p-0 text-left"
         >
-          <Image
-            src={`https://i.ytimg.com/vi/${testimonialVideoId}/hqdefault.jpg`}
-            alt="Client testimonial video from Natalie Pilkinton"
-            width={480}
-            height={360}
-            sizes="(min-width: 768px) 40vw, 100vw"
-            className="h-full w-full object-cover"
-          />
-          <span className="absolute inset-0 bg-[#0a1a33]/35" />
-          <span className="absolute left-1/2 top-1/2 flex -translate-x-1/2 -translate-y-1/2 items-center gap-sm rounded-xs bg-cream px-md py-sm text-sm font-semibold text-navy">
-            Play testimonials
+          <span className="absolute left-1/2 top-1/2 flex max-w-[16rem] -translate-x-1/2 -translate-y-1/2 flex-col items-center gap-sm text-center">
+            <span className="rounded-xs bg-cream px-md py-sm text-sm font-semibold text-navy">Play testimonials</span>
+            <span className="text-sm text-cream">YouTube playlist from Natalie Pilkinton</span>
           </span>
         </button>
       )}

@@ -28,8 +28,27 @@ const promoLastCheckedByCommunity: Record<string, string> = {
   stonebrooke: "December 9, 2026",
   "pine-rock-south": "December 9, 2026",
   briarley: "December 9, 2026",
+  candela: "December 10, 2026",
+  "candela-south": "December 10, 2026",
+  "austin-point": "December 10, 2026",
+  "the-george": "December 10, 2026",
+  brookewater: "December 10, 2026",
+  valencia: "December 10, 2026",
+  midline: "December 10, 2026",
+  legacy: "December 10, 2026",
   ...dec10LastChecked,
 };
+
+/** Perry Year End Sales Event terms checked December 10, 2026. Same banner on these communities. */
+function perryYearEndPromo(): BuilderPromo {
+  return {
+    builder: "Perry Homes",
+    text: "Perry Homes Year End Sales Event, checked December 10, 2026. Up to $55,000 in incentives, flex cash and a low rate, on select Perry inventory homes in Houston. The published rate is 4.99% (5.898% APR) on a 30-year 7/6 ARM, with the initial rate fixed for 84 months. Rates are effective 10/7/2026. The rate is an interest buydown by points. The total incentive is capped at 6% of the contract price, so a lower price may not receive the full $55,000. The home must be a select home designated for the offer, it must be the principal residence, and it must close by 12/31/2026. The offer flyer must be presented on the first visit to a Perry model home. Natalie should join that first visit. The offer cannot be combined with other Perry special incentives. To get this offer the buyer must use Crestmark Mortgage Company, LTD or Parkstone Mortgage, LLC, which are Perry affiliates. Buyers are not required to use them to buy the home. Perry is not a lender. Natalie is a REALTOR, not a lender, and works with whatever lender the buyer chooses.",
+    expires: "12/31/2026",
+    sourceLabel: "Perry Homes Year End Sales Event 2026",
+    sourceUrl: "https://www.perryhomes.com/promotion/year-end-sales-event-2026/houston",
+  };
+}
 
 export function lastCheckedLabel(slug: string) {
   return promoLastCheckedByCommunity[slug] ?? promoLastChecked;
@@ -948,6 +967,61 @@ export const builderPromotions: Record<string, BuilderPromo[]> = {
   ],
   "pine-rock-south": [],
   briarley: [],
+  candela: [perryYearEndPromo()],
+  "candela-south": [perryYearEndPromo()],
+  "austin-point": [perryYearEndPromo()],
+  brookewater: [perryYearEndPromo()],
+  valencia: [perryYearEndPromo()],
+  legacy: [perryYearEndPromo()],
+  "the-george": [
+    perryYearEndPromo(),
+    {
+      builder: "Chesmar Homes",
+      text: "Imagine Happier Bonus: select features and finishes included at no charge. The George builder incentives page lists this offer. Confirm terms with the builder.",
+      sourceLabel: "The George builder incentives",
+      sourceUrl: "https://lifeatthegeorge.com/builder-incentives",
+    },
+    {
+      builder: "Highland Homes",
+      text: "Highland Homes 60-foot: 5.99% fixed 30-year rate on select homes. The George builder incentives page lists this offer. A rate offer can require that builder's lender. Confirm terms with the builder. Natalie is a REALTOR, not a lender, and works with whatever lender the buyer chooses.",
+      sourceLabel: "The George builder incentives",
+      sourceUrl: "https://lifeatthegeorge.com/builder-incentives",
+    },
+    {
+      builder: "Highland Homes",
+      text: "Highland Homes 60-foot to-be-built offer: $50,000 toward design options, plus up to $25,000 toward upgrades and $10,000 toward closing costs. The George builder incentives page lists this offer. Confirm terms with the builder.",
+      sourceLabel: "The George builder incentives",
+      sourceUrl: "https://lifeatthegeorge.com/builder-incentives",
+    },
+    {
+      builder: "J. Patrick Homes",
+      text: "J. Patrick Homes 60-foot: $60,000 in Design Center options on a to-be-built home, and up to $20,000 financing incentive with a J. Patrick Homes preferred lender. The George builder incentives page lists this offer. Confirm terms with the builder. Natalie is a REALTOR, not a lender, and works with whatever lender the buyer chooses.",
+      sourceLabel: "The George builder incentives",
+      sourceUrl: "https://lifeatthegeorge.com/builder-incentives",
+    },
+    {
+      builder: "Empire Homes",
+      text: "Empire Homes 45-foot Smart Move Sales Event: save up to $40,000 or a 3.99% starting rate. The George builder incentives page lists this offer. A rate offer can require that builder's lender. Confirm terms with the builder. Natalie is a REALTOR, not a lender, and works with whatever lender the buyer chooses.",
+      sourceLabel: "The George builder incentives",
+      sourceUrl: "https://lifeatthegeorge.com/builder-incentives",
+    },
+    {
+      builder: "David Weekley Homes",
+      text: "David Weekley Homes 50-foot: a starting payment rate as low as 2.99% for the first year. The George builder incentives page lists this offer. A rate offer can require that builder's lender. Confirm terms with the builder. Natalie is a REALTOR, not a lender, and works with whatever lender the buyer chooses.",
+      sourceLabel: "The George builder incentives",
+      sourceUrl: "https://lifeatthegeorge.com/builder-incentives",
+    },
+  ],
+  midline: [
+    perryYearEndPromo(),
+    {
+      builder: "Toll Brothers",
+      text: "Toll Brothers Year-End Savings Event, December 5, 2026 to January 3, 2027. The deposit and the agreement of sale must both fall in that window. Up to $60,000 flex credit plus $15,000 in closing costs with Toll Brothers Mortgage Company on select homes, and an extended rate lock at 5.99% (6.28% APR) with a no-cost extended rate lock. The best credits require Toll Brothers Mortgage Company. Buyers are not required to use Toll Brothers Mortgage to buy the home. Natalie is a REALTOR, not a lender, and works with whatever lender the buyer chooses. Terms and restrictions apply. Confirm with Toll.",
+      expires: "January 3, 2027",
+      sourceLabel: "Toll Brothers Year-End Savings",
+      sourceUrl: "https://www.tollbrothers.com/year-end-savings",
+    },
+  ],
 };
 
 for (const [slug, promos] of Object.entries(dec10PromoAdditions)) {
