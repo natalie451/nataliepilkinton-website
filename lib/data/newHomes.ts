@@ -31,6 +31,8 @@ export type NewHomeCity = {
   /** Short line under the city name. */
   headline: string;
   summary: string;
+  /** Used when the generated city description would land under 150 characters. */
+  metaDescription?: string;
 };
 
 export type NewHomeCommunity = {
@@ -82,6 +84,8 @@ export const newHomeCities: NewHomeCity[] = [
     slug: "conroe",
     name: "Conroe",
     headline: "SH 242, I-45, and the north side of The Woodlands",
+    metaDescription:
+      "New construction in Conroe, TX. SH 242, I-45, and the north side of The Woodlands. Tour with Natalie Pilkinton before you register at a builder model.",
     summary:
       "Conroe's largest new-home searches cluster along SH 242 and I-45. This page covers ARTAVIA, Evergreen, Grand Central Park, Harper's Preserve, and Stewart's Ranch, plus Cielo, Madeley Creek Preserve, Hills of Westlake, Silverthorne, Stonebrooke, and Pine Rock South. It also links to The Woodlands Hills, which sits in both Conroe and Willis.",
   },
@@ -152,6 +156,8 @@ export const newHomeCities: NewHomeCity[] = [
     slug: "katy",
     name: "Katy",
     headline: "FM 529, the Grand Parkway, and Fulshear south of I-10",
+    metaDescription:
+      "New construction in Katy, TX. FM 529, the Grand Parkway, and Fulshear south of I-10. Tour with Natalie Pilkinton before you register at a builder model.",
     summary:
       "Elyson, Cane Island, Grange, and Legacy Prairie at Katy Court are the Katy-address communities. Sunterra and Sunterra Lakes are linked here and filed under Waller. Cross Creek West, Tamarron, Jordan Ranch, Pecan Ridge, Heritage Bend, and Fulshear Lakes are in Fulshear, south of I-10, and are linked here with their full pages under Fulshear.",
   },
@@ -180,6 +186,8 @@ export const newHomeCities: NewHomeCity[] = [
     slug: "dayton",
     name: "Dayton",
     headline: "Northeast Harris and Liberty County, north of I-10",
+    metaDescription:
+      "New construction in Dayton, TX. Northeast Harris and Liberty County, north of I-10. Tour with Natalie Pilkinton before you register at a builder model.",
     summary:
       "River Ranch Trails is the Dayton new-home section with a current Coventry Homes page, a starting price, and Dayton ISD.",
   },
@@ -215,6 +223,8 @@ export const newHomeCities: NewHomeCity[] = [
     slug: "richmond",
     name: "Richmond",
     headline: "Fort Bend County, along the Grand Parkway and US 59",
+    metaDescription:
+      "New construction in Richmond, TX. Fort Bend County, along the Grand Parkway and US 59. Tour with Natalie Pilkinton before you register at a builder model.",
     summary:
       "Harvest Green, Veranda, and Briscoe Falls have official pages that name a builder, a from-price, and a school district. Candela, Candela South, Austin Point, The George, Evergrove, Revera, and StoneCreek Estates are also in Richmond. Harvest Green names Fort Bend ISD. Veranda, Briscoe Falls, Candela, Candela South, Austin Point, and The George name Lamar CISD. Evergrove, Revera, and StoneCreek Estates include Toll Brothers, and Perry Homes builds at Revera and StoneCreek Estates.",
   },
@@ -236,6 +246,8 @@ export const newHomeCities: NewHomeCity[] = [
     slug: "texas-city",
     name: "Texas City",
     headline: "I-45, on the southwest shore of Galveston Bay",
+    metaDescription:
+      "New construction in Texas City, TX. I-45, on the southwest shore of Galveston Bay. Tour with Natalie Pilkinton before you register at a builder model.",
     summary:
       "Lago Mar is the Texas City master plan with a current developer brochure that names builders, a price range, and Dickinson ISD schools. The full page is here and is also linked from Dickinson.",
   },
@@ -1786,6 +1798,8 @@ const communities: NewHomeCommunity[] = [
       { label: "Drees Homes, Everly USDA financing", url: "https://www.dreeshomes.com/new-homes-houston/promotions/everly-usda/" },
       { label: "Perry Homes Year End Sales Event 2026", url: "https://www.perryhomes.com/promotion/year-end-sales-event-2026/houston" },
     ],
+    metaDescription:
+      "Everly new homes in Waller, TX. A Johnson Land Ventures community in Hockley, and a Johnson Development Corp. affiliate. Call Natalie at (832) 981-5271.",
     faqs: [
       {
         question: "Is Everly in Cypress, Katy, or Hockley?",

@@ -145,7 +145,7 @@ export const passiveGuide: AcademyGuide = {
   path: "/investors/passive",
   metaTitle: "Passive Real Estate Investing: Syndications Explained",
   metaDescription:
-    "How passive real estate investing works: syndications, limited partners and sponsors, how returns and fees are paid, accredited investor rules, and how to vet an operator before you invest.",
+    "How passive real estate investing works: syndications, limited partners and sponsors, how returns and fees are paid, and the accredited investor rules.",
   h1: "What Is Passive Real Estate Investing?",
   subheading: "How syndications work, and how to vet an operator before you invest",
   breadcrumbs: [

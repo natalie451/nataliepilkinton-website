@@ -7,7 +7,7 @@ import { faqSchema, jsonLdScriptProps } from "@/lib/seo/schema";
 export const metadata: Metadata = buildMetadata({
   title: "Vendor Sponsorship: Investor Meetup",
   description:
-    "Sponsor Natalie Pilkinton's Spring/Woodlands real estate investor network. Listed vendor, event sponsor and exclusive category packages for investor-friendly businesses.",
+    "Sponsor Natalie Pilkinton's Spring and Woodlands investor meetup. Listed vendor, event sponsor, and exclusive category packages for Houston-area businesses.",
   path: "/vendor-sponsorship",
 });
 
