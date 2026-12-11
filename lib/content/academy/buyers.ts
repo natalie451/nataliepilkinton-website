@@ -177,7 +177,7 @@ export const howMuchMoneyGuide: AcademyGuide = {
   path: "/buyers/how-much-money-to-buy-a-house-houston",
   metaTitle: "How Much Money Do You Need to Buy a House in Houston?",
   metaDescription:
-    "How much cash you need to buy a house in Houston: down payment by loan type, Texas closing costs, upfront costs, reserves, a worked example, and the monthly costs to plan for.",
+    "How much cash you need to buy a house in Houston: down payment by loan type, Texas closing costs, upfront costs, reserves, and a worked example for buyers.",
   h1: "How Much Money Do You Need to Buy a House in Houston?",
   subheading: "Down payment, closing costs and the monthly costs to plan for",
   breadcrumbs: [

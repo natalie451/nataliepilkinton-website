@@ -14,6 +14,8 @@ export type PodcastEpisodeMeta = {
   episodeNumber: number | null;
   title: string;
   summary: string;
+  /** Search description when the on-page summary would fall outside 150 to 158 characters. */
+  metaDescription?: string;
   youtubeId: string | null;
   /** Publish time from the matched YouTube video. Date only, or a full ISO timestamp. */
   published: string | null;

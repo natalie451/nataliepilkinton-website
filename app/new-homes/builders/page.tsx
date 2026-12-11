@@ -11,7 +11,7 @@ import { buildMetadata } from "@/lib/seo/metadata";
 export const metadata: Metadata = buildMetadata({
   title: "Houston new home builders",
   description:
-    "Toll Brothers and Perry Homes pages for Greater Houston, with communities Natalie can tour. She is a REALTOR, not a lender. Call (832) 981-5271.",
+    "Toll Brothers and Perry Homes pages for Greater Houston, with communities Natalie can tour with you. She is a REALTOR, not a lender. Call (832) 981-5271.",
   path: "/new-homes/builders",
 });
 
