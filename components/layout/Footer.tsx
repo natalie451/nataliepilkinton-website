@@ -82,15 +82,15 @@ export function Footer() {
         </div>
 
         {/* Name, address, phone and brokerage disclosures — kept identical to schema and external profiles */}
-        <div className="border-t border-white/10 pt-lg text-sm text-cream/70 max-md:text-center">
-          <p className="mb-xs">
+        <div className="border-t border-white/10 pt-lg text-sm text-cream/80 max-md:text-center">
+          <p className="mb-xs text-cream/80">
             <span className="text-cream font-semibold">{siteConfig.name}</span>, REALTOR® · {siteConfig.brand} ·{" "}
             {siteConfig.address.street}, {siteConfig.address.city}, {siteConfig.address.region} {siteConfig.address.postalCode} ·{" "}
             <a href={siteConfig.phoneHref} className="text-cream underline hover:text-white transition-colors">
               {siteConfig.phone}
             </a>
           </p>
-          <p>
+          <p className="text-cream/80">
             TREC License #{siteConfig.licenseNumber} ·{" "}
             <a href={siteConfig.brokerage.iabsUrl} target="_blank" rel="noopener noreferrer" className="text-cream underline hover:text-white transition-colors">
               Information About Brokerage Services

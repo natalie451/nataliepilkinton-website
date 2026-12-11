@@ -20,6 +20,7 @@ const staticPaths = [
   "/webinar",
 
   "/buyers",
+  "/buyers/free-home-list",
   "/buyers/first-time-buyers",
   "/buyers/how-much-money-to-buy-a-house-houston",
   "/buyers/closing-costs-texas",

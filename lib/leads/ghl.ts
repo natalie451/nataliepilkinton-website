@@ -1,4 +1,4 @@
-import { kindLabel, leadSource, leadTags, type LeadKind } from "./kinds";
+import { crmSource, kindLabel, leadTags, type LeadKind } from "./kinds";
 import { firstStage, parsePipelineMap, resolvePipeline, type GhlPipeline, type GhlStage } from "./pipelines";
 
 const API_BASE = "https://services.leadconnectorhq.com";
@@ -41,7 +41,7 @@ export async function syncLeadToGhl(lead: GhlLead): Promise<boolean> {
 
   const [firstName, ...rest] = lead.name.split(/\s+/);
   const lastName = rest.join(" ");
-  const source = leadSource(lead.resource);
+  const source = crmSource(lead.resource);
   const contact = await ghlRequest("/contacts/upsert", {
     method: "POST",
     body: JSON.stringify({

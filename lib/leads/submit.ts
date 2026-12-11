@@ -6,6 +6,7 @@ export type LeadSubmission = {
   interest?: string;
   note?: string;
   address?: string;
+  details?: Record<string, string>;
   honeypot?: string;
 };
 
