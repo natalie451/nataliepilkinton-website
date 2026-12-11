@@ -452,6 +452,69 @@ export const communityGalleries: Record<string, CommunityGallery> = {
       {"src":"/new-homes/sienna/pool.webp","alt":"Pool with a Sienna Plantation chair, published on the Sienna homepage","width":1200,"height":800},
     ],
   },
+  candela: {
+    creditName: "Perry Homes",
+    creditUrl: "https://www.perryhomes.com/new-homes/texas/houston/candela",
+    photos: [
+      { src: "/images/new-homes/candela/model.jpg", alt: "Perry Homes model exterior at 26527 Gleaming Dawn Way in Candela, Richmond", width: 1600, height: 900 },
+      { src: "/images/new-homes/candela/monument.jpg", alt: "Candela entry monument with the community name", width: 1600, height: 900 },
+    ],
+  },
+  "candela-south": {
+    creditName: "Perry Homes",
+    creditUrl: "https://www.perryhomes.com/new-homes/texas/houston/candela-south",
+    photos: [
+      { src: "/images/new-homes/candela-south/model.jpg", alt: "Perry Homes model exterior at 8606 Gleaming Village Way in Candela South, Richmond", width: 1600, height: 900 },
+      { src: "/images/new-homes/candela-south/playground.jpg", alt: "Playground published by Perry Homes for Candela South", width: 1600, height: 900 },
+    ],
+  },
+  "austin-point": {
+    creditName: "Perry Homes",
+    creditUrl: "https://www.perryhomes.com/new-homes/texas/houston/austin-point",
+    photos: [
+      { src: "/images/new-homes/austin-point/model-40.jpg", alt: "Perry Homes 40-foot model exterior at 4714 North Star Trail in Austin Point, Richmond", width: 1600, height: 900 },
+      { src: "/images/new-homes/austin-point/model-60.jpg", alt: "Perry Homes 60-foot model exterior at 4902 North Star Trail in Austin Point, Richmond", width: 1600, height: 1067 },
+      { src: "/images/new-homes/austin-point/the-1824.jpg", alt: "The 1824 gathering place at Austin Point, with the community mark and no builder sign", width: 1600, height: 1198 },
+    ],
+  },
+  "the-george": {
+    creditName: "Perry Homes",
+    creditUrl: "https://www.perryhomes.com/new-homes/texas/houston/the-george",
+    photos: [
+      { src: "/images/new-homes/the-george/model.jpg", alt: "Perry Homes model exterior at 7722 Tribute Circle in The George, Richmond", width: 1600, height: 900 },
+    ],
+  },
+  brookewater: {
+    creditName: "Perry Homes",
+    creditUrl: "https://www.perryhomes.com/new-homes/texas/houston/brookewater",
+    photos: [
+      { src: "/images/new-homes/brookewater/model.jpg", alt: "Perry Homes model exterior at 5202 Eloise Harper Lane in Brookewater, Rosenberg", width: 1600, height: 900 },
+      { src: "/images/new-homes/brookewater/monument.jpg", alt: "Brookewater entry monument with the community name", width: 1600, height: 900 },
+    ],
+  },
+  valencia: {
+    creditName: "Perry Homes",
+    creditUrl: "https://www.perryhomes.com/new-homes/texas/houston/valencia",
+    photos: [
+      { src: "/images/new-homes/valencia/model.jpg", alt: "Perry Homes 45-foot model exterior at 5923 Regala Drive in Valencia by Hillwood, Manvel", width: 1600, height: 900 },
+      { src: "/images/new-homes/valencia/monument.jpg", alt: "Valencia entry monument reading Valencia, Manvel, Texas", width: 1600, height: 900 },
+    ],
+  },
+  midline: {
+    creditName: "Perry Homes",
+    creditUrl: "https://www.perryhomes.com/new-homes/texas/houston/midline",
+    photos: [
+      { src: "/images/new-homes/midline/model.jpg", alt: "Perry Homes model exterior at 18114 Midline Landing Trail in Midline, Webster", width: 1600, height: 900 },
+    ],
+  },
+  legacy: {
+    creditName: "Perry Homes",
+    creditUrl: "https://www.perryhomes.com/new-homes/texas/houston/legacy",
+    photos: [
+      { src: "/images/new-homes/legacy/model.jpg", alt: "Perry Homes model exterior at 637 Barrel Oak Drive in Legacy by Hillwood, League City", width: 1600, height: 900 },
+      { src: "/images/new-homes/legacy/arch.jpg", alt: "Legacy entry arch with the community name", width: 1600, height: 900 },
+    ],
+  },
 };
 
 function imageSize(file: string) {
