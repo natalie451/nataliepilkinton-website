@@ -1,8 +1,10 @@
 import Image from "next/image";
+import Link from "next/link";
 import { PhotoCredit } from "@/components/new-homes/PhotoCredit";
 import { Button } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 import { builderHomePhoto } from "@/lib/data/builderHomePhotos";
+import { builderPagePath } from "@/lib/data/builderPages";
 import { siteConfig } from "@/lib/data/navigation";
 import type { NewHomeCommunity } from "@/lib/data/newHomes";
 import {
@@ -48,9 +50,11 @@ export function BuildersInCommunity({ community }: { community: NewHomeCommunity
           {community.builders.map((builder) => {
             const promos = promosForBuilder(community.slug, builder.name);
             const photo = builderHomePhoto(community.slug, builder.name);
+            const builderHref = builderPagePath(builder.name);
             return (
               <article
                 key={builder.name}
+                id={builder.id}
                 className={
                   photo
                     ? "overflow-hidden rounded-xs border border-gray-light bg-white"
@@ -74,7 +78,15 @@ export function BuildersInCommunity({ community }: { community: NewHomeCommunity
                   </figure>
                 ) : null}
                 <div className={photo ? "px-lg pb-lg" : undefined}>
-                  <h3 className={photo ? "mb-sm mt-sm text-xl" : "mb-sm mt-0 text-xl"}>{builder.name}</h3>
+                  <h3 className={photo ? "mb-sm mt-sm text-xl" : "mb-sm mt-0 text-xl"}>
+                    {builderHref ? (
+                      <Link href={builderHref} className="underline underline-offset-4">
+                        {builder.name}
+                      </Link>
+                    ) : (
+                      builder.name
+                    )}
+                  </h3>
                   <p className="mb-0 text-gray-dark">{builder.detail}</p>
                   {promos.map((promo) => (
                     <IncentiveBlock key={promo.text.slice(0, 40)} promo={promo} />

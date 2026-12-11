@@ -113,7 +113,7 @@ export function WaysToMakeItWork({
           ))}
         </div>
         <p className="mt-lg max-w-[46rem] text-navy">
-          Natalie is a REALTOR, not a lender; she works with your lender of choice.
+          Natalie is a REALTOR, not a lender. She works with whatever lender the buyer chooses.
         </p>
         <div className="flex flex-wrap gap-sm">
           <Button href={ctaHref} external={ctaExternal}>

@@ -407,7 +407,7 @@ export const relocationCities: RelocationCity[] = [
     },
     newHomesPath: "/new-homes/cypress",
     overview: [
-      "The Cypress new-home pages cover Bridgeland, Towne Lake, and Marvida, in northwest Houston from FM 529 to Tuckerton. Elyson uses a Katy address and is filed under Katy.",
+      "The Cypress new-home pages cover Bridgeland, Towne Lake, and Marvida, plus Toll Brothers at Dunham Pointe and the coming-soon Watersong community. Elyson uses a Katy address and is filed under Katy.",
       "Natalie works with relocation buyers looking at Cypress. She is a REALTOR, not a lender.",
     ],
     commute: [
@@ -415,12 +415,12 @@ export const relocationCities: RelocationCity[] = [
       "This page does not publish drive times. Ask Natalie about the village and the office you need to reach.",
     ],
     lifestyle: [
-      "Bridgeland is the large Howard Hughes community. Towne Lake is a Caldwell Companies community built around a private lake. Marvida is a Starwood Land community with The Island Amenity Village.",
+      "Bridgeland is the large Howard Hughes community. Towne Lake is a Caldwell Companies community built around a private lake. Marvida is a Starwood Land community with The Island Amenity Village. Dunham Pointe is a Toll Brothers community. Watersong is a Toll Brothers community announced as coming soon.",
       "Ask Natalie which one fits how you want to live. This page does not rank them.",
     ],
     districts: ["Cypress-Fairbanks ISD", "Waller ISD"],
     schools: [
-      "Marvida's page names Cypress-Fairbanks ISD and says zones can change. Towne Lake is described as part of the Cypress-Fairbanks area, without a campus list on the pages reviewed for this site. Bridgeland's page says more than one district can apply and notes that Creekland Village has been marketed with Waller ISD in builder materials.",
+      "Marvida's page names Cypress-Fairbanks ISD and says zones can change. Towne Lake is described as part of the Cypress-Fairbanks area, without a campus list on the pages reviewed for this site. Bridgeland's page says more than one district can apply and notes that Creekland Village has been marketed with Waller ISD in builder materials. Dunham Pointe and Watersong name Cypress-Fairbanks ISD on their Toll Brothers pages.",
       "Ask Natalie to confirm the homesite. This page does not rate schools.",
     ],
   },
@@ -441,7 +441,7 @@ export const relocationCities: RelocationCity[] = [
     },
     newHomesPath: "/new-homes/katy",
     overview: [
-      "Elyson and Cane Island are the Katy communities with their own pages on this site. Both are north of Interstate 10. The Katy new-homes page also links Fulshear communities south of I-10.",
+      "Elyson, Cane Island, Grange, and Legacy Prairie at Katy Court have their own Katy pages. Elyson and Cane Island are north of Interstate 10. The Katy new-homes page also links Fulshear communities south of I-10, including Pecan Ridge, Heritage Bend, and Fulshear Lakes.",
       "Natalie helps people moving to Katy. She is a REALTOR with HomeRock Realty.",
     ],
     commute: [
@@ -449,7 +449,7 @@ export const relocationCities: RelocationCity[] = [
       "This page does not publish drive times. Ask Natalie about your office.",
     ],
     lifestyle: [
-      "Elyson and Cane Island are master-planned communities north of I-10. Fulshear, including Cross Creek West, Tamarron, and Jordan Ranch, is a different search south of I-10.",
+      "Elyson and Cane Island are master-planned communities north of I-10. Grange and Legacy Prairie at Katy Court are also on the Katy page. Fulshear, including Cross Creek West, Tamarron, Jordan Ranch, Pecan Ridge, Heritage Bend, and Fulshear Lakes, is a different search south of I-10.",
       "Ask Natalie whether you want to be north of I-10, nearer the Energy Corridor, or south toward Fulshear.",
     ],
     districts: ["Katy ISD", "Cypress-Fairbanks ISD"],
@@ -475,7 +475,7 @@ export const relocationCities: RelocationCity[] = [
     },
     newHomesPath: "/new-homes/magnolia",
     overview: [
-      "Magnolia's new-home pages cover Audubon and COLTON, along SH 249, FM 1488, and FM 1486. Audubon publishes a Magnolia address at SH 249 and FM 1488. COLTON publishes a Todd Mission address at SH 249 and FM 1486.",
+      "Magnolia's new-home pages cover Audubon, COLTON, Kresston, Wildtree, Woodhavyn, and Escondido, along SH 249, FM 1488, and FM 1486. Audubon publishes a Magnolia address at SH 249 and FM 1488. COLTON publishes a Todd Mission address at SH 249 and FM 1486. Kresston's welcome center publishes a Montgomery address.",
       "Natalie works with buyers moving to this corridor. She is a REALTOR, not a lender.",
     ],
     commute: [
@@ -483,7 +483,7 @@ export const relocationCities: RelocationCity[] = [
       "This page does not publish drive times. Ask Natalie about the community and where you need to be during the week.",
     ],
     lifestyle: [
-      "Audubon and COLTON are the master plans with current community sites on this page's new-homes guide. COLTON is filed under Magnolia because it publishes Magnolia ISD schools, even though the address says Todd Mission.",
+      "Audubon, COLTON, Kresston, Wildtree, Woodhavyn, and Escondido are on the Magnolia new-homes guide. COLTON is filed under Magnolia because it publishes Magnolia ISD schools, even though the address says Todd Mission.",
       "Ask Natalie if you want to be closer to Magnolia, closer to Tomball, or farther out along SH 249. This page does not rank them.",
     ],
     districts: ["Magnolia ISD"],
@@ -509,7 +509,7 @@ export const relocationCities: RelocationCity[] = [
     },
     newHomesPath: "/new-homes/montgomery",
     overview: [
-      "Montgomery's new-home pages name Lake Conroe, FM 2854, and FM 1488. Woodforest and Fairwater sit south of Lake Conroe. Two Step Farm is north of FM 1488, between I-45 and Highway 249. Briarley is minutes from Lake Conroe, with a model on Plott Hound Drive.",
+      "Montgomery's new-home pages name Lake Conroe, FM 2854, and FM 1488. Woodforest and Fairwater sit south of Lake Conroe. Two Step Farm is north of FM 1488, between I-45 and Highway 249. Briarley is minutes from Lake Conroe, with a J. Patrick model on Plott Hound Drive, and Perry Homes also publishes homes there. Walden Creek is the Lake Conroe-area community where Perry Homes lists a sales office on Scarlet Paintbrush Drive.",
       "Natalie helps people moving to Montgomery. She is a REALTOR with HomeRock Realty in Spring.",
     ],
     commute: [
@@ -517,7 +517,7 @@ export const relocationCities: RelocationCity[] = [
       "This page does not publish drive times. Ask Natalie about the side of Lake Conroe, or the FM 1488 address, you are considering.",
     ],
     lifestyle: [
-      "Woodforest is the large Johnson Development community. Fairwater is the smaller community on FM 2854. Two Step Farm is the community north of FM 1488. Briarley is the J. Patrick Homes community minutes from Lake Conroe.",
+      "Woodforest is the large Johnson Development community. Fairwater is the smaller community on FM 2854. Two Step Farm is the community north of FM 1488. Briarley is minutes from Lake Conroe. Walden Creek is also near Lake Conroe.",
       "Ask Natalie whether you want to be near the lake or farther south toward The Woodlands. This page does not rank them.",
     ],
     districts: ["Conroe ISD", "Montgomery ISD"],

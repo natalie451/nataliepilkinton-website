@@ -77,6 +77,19 @@ export default function NewHomesPage() {
         </Container>
       </section>
 
+      <Section>
+        <Container>
+          <h2>Builders</h2>
+          <p className="max-w-[46rem] text-gray-dark">
+            Toll Brothers and Perry Homes each have a page with the Houston offer checked December 10, 2026, and a link to every community on this site where that builder is listed.
+          </p>
+          <div className="flex flex-wrap gap-sm">
+            <Button href="/new-homes/builders/toll-brothers">Toll Brothers</Button>
+            <Button href="/new-homes/builders/perry-homes" variant="secondary">Perry Homes</Button>
+          </div>
+        </Container>
+      </Section>
+
       <Section id="cities">
         <Container>
           <h2>Pick a community</h2>

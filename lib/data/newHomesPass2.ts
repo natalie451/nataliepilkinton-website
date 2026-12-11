@@ -406,6 +406,11 @@ export const pass2Communities: NewHomeCommunity[] = [
     homes: "The Hearth Collection is about 1,662 to 2,561 square feet. Autograph says Riceland will hold about 4,500 families when complete.",
     builders: [
       { name: "Autograph Homes", detail: "Hearth Collection from the low $300s. Seuss plan from $341,990. Address 11914 Perch Drive, Mont Belvieu, TX 77523." },
+      {
+        name: "Perry Homes",
+        detail:
+          "Checked December 10, 2026. Now open. 50-foot homesites from the $420s, 60-foot from the $580s, and 70-foot from the $720s. Sales at 12026 Grassy Bend Dr, Mont Belvieu, TX 77523.",
+      },
     ],
     amenities: [
       "Autograph describes future retail and community gathering spaces. It does not print a finished amenity list.",
@@ -415,11 +420,13 @@ export const pass2Communities: NewHomeCommunity[] = [
       "Autograph lists Barbers Hill Independent School District, including the Early Childhood Center, Barbers Hill Elementary School North, Intermediate School North, Middle School North, and Barbers Hill High School. Confirm the lot.",
     sources: [
       { label: "Autograph Homes, Riceland", url: "https://autographhomes.com/community/mont-belvieu/riceland" },
+      { label: "Perry Homes at Riceland", url: "https://www.perryhomes.com/new-homes/texas/houston/riceland" },
     ],
     faqs: [
       {
         question: "Who builds in Riceland?",
-        answer: "Autograph Homes publishes the Hearth Collection from the low $300s.",
+        answer:
+          "Autograph Homes publishes the Hearth Collection from the low $300s. Perry Homes also lists Riceland as now open, with 50-foot homesites from the $420s, 60-foot from the $580s, and 70-foot from the $720s.",
       },
       {
         question: "What school district is Riceland in?",

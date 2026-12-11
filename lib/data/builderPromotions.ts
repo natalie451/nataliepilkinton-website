@@ -1,8 +1,10 @@
+import { dec10LastChecked, dec10PromoAdditions } from "@/lib/data/builderPromotionsDec10";
+
 /**
  * Current builder promotions, keyed by community slug.
  * Update this file weekly. Pages read it and do not hard-code offers.
  * Only include language printed on that community's or builder's official page.
- * Last checked: November 9, 2026.
+ * Last checked: November 9, 2026. Toll Brothers and Perry Homes additions: December 10, 2026.
  */
 
 export type BuilderPromo = {
@@ -26,6 +28,7 @@ const promoLastCheckedByCommunity: Record<string, string> = {
   stonebrooke: "December 9, 2026",
   "pine-rock-south": "December 9, 2026",
   briarley: "December 9, 2026",
+  ...dec10LastChecked,
 };
 
 export function lastCheckedLabel(slug: string) {
@@ -205,12 +208,6 @@ export const builderPromotions: Record<string, BuilderPromo[]> = {
       text: "Special Rate: 4.250% (6.789% APR) first-year rate on a conventional jumbo 30-year fixed with a 2/1 buydown. No end date is printed.",
       sourceLabel: "Tri Pointe Homes, Woodson's Reserve",
       sourceUrl: "https://www.tripointehomes.com/tx/houston/woodsons-reserve",
-    },
-    {
-      builder: "Toll Brothers",
-      text: "5.49% (5.76% APR) 30-year fixed. Limited time only on select homes. No end date is printed on the community page.",
-      sourceLabel: "Toll Brothers, Woodson's Reserve",
-      sourceUrl: "https://www.tollbrothers.com/luxury-homes-for-sale/Texas/Woodson's-Reserve",
     },
   ],
   bridgeland: [
@@ -820,12 +817,6 @@ export const builderPromotions: Record<string, BuilderPromo[]> = {
       sourceLabel: "Tri Pointe Homes, Oakhill Reserve",
       sourceUrl: "https://www.tripointehomes.com/tx/houston/oakhill-reserve",
     },
-    {
-      builder: "Toll Brothers",
-      text: "5.49% (6.27% APR) FHA 30-year fixed. Limited time only on select homes. No end date is printed on the community page.",
-      sourceLabel: "Toll Brothers at Oakhill Reserve",
-      sourceUrl: "https://www.tollbrothers.com/luxury-homes-for-sale/Texas/Toll-Brothers-at-Oakhill-Reserve",
-    },
   ],
   "briscoe-falls": [
     {
@@ -958,6 +949,10 @@ export const builderPromotions: Record<string, BuilderPromo[]> = {
   "pine-rock-south": [],
   briarley: [],
 };
+
+for (const [slug, promos] of Object.entries(dec10PromoAdditions)) {
+  builderPromotions[slug] = [...(builderPromotions[slug] ?? []), ...promos];
+}
 
 export function promosForCommunity(slug: string) {
   return builderPromotions[slug] ?? [];

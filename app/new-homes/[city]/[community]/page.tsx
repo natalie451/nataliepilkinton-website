@@ -150,7 +150,7 @@ export default async function NewHomeCommunityPage({ params }: { params: Promise
           align="left"
           eyebrow={`${city.name}, TX`}
           title={community.name}
-          subheading={`${community.developer}. ${community.address}. The community site did not publish usable photographs.`}
+          subheading={`${community.developer.replace(/\.\s*$/, "")}. ${community.address}. Ask Natalie if you want photos before you tour.`}
         />
       )}
 
@@ -160,7 +160,7 @@ export default async function NewHomeCommunityPage({ params }: { params: Promise
             <h2>Around {community.name}</h2>
             <p className="max-w-[42rem] text-gray-dark">
               {galleryPhotos.some((photo) => !photo.creditName)
-                ? "Photographs from the community website are credited to that site. Any photo marked Natalie Pilkinton was taken by her."
+                ? "Images from the community or builder website are credited to that site. Renderings are labeled in the caption. Any photo marked Natalie Pilkinton was taken by her."
                 : "Photographs by Natalie Pilkinton."}
             </p>
             <CommunityPhotoGrid photos={galleryPhotos} />
@@ -238,8 +238,6 @@ export default async function NewHomeCommunityPage({ params }: { params: Promise
 
       <BuildersInCommunity community={community} />
 
-      <WaysToMakeItWork variant="full" ctaHref="#tour" />
-
       <Section>
         <Container className="max-w-[48rem]">
           <h2>Amenities</h2>
@@ -250,6 +248,8 @@ export default async function NewHomeCommunityPage({ params }: { params: Promise
           </ul>
         </Container>
       </Section>
+
+      <WaysToMakeItWork variant="full" ctaHref="#tour" />
 
       <NewHomesTrust />
 
