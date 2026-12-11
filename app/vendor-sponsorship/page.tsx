@@ -7,7 +7,7 @@ import { faqSchema, jsonLdScriptProps } from "@/lib/seo/schema";
 export const metadata: Metadata = buildMetadata({
   title: "Vendor Sponsorship: Investor Meetup",
   description:
-    "Sponsor Natalie Pilkinton's Spring/Woodlands real estate investor network. Listed vendor, event sponsor and exclusive category packages for investor-friendly businesses.",
+    "Sponsor Natalie's Spring and Woodlands investor meetup. Listed vendor, event sponsor, and exclusive category packages for investor-friendly businesses.",
   path: "/vendor-sponsorship",
 });
 
@@ -264,13 +264,21 @@ export default function VendorSponsorshipPage() {
               Ready to Connect With Our Investors?
             </h2>
             <a
-              href="https://investsponsorship.nataliepilkinton.com/home--vendor--sponsorship-opportunities"
-              target="_blank"
-              rel="noopener noreferrer"
+              href="/vendor-sponsorship/advertise-to-investors"
               className="mt-6 sm:mt-8 inline-flex rounded-lg bg-cream px-5 sm:px-6 py-2.5 sm:py-3 font-bold text-blue transition-colors hover:bg-white"
             >
-              Apply for Sponsorship
+              Advertise to investors
             </a>
+            <p className="mt-4 text-sm text-cream/80">
+              <a
+                href="https://investsponsorship.nataliepilkinton.com/home--vendor--sponsorship-opportunities"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-cream underline underline-offset-2"
+              >
+                Or use the existing sponsorship application
+              </a>
+            </p>
           </div>
         </section>
       </div>

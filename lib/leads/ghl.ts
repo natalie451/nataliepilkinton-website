@@ -29,6 +29,10 @@ type GhlLead = {
   kind: LeadKind;
   note?: string;
   address?: string;
+  companyName?: string;
+  website?: string;
+  tags?: string[];
+  source?: string;
 };
 
 /** Upsert the contact and open an opportunity. Contact success is enough to count. */
@@ -41,7 +45,8 @@ export async function syncLeadToGhl(lead: GhlLead): Promise<boolean> {
 
   const [firstName, ...rest] = lead.name.split(/\s+/);
   const lastName = rest.join(" ");
-  const source = leadSource(lead.resource);
+  const source = lead.source ?? leadSource(lead.resource);
+  const tags = [...new Set([...leadTags(lead.kind, lead.resource), ...(lead.tags ?? [])])].map((tag) => tag.slice(0, 50));
   const contact = await ghlRequest("/contacts/upsert", {
     method: "POST",
     body: JSON.stringify({
@@ -51,9 +56,11 @@ export async function syncLeadToGhl(lead: GhlLead): Promise<boolean> {
       ...(lastName ? { lastName } : {}),
       name: lead.name,
       source,
-      tags: leadTags(lead.kind, lead.resource),
+      tags,
       ...(lead.phone ? { phone: toE164(lead.phone) } : {}),
       ...(lead.address ? { address1: lead.address } : {}),
+      ...(lead.companyName ? { companyName: lead.companyName } : {}),
+      ...(lead.website ? { website: lead.website } : {}),
     }),
   });
 

@@ -20,6 +20,8 @@ type CaptureInput = {
   honeypot?: string;
   note?: string;
   address?: string;
+  /** Which configured deliveries to use. Defaults to both. */
+  channels?: { ghl?: boolean; webhook?: boolean };
 };
 
 type CaptureResult = { ok: true } | { ok: false; status: number; message: string };
@@ -56,8 +58,8 @@ export async function captureLead(input: CaptureInput): Promise<CaptureResult> {
   if (honeypot) return { ok: true };
 
   const kind = classifyLead({ resource, interest });
-  const webhookUrl = process.env.LEAD_CAPTURE_WEBHOOK_URL?.trim();
-  const sendGhl = ghlConfigured();
+  const webhookUrl = input.channels?.webhook === false ? undefined : process.env.LEAD_CAPTURE_WEBHOOK_URL?.trim();
+  const sendGhl = input.channels?.ghl !== false && ghlConfigured();
 
   if (!sendGhl && !webhookUrl) {
     console.error("Lead capture is not configured. Set GoHighLevel keys or LEAD_CAPTURE_WEBHOOK_URL.");

@@ -41,8 +41,26 @@ const learningPath: { step: string; guides: Guide[] }[] = [
       {
         category: "Guide",
         title: "DSCR Loans in Texas",
-        description: "Qualify on the property's rent instead of your W-2 income.",
+        description: "Requirements, pros and cons, and how Houston taxes and insurance change the ratio.",
         href: "/investors/dscr-loans-texas",
+      },
+      {
+        category: "Guide",
+        title: "DSCR Loans in Houston",
+        description: "Non-homestead taxes, MUD districts, flood and wind insurance, and HOA checks.",
+        href: "/investors/dscr-loans-houston",
+      },
+      {
+        category: "Tool",
+        title: "DSCR Calculator",
+        description: "Enter your own rate estimate. See monthly PITIA and the ratio.",
+        href: "/investors/dscr-calculator",
+      },
+      {
+        category: "Checklist",
+        title: "Compare DSCR Lenders in Texas",
+        description: "Questions to ask. No rate quotes and no lender ranking.",
+        href: "/investors/dscr-lenders-texas",
       },
       {
         category: "Guide",
