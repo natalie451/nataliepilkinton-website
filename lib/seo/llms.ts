@@ -123,6 +123,11 @@ const pages: { path: string; title: string; summary: string }[] = [
     summary: "Neutral questions for comparing DSCR lenders. No rate quotes and no rankings. Points readers to the vendor list.",
   },
   {
+    path: "/lenders/brian-lupton/get-started",
+    title: "Find your loan fit",
+    summary: "Short quiz for Texas buyers and landlords. Goes to Closer Control with tags lender-squeeze, brian-lupton, and homerock-mortgage. Natalie is a REALTOR, not a lender.",
+  },
+  {
     path: "/lenders/brian-lupton",
     title: "Brian Lupton, HomeRock Mortgage",
     summary: "Mortgage loan originator, NMLS 2035744. Texas buyers and landlords can ask about DSCR, conventional, FHA, VA, USDA, and assistance programs. Natalie is a REALTOR, not a lender.",

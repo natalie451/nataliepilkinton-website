@@ -10,6 +10,10 @@ export function FeaturedLenderCallout() {
         <Link href="/lenders/brian-lupton" className="font-semibold underline underline-offset-2">
           Talk to Brian Lupton, HomeRock Mortgage
         </Link>
+        .{" "}
+        <Link href="/lenders/brian-lupton/get-started" className="font-semibold underline underline-offset-2">
+          Find my loan fit
+        </Link>
         . Natalie is a REALTOR, not a lender, and you can choose any lender.
       </p>
     </aside>

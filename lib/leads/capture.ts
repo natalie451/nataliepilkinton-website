@@ -20,6 +20,8 @@ type CaptureInput = {
   honeypot?: string;
   note?: string;
   address?: string;
+  tags?: string[];
+  source?: string;
   /** Which configured deliveries to use. Defaults to both. */
   channels?: { ghl?: boolean; webhook?: boolean };
 };
@@ -69,7 +71,17 @@ export async function captureLead(input: CaptureInput): Promise<CaptureResult> {
   const deliveries: Promise<boolean>[] = [];
   if (sendGhl) {
     deliveries.push(
-      syncLeadToGhl({ name, email, phone, resource, kind, note, address }).catch((error: unknown) => {
+      syncLeadToGhl({
+        name,
+        email,
+        phone,
+        resource,
+        kind,
+        note,
+        address,
+        tags: input.tags,
+        source: input.source,
+      }).catch((error: unknown) => {
         console.error("GoHighLevel lead sync failed.", error instanceof Error ? error.message : "unknown error");
         return false;
       }),

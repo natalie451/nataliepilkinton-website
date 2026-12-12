@@ -52,6 +52,7 @@ const staticPaths = [
   "/investors/case-studies",
   "/investors/vendors",
   "/lenders/brian-lupton",
+  "/lenders/brian-lupton/get-started",
   "/vendor-sponsorship",
   "/vendor-sponsorship/advertise-to-investors",
 
@@ -100,6 +101,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/investors/dscr-lenders-texas": "2026-12-12",
     "/vendor-sponsorship/advertise-to-investors": "2026-12-11",
     "/lenders/brian-lupton": "2026-12-12",
+    "/lenders/brian-lupton/get-started": "2026-12-12",
   };
 
   const entries: Entry[] = [

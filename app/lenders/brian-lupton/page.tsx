@@ -161,6 +161,9 @@ export default function BrianLuptonPage() {
         subheading="Mortgage loan originator for Texas buyers and landlords. NMLS #2035744. Natalie is a REALTOR, not a lender, and you can choose any lender."
       >
         <div className="flex flex-wrap gap-sm">
+          <Button href="/lenders/brian-lupton/get-started" variant="on-blue">
+            Find my loan fit
+          </Button>
           <Button href={brianLupton.applyUrl} external variant="on-blue">
             Apply with Brian
           </Button>
@@ -209,6 +212,13 @@ export default function BrianLuptonPage() {
                 </p>
               </article>
             ))}
+          </div>
+          <div className="mt-2xl rounded-xs bg-blue p-lg text-cream [&_h2]:text-cream [&_p]:text-cream">
+            <h2 className="text-cream mt-0">Find the loan that fits your situation</h2>
+            <p className="text-cream/90">A short quiz. No rate quote and no approval promise. You can still choose any lender.</p>
+            <Button href="/lenders/brian-lupton/get-started" variant="on-blue">
+              Find my loan fit
+            </Button>
           </div>
           <h2 className="mt-2xl">Frequently asked questions</h2>
           {faqs.map((faq) => (
