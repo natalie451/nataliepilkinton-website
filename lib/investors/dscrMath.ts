@@ -22,8 +22,8 @@ export type DscrResult = {
   cashFlowBeforeReserves: number;
 };
 
-/** Hypothetical inputs for the labeled Houston example. Not a listing, tax bill, or rate quote. */
-export const illustrativeHoustonExample = {
+/** Hypothetical inputs for the labeled Texas example. Not a listing, tax bill, or rate quote. */
+export const illustrativeTexasExample = {
   monthlyRent: 2000,
   purchasePrice: 250000,
   downPaymentPercent: 25,

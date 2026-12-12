@@ -94,7 +94,7 @@ export function DscrCalculator({ showEmail = false }: { showEmail?: boolean }) {
       `Monthly HOA: ${hoa || "0"}`,
       `Monthly PITIA: ${formatMoney(result.pitia)}`,
       `DSCR: ${formatRatio(result.dscr)}`,
-      "Asked for Houston rentals that pencil.",
+      "Asked for Texas rentals that pencil for DSCR.",
     ].join("\n");
 
     const sent = await submitLead({
@@ -206,9 +206,9 @@ export function DscrCalculator({ showEmail = false }: { showEmail?: boolean }) {
 
       {showEmail ? (
         <div className="mt-lg">
-          <h3 className="text-xl">Email me my DSCR numbers + get Houston rentals that pencil</h3>
+          <h3 className="text-xl">Email me my DSCR numbers + get Texas rentals that pencil for DSCR</h3>
           {emailStatus === "sent" ? (
-            <p className="mb-0">Thanks. Natalie will follow up with these numbers and Houston rental notes. This is not a loan approval.</p>
+            <p className="mb-0">Thanks. Natalie will follow up with these numbers and Texas rental notes. This is not a loan approval.</p>
           ) : (
             <form onSubmit={sendEmail} className="flex flex-col gap-md">
               <input name="name" type="text" required autoComplete="name" placeholder="Your name" className={inputClasses} />
@@ -224,7 +224,7 @@ export function DscrCalculator({ showEmail = false }: { showEmail?: boolean }) {
                 </p>
               )}
               <p className="text-xs text-gray-dark mb-0">
-                Natalie will use this to follow up about Houston rentals. She is a REALTOR, not a lender. You can also{" "}
+                Natalie will use this to follow up about Texas rentals that pencil for DSCR. She is a REALTOR, not a lender. You can also{" "}
                 <Link href="/investors/vendors" className="underline underline-offset-2">
                   compare investor vendors
                 </Link>

@@ -1,145 +1,6 @@
 import type { AcademyGuide } from "@/lib/content/academy/types";
 
-const published = "2026-12-11";
-
-export const houstonDscrGuide: AcademyGuide = {
-  path: "/investors/dscr-loans-houston",
-  metaTitle: "DSCR Loan Houston: Taxes, Insurance and PITIA Guide",
-  metaDescription:
-    "Houston and North Houston DSCR guide: non-homestead taxes, MUD districts, flood and wind insurance, and HOA checks. Natalie is a REALTOR, not a lender.",
-  h1: "DSCR Loans in Houston and North Houston",
-  subheading: "How local taxes, insurance, and rental rules change the ratio",
-  breadcrumbs: [
-    { name: "Investors", path: "/investors" },
-    { name: "DSCR Loans", path: "/investors/dscr-loans-texas" },
-    { name: "Houston", path: "/investors/dscr-loans-houston" },
-  ],
-  datePublished: published,
-  shortAnswer: [
-    "A Houston DSCR loan still uses the same ratio as anywhere else: monthly rent divided by monthly PITIA. What changes in Houston and North Houston is the size of the tax and insurance lines inside that payment.",
-    "Natalie Pilkinton is a REALTOR, not a lender. She does not quote rates or approve loans. You are free to work with whatever lender you choose. Compare DSCR lenders and investor-friendly pros on her vendor list. Paid placements are labeled Sponsored.",
-  ],
-  sections: [
-    {
-      heading: "Compare DSCR lenders and investor-friendly pros",
-      paragraphs: [
-        "Start with the vendor list if you want names to call. This page explains the Houston costs that move the ratio. It is not a lender ranking and not a rate sheet.",
-      ],
-      widget: "vendor-directory",
-    },
-    {
-      heading: "Texas non-homestead property taxes",
-      paragraphs: [
-        "A homestead exemption is for a principal residence. It does not stay with the house when an investor buys it as a rental. The seller's tax bill can be lower than the bill you will pay, because their exemptions do not transfer to you.",
-        "Before you put a tax number into a DSCR conversation, read the county appraisal district account and the tax certificate. Use the taxes an investor would actually escrow, not last year's owner-occupant bill. The statewide formula and the typical lender checklist are on the [DSCR loan Texas guide](/investors/dscr-loans-texas).",
-      ],
-    },
-    {
-      heading: "MUD districts in Houston suburbs",
-      paragraphs: [
-        "Many master-planned communities around Houston use a municipal utility district. A MUD can levy its own property tax on top of county, school, and city taxes. That extra line is part of annual taxes, so it is part of PITIA.",
-        "The tax certificate shows whether a MUD or another special district is on the property. Two houses at the same price can produce different DSCR results when one sits in a MUD and the other does not. Confirm the district before you write an offer. This is true in Houston and in North Houston suburbs, including areas Natalie serves such as Spring, Tomball, Cypress, Humble, and Conroe.",
-      ],
-    },
-    {
-      heading: "Flood and windstorm insurance inside PITIA",
-      paragraphs: [
-        "Insurance is not a side cost on a DSCR loan. If you carry it, or if the lender requires it, the premium is inside the monthly payment the ratio uses.",
-        "Ask for a quote on the specific property. If the home needs flood insurance, or windstorm coverage, put that premium in the insurance line before you decide the rent covers the payment. A quote from a different house, or a guess, will not tell you the ratio.",
-        "Natalie does not quote insurance premiums. An insurance broker on the vendor list can. Paid placements there are labeled Sponsored.",
-      ],
-    },
-    {
-      heading: "HOA and deed restriction checks",
-      paragraphs: [
-        "Some Houston-area HOAs and deed restrictions limit long-term rentals, cap the number of rentals, or ban short-term stays. A restriction that blocks the rent you counted on changes the DSCR, because the income is no longer available.",
-        "Read the restrictions, the resale certificate, and any leasing rules before you rely on a rent number. Do this for a house inside the City of Houston and for a house in a suburb with a property owners association.",
-      ],
-    },
-    {
-      heading: "Short-term rentals inside Houston city limits",
-      paragraphs: [
-        "The City of Houston's short-term rental ordinance took effect January 1, 2026. Inside Houston city limits, a dwelling rented for less than 30 consecutive days needs a city certificate of registration. Confirm the current rules before you count short-term income.",
-        "The ordinance applies inside Houston city limits. A property in another city, or in an unincorporated area, follows that jurisdiction. Spring, Tomball, Cypress, Humble, and Conroe are not a substitute for checking the city or county that actually governs the lot.",
-        "Lenders also differ on whether they will use short-term rental income, and on how much history they want. Ask the lender. This page does not promise that a lender will count it.",
-      ],
-    },
-    {
-      heading: "A Houston example with hypothetical assumptions",
-      paragraphs: [
-        "The numbers below are a teaching example. They are not a Houston rent survey, a tax rate, or a rate quote. Use them to see how taxes and insurance sit inside PITIA, then replace every line with the property you are underwriting.",
-      ],
-      widget: "dscr-example",
-    },
-    {
-      heading: "Estimate the ratio with your own rate",
-      paragraphs: [
-        "Enter your own estimated interest rate. Natalie does not quote rates. For the email option, use the [DSCR calculator](/investors/dscr-calculator).",
-      ],
-      widget: "dscr-calculator",
-    },
-    {
-      heading: "What Natalie can do, and what she cannot",
-      paragraphs: [
-        "On a specific address, Natalie can pull rent comps and walk the DSCR math with you as your REALTOR. She cannot approve a loan, quote a rate, or tell you that a lender will say yes.",
-        "Questions to ask each lender, without a ranking, are on the [Texas DSCR lender checklist](/investors/dscr-lenders-texas).",
-      ],
-    },
-    {
-      heading: "For DSCR lenders and investor-friendly vendors",
-      widget: "vendor-sponsor",
-    },
-  ],
-  faqs: [
-    {
-      question: "Do Houston rental properties get a homestead exemption?",
-      answer:
-        "A homestead exemption is for a principal residence. An investor buying a rental generally does not keep the seller's homestead exemption. Confirm the exemptions on the appraisal district account before you use a tax bill in a DSCR calculation.",
-    },
-    {
-      question: "What is a MUD, and why does it change DSCR?",
-      answer:
-        "A municipal utility district can add its own property tax. That tax is part of PITIA, so it lowers the ratio if the rent stays the same. The tax certificate shows whether a MUD is on the property.",
-    },
-    {
-      question: "How do flood and windstorm insurance affect a Houston DSCR loan?",
-      answer:
-        "If the premium is part of the payment, it is part of PITIA. A higher insurance bill means you need more rent to reach the same ratio. Get a quote on the property. This page does not quote premiums.",
-    },
-    {
-      question: "Do I have to register a short-term rental in Houston?",
-      answer:
-        "Inside Houston city limits, the city's short-term rental ordinance took effect January 1, 2026. A stay under 30 consecutive days requires a certificate of registration. Other cities and unincorporated areas have their own rules. Lenders also decide whether they will use that income.",
-    },
-    {
-      question: "Is this page a DSCR loan quote for Houston?",
-      answer:
-        "No. Natalie Pilkinton is a REALTOR, not a lender. The example and the calculator use assumptions, including a rate you enter. You are free to work with whatever lender you choose. Browse the [investor vendor list](/investors/vendors). Paid placements are labeled Sponsored.",
-    },
-  ],
-  related: [
-    { label: "DSCR loans in Texas", href: "/investors/dscr-loans-texas", description: "The ratio, requirements, and pros and cons." },
-    { label: "DSCR calculator", href: "/investors/dscr-calculator", description: "Enter your own rate estimate." },
-    { label: "Compare DSCR lenders in Texas", href: "/investors/dscr-lenders-texas", description: "A neutral checklist. No rankings." },
-    { label: "Investor vendor list", href: "/investors/vendors", description: "Lenders and investor-friendly pros." },
-    { label: "Best Houston investment neighborhoods", href: "/blog/investing/best-investment-neighborhoods", description: "Neighborhood notes for Houston rentals." },
-    { label: "How to analyze an investment property", href: "/blog/investing/analyze-investment-properties", description: "Cap rate, cash-on-cash, and DSCR." },
-    { label: "How to start investing", href: "/investors/beginner", description: "The first rental and PITI." },
-  ],
-  sources: [
-    { label: "City of Houston: short-term rental ordinance, effective January 1, 2026", url: "https://www.houstontx.gov/ara/20250417" },
-    { label: "City of Houston permitting center: short-term rental ordinance", url: "https://www.houstonpermittingcenter.org/news-events/update-administration-regulatory-affairs-department-newly-adopted-short-term-rental" },
-    { label: "Harris Central Appraisal District", url: "https://hcad.org/" },
-  ],
-  disclaimer:
-    "This page is education, not lending, tax, or insurance advice. Tax bills, MUD rates, insurance premiums, and HOA rules are property-specific. The worked example is hypothetical. Natalie is a REALTOR, not a lender, and you are free to choose any lender.",
-  cta: {
-    title: "Want help underwriting a Houston rental?",
-    description: "Natalie can walk a specific address with you. She does not quote rates or approve loans.",
-    label: "Book a call",
-    bookHref: "https://calendly.com/nataliepilkinton",
-  },
-};
+const published = "2026-12-12";
 
 export const dscrLendersGuide: AcademyGuide = {
   path: "/investors/dscr-lenders-texas",
@@ -181,7 +42,7 @@ export const dscrLendersGuide: AcademyGuide = {
           ["Can the loan close in an LLC or other entity, and is a personal guarantee required?", "Many DSCR lenders allow entity vesting and still require a personal guarantee. Confirm before you write the contract."],
           ["How many months of reserves do you want, and which accounts count?", "Reserves are cash set aside for the payment. Ask what is eligible."],
           ["Do you escrow Texas property taxes and insurance?", "Escrow is how the lender collects those bills monthly. Texas bills move, and a shortage can raise the payment later."],
-          ["Will you count short-term rental income, and what history do you need?", "Some lenders will not use it. Inside Houston city limits, also confirm the city's registration rules."],
+          ["Will you count short-term rental income, and what history do you need?", "Some lenders will not use it. Confirm any city or county registration rules where the property sits."],
           ["What seasoning do you require on a cash-out refinance?", "This matters for a BRRRR refinance. See the [BRRRR guide](/investors/brrrr)."],
           ["What are the rate, points, and fees on this file?", "Get them from the lender. This page does not quote them."],
         ],
@@ -214,7 +75,7 @@ export const dscrLendersGuide: AcademyGuide = {
     {
       heading: "Texas tax and insurance escrows",
       paragraphs: [
-        "Ask whether the payment includes monthly escrow for property taxes and insurance. In Texas, a non-homestead tax bill and an insurance renewal can both rise. If they do, the next escrow review can increase the payment. That new payment is the one your cash flow has to cover. The Houston tax, MUD, flood, and HOA checks are on the [Houston DSCR guide](/investors/dscr-loans-houston).",
+        "Ask whether the payment includes monthly escrow for property taxes and insurance. In Texas, a non-homestead tax bill and an insurance renewal can both rise. If they do, the next escrow review can increase the payment. That new payment is the one your cash flow has to cover. Non-homestead taxes, MUD districts, Gulf Coast windstorm and flood insurance, and HOA rules are on the [Texas DSCR guide](/investors/dscr-loans-texas).",
       ],
     },
     {
@@ -261,7 +122,6 @@ export const dscrLendersGuide: AcademyGuide = {
   related: [
     { label: "Investor vendor list", href: "/investors/vendors", description: "Browse DSCR lenders and investor-friendly pros." },
     { label: "DSCR loans in Texas", href: "/investors/dscr-loans-texas", description: "Requirements, pros and cons, and the formula." },
-    { label: "DSCR loans in Houston", href: "/investors/dscr-loans-houston", description: "Taxes, MUD districts, insurance, and HOA checks." },
     { label: "DSCR calculator", href: "/investors/dscr-calculator", description: "Test a ratio with your own rate estimate." },
     { label: "Private lending", href: "/investors/private-lending", description: "For lenders and partners who want to fund a deal." },
     { label: "BRRRR strategy in Texas", href: "/investors/brrrr", description: "Seasoning questions to ask on a refinance." },

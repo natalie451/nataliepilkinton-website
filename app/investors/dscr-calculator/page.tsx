@@ -10,9 +10,9 @@ import { DscrSponsorLink, DscrVendorCta } from "@/components/investors/DscrCtas"
 import { buildMetadata } from "@/lib/seo/metadata";
 import { faqSchema, jsonLdScriptProps } from "@/lib/seo/schema";
 
-const title = "DSCR Calculator for Houston and Texas Rental PITIA";
+const title = "Texas DSCR Calculator: Rent vs PITIA and the Ratio";
 const description =
-  "Educational DSCR calculator for Texas and Houston rentals. Enter your own rate estimate. See monthly PITIA and the ratio. Natalie is a REALTOR, not a lender.";
+  "Educational DSCR calculator for Texas rentals. Enter your own rate estimate. See monthly PITIA and the ratio. Natalie is a REALTOR, not a lender. Not a quote.";
 
 const faqs = [
   {
@@ -31,9 +31,9 @@ const faqs = [
       "1.00 means the rent you entered equals the PITIA from your inputs. Lenders set their own minimums, and many price differently above that. This calculator does not tell you whether a lender will approve the loan.",
   },
   {
-    question: "Can I email the numbers and ask about Houston rentals?",
+    question: "Can I email the numbers and ask about Texas rentals?",
     answer:
-      "Yes. The form on this page sends your snapshot to Natalie so she can follow up about Houston rentals that pencil. That follow-up is not a loan approval. You can also compare lenders and pros on the investor vendor list.",
+      "Yes. The form on this page sends your snapshot to Natalie so she can follow up about Texas rentals that pencil for DSCR. That follow-up is not a loan approval. You can also compare lenders and pros on the investor vendor list.",
   },
 ];
 
@@ -56,7 +56,7 @@ export default function DscrCalculatorPage() {
       />
       <Hero
         align="left"
-        title="DSCR Calculator for Houston and Texas Rentals"
+        title="DSCR Calculator for Texas Rentals"
         subheading="Monthly rent divided by PITIA, using the interest rate you type."
       />
       <Section>
@@ -65,11 +65,7 @@ export default function DscrCalculatorPage() {
             Monthly rent divided by monthly PITIA is the ratio DSCR lenders look at. PITIA is principal, interest, taxes, insurance, and HOA dues. Use your purchase price and down payment, or a loan amount you already know, plus the tax and insurance figures for the property.
           </p>
           <p>
-            The interest rate box is your estimate. It is not a quote from Natalie or from a lender. For Houston context on non-homestead taxes, MUD districts, flood insurance, and HOA rules, read the{" "}
-            <Link href="/investors/dscr-loans-houston" className="underline underline-offset-2">
-              Houston DSCR guide
-            </Link>
-            . The statewide requirements and pros and cons are on the{" "}
+            The interest rate box is your estimate. It is not a quote from Natalie or from a lender. Non-homestead taxes, MUD districts, Gulf Coast windstorm and flood insurance, and HOA rules are on the{" "}
             <Link href="/investors/dscr-loans-texas" className="underline underline-offset-2">
               Texas DSCR guide
             </Link>
@@ -104,7 +100,7 @@ export default function DscrCalculatorPage() {
             </Link>
             , and{" "}
             <Link href="/investors/beginner" className="underline underline-offset-2">
-              how to start investing in Houston
+              how to start investing
             </Link>
             .
           </p>

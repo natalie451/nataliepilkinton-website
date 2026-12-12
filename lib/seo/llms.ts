@@ -113,11 +113,6 @@ const pages: { path: string; title: string; summary: string }[] = [
     summary: "Investor-friendly vendors listed for the meetup community. Paid placements are labeled Sponsored.",
   },
   {
-    path: "/investors/dscr-loans-houston",
-    title: "DSCR loans in Houston",
-    summary: "Houston and North Houston DSCR guide: non-homestead taxes, MUD districts, flood and wind insurance, and HOA checks. Natalie is a REALTOR, not a lender.",
-  },
-  {
     path: "/investors/dscr-calculator",
     title: "DSCR calculator",
     summary: "Educational DSCR calculator. The visitor enters their own interest rate estimate. Natalie is a REALTOR, not a lender.",

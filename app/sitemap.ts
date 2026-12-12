@@ -47,7 +47,6 @@ const staticPaths = [
   "/investors/brrrr",
   "/investors/private-lending",
   "/investors/dscr-loans-texas",
-  "/investors/dscr-loans-houston",
   "/investors/dscr-calculator",
   "/investors/dscr-lenders-texas",
   "/investors/case-studies",
@@ -95,10 +94,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // on every URL tells search engines nothing and gets ignored.
   const staticContentDates: Record<string, string> = {
     "/join-my-team": joinTeamContentDate,
-    "/investors/dscr-loans-texas": "2026-12-11",
-    "/investors/dscr-loans-houston": "2026-12-11",
-    "/investors/dscr-calculator": "2026-12-11",
-    "/investors/dscr-lenders-texas": "2026-12-11",
+    "/investors/dscr-loans-texas": "2026-12-12",
+    "/investors/dscr-calculator": "2026-12-12",
+    "/investors/dscr-lenders-texas": "2026-12-12",
     "/vendor-sponsorship/advertise-to-investors": "2026-12-11",
   };
 

@@ -2,35 +2,35 @@ import {
   computeDscr,
   formatMoney,
   formatRatio,
-  illustrativeHoustonExample,
+  illustrativeTexasExample,
   loanFromPrice,
 } from "@/lib/investors/dscrMath";
 
 const exampleLoan = loanFromPrice(
-  illustrativeHoustonExample.purchasePrice,
-  illustrativeHoustonExample.downPaymentPercent,
+  illustrativeTexasExample.purchasePrice,
+  illustrativeTexasExample.downPaymentPercent,
 );
 
 const example = exampleLoan
   ? computeDscr({
-      monthlyRent: illustrativeHoustonExample.monthlyRent,
+      monthlyRent: illustrativeTexasExample.monthlyRent,
       loanAmount: exampleLoan,
-      annualInterestPercent: illustrativeHoustonExample.annualInterestPercent,
-      termYears: illustrativeHoustonExample.termYears,
-      annualTaxes: illustrativeHoustonExample.annualTaxes,
-      annualInsurance: illustrativeHoustonExample.annualInsurance,
-      monthlyHoa: illustrativeHoustonExample.monthlyHoa,
+      annualInterestPercent: illustrativeTexasExample.annualInterestPercent,
+      termYears: illustrativeTexasExample.termYears,
+      annualTaxes: illustrativeTexasExample.annualTaxes,
+      annualInsurance: illustrativeTexasExample.annualInsurance,
+      monthlyHoa: illustrativeTexasExample.monthlyHoa,
     })
   : null;
 
 /**
  * One labeled hypothetical. Every input is an assumption, including the rate.
- * Nothing here is a Houston market statistic or a lender quote.
+ * Nothing here is a market statistic or a lender quote.
  */
 export function DscrWorkedExample() {
   if (!example || exampleLoan === null) return null;
   const { purchasePrice, downPaymentPercent, annualInterestPercent, termYears, annualTaxes, annualInsurance, monthlyHoa, monthlyRent } =
-    illustrativeHoustonExample;
+    illustrativeTexasExample;
 
   const rows = [
     ["Monthly rent (assumption)", formatMoney(monthlyRent)],
@@ -58,7 +58,7 @@ export function DscrWorkedExample() {
       <div className="overflow-x-auto">
         <table className="w-full text-sm border-collapse">
           <caption className="text-left text-gray-dark mb-sm">
-            Houston-style assumptions used only to show the math. Replace every row with the property in front of you.
+            Texas assumptions used only to show the math. Replace every row with the property in front of you.
           </caption>
           <tbody>
             {rows.map(([label, value]) => (
@@ -73,7 +73,7 @@ export function DscrWorkedExample() {
         </table>
       </div>
       <p className="text-sm text-gray-dark mb-0">
-        On these assumptions, taxes and insurance are {formatMoney(example.monthlyTaxes + example.monthlyInsurance)} of the monthly PITIA. That is why a Houston tax bill or an insurance quote can move the ratio even when the price looks fine. Rent needed to reach 1.00 on this PITIA is {formatMoney(example.rentFor1)}. Rent needed to reach 1.25 is {formatMoney(example.rentFor125)}. Lenders set their own minimums.
+        On these assumptions, taxes and insurance are {formatMoney(example.monthlyTaxes + example.monthlyInsurance)} of the monthly PITIA. That is why a Texas tax bill or an insurance quote can move the ratio even when the price looks fine. Rent needed to reach 1.00 on this PITIA is {formatMoney(example.rentFor1)}. Rent needed to reach 1.25 is {formatMoney(example.rentFor125)}. Lenders set their own minimums.
       </p>
     </div>
   );

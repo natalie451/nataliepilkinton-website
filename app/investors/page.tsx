@@ -41,14 +41,8 @@ const learningPath: { step: string; guides: Guide[] }[] = [
       {
         category: "Guide",
         title: "DSCR Loans in Texas",
-        description: "Requirements, pros and cons, and how Houston taxes and insurance change the ratio.",
+        description: "Requirements, pros and cons, and how Texas taxes and insurance change the ratio.",
         href: "/investors/dscr-loans-texas",
-      },
-      {
-        category: "Guide",
-        title: "DSCR Loans in Houston",
-        description: "Non-homestead taxes, MUD districts, flood and wind insurance, and HOA checks.",
-        href: "/investors/dscr-loans-houston",
       },
       {
         category: "Tool",
