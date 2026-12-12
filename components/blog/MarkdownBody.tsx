@@ -1,4 +1,36 @@
-import { Fragment } from "react";
+import Link from "next/link";
+import { Fragment, type ReactNode } from "react";
+
+const LINK = /\[([^\]]+)\]\(([^)\s]+)\)/g;
+
+function Inline({ text }: { text: string }) {
+  const parts: ReactNode[] = [];
+  let last = 0;
+  for (const match of text.matchAll(LINK)) {
+    const [whole, label, href] = match;
+    const index = match.index ?? 0;
+    if (index > last) parts.push(text.slice(last, index));
+    const safe = href.startsWith("/") || href.startsWith("https://") || href.startsWith("http://");
+    parts.push(
+      safe ? (
+        href.startsWith("/") ? (
+          <Link key={index} href={href} className="text-blue underline underline-offset-2">
+            {label}
+          </Link>
+        ) : (
+          <a key={index} href={href} target="_blank" rel="noopener noreferrer" className="text-blue underline underline-offset-2">
+            {label}
+          </a>
+        )
+      ) : (
+        label
+      ),
+    );
+    last = index + whole.length;
+  }
+  if (last < text.length) parts.push(text.slice(last));
+  return <>{parts.map((part, i) => <Fragment key={i}>{part}</Fragment>)}</>;
+}
 
 /**
  * Renders the small markdown subset produced by bodyToMarkdown():
@@ -38,7 +70,9 @@ export function MarkdownBody({ markdown }: { markdown: string }) {
           return (
             <ul key={index} className="my-md list-disc pl-xl space-y-xs">
               {lines.map((line, i) => (
-                <li key={i}>{line.slice(2)}</li>
+                <li key={i}>
+                  <Inline text={line.slice(2)} />
+                </li>
               ))}
             </ul>
           );
@@ -49,7 +83,7 @@ export function MarkdownBody({ markdown }: { markdown: string }) {
             {lines.map((line, i) => (
               <Fragment key={i}>
                 {i > 0 && <br />}
-                {line}
+                <Inline text={line} />
               </Fragment>
             ))}
           </p>

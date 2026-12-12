@@ -110,7 +110,32 @@ const pages: { path: string; title: string; summary: string }[] = [
   {
     path: "/investors/vendors",
     title: "Investor vendors",
-    summary: "Investor-friendly vendors listed for the meetup community.",
+    summary: "Investor-friendly vendors listed for the meetup community. Paid placements are labeled Sponsored.",
+  },
+  {
+    path: "/investors/dscr-calculator",
+    title: "DSCR calculator",
+    summary: "Educational DSCR calculator. The visitor enters their own interest rate estimate. Natalie is a REALTOR, not a lender.",
+  },
+  {
+    path: "/investors/dscr-lenders-texas",
+    title: "Compare DSCR lenders in Texas",
+    summary: "Neutral questions for comparing DSCR lenders. No rate quotes and no rankings. Points readers to the vendor list.",
+  },
+  {
+    path: "/lenders/brian-lupton/get-started",
+    title: "Find your loan fit",
+    summary: "Short quiz for Texas buyers and landlords. Goes to Closer Control with tags lender-squeeze, brian-lupton, and homerock-mortgage. Natalie is a REALTOR, not a lender.",
+  },
+  {
+    path: "/lenders/brian-lupton",
+    title: "Brian Lupton, HomeRock Mortgage",
+    summary: "Mortgage loan originator, NMLS 2035744. Texas buyers and landlords can ask about DSCR, conventional, FHA, VA, USDA, and assistance programs. Natalie is a REALTOR, not a lender.",
+  },
+  {
+    path: "/vendor-sponsorship/advertise-to-investors",
+    title: "Advertise to investors",
+    summary: "Inquiry form for DSCR lenders and investor-friendly vendors who want to advertise to Natalie's Texas investor audience.",
   },
   {
     path: "/buyers/first-time-buyers",

@@ -127,6 +127,8 @@ export const beginnerGuide: AcademyGuide = {
     { label: "BRRRR strategy in Texas", href: "/investors/brrrr", description: "Buy, rehab, rent, refinance and repeat." },
     { label: "Private lending", href: "/investors/private-lending", description: "Lenders and partners who want to fund real estate deals." },
     { label: "DSCR loans in Texas", href: "/investors/dscr-loans-texas", description: "Qualify on the property's rent, not your W-2." },
+    { label: "DSCR calculator", href: "/investors/dscr-calculator", description: "Test PITIA with your own rate estimate." },
+    { label: "Investor vendor list", href: "/investors/vendors", description: "Lenders and pros. Sponsored listings are labeled." },
     { label: "How to analyze an investment property", href: "/blog/investing/analyze-investment-properties", description: "Cap rate, cash-on-cash and DSCR." },
     { label: "Houston market update", href: "/market-updates", description: "What this month's numbers mean for investors." },
   ],
@@ -268,6 +270,7 @@ export const brrrrGuide: AcademyGuide = {
   ],
   related: [
     { label: "DSCR loans in Texas", href: "/investors/dscr-loans-texas", description: "The loan most BRRRR investors refinance into." },
+    { label: "Compare DSCR lenders", href: "/investors/dscr-lenders-texas", description: "Questions to ask. No rate quotes and no ranking." },
     { label: "Private lending", href: "/investors/private-lending", description: "Lenders and partners who want to fund real estate deals." },
     { label: "How to start investing", href: "/investors/beginner", description: "The fundamentals before your first deal." },
     { label: "How to analyze an investment property", href: "/blog/investing/analyze-investment-properties", description: "Cap rate, cash-on-cash and DSCR." },
@@ -283,51 +286,134 @@ export const brrrrGuide: AcademyGuide = {
 
 export const dscrGuide: AcademyGuide = {
   path: "/investors/dscr-loans-texas",
-  metaTitle: "DSCR Loans in Texas: How They Work for Rental Investors",
+  metaTitle: "DSCR Loan Texas: Requirements, Pros and Cons Guide",
   metaDescription:
-    "How DSCR loans work in Texas: the debt service coverage ratio formula, typical credit, down payment and reserve requirements, and how Texas taxes and insurance affect qualifying.",
-  h1: "How Do DSCR Loans Work in Texas?",
-  subheading: "Qualify on the property's rent instead of your personal income",
+    "DSCR loan Texas guide covering requirements, pros and cons, and how property taxes and insurance change the ratio. Natalie is a REALTOR, not a lender.",
+  h1: "DSCR Loan Texas: Requirements, Pros and Cons",
+  subheading: "How Texas taxes and insurance change the ratio, and where to compare investor-friendly pros",
   breadcrumbs: [
     { name: "Investors", path: "/investors" },
     { name: "DSCR Loans", path: "/investors/dscr-loans-texas" },
   ],
   datePublished: DATE,
+  dateModified: "2026-12-12",
   shortAnswer: [
     "A DSCR (debt service coverage ratio) loan is an investment-property mortgage that qualifies you based on the property's rent instead of your W-2 income or tax returns. The lender divides the monthly rent by the monthly payment; a ratio of 1.0 or higher means the rent covers it.",
-    "Typical requirements are a credit score of about 620 or higher, 20–25% down and several months of reserves. Texas property taxes and insurance raise the payment, so they're often what makes or breaks the ratio.",
+    "Typical requirements are a credit score of about 620 or higher, 20 to 25% down, and several months of reserves. In Texas, property taxes and insurance raise the payment, so they are often what makes or breaks the ratio. Natalie is a REALTOR, not a lender. You are free to work with whatever lender you choose.",
   ],
   sections: [
+    {
+      heading: "Compare DSCR lenders and investor-friendly pros",
+      paragraphs: [
+        "Natalie Pilkinton is a REALTOR, not a lender. She does not quote rates, approve loans, or rank lenders. You are free to work with whatever lender you choose.",
+        "If you want to compare DSCR lenders and investor-friendly pros, use her vendor list. Paid placements are labeled Sponsored.",
+      ],
+      widget: "vendor-directory",
+    },
     {
       heading: "The DSCR formula",
       paragraphs: [
         "DSCR = monthly rent ÷ monthly PITIA (principal, interest, taxes, insurance and any HOA dues).",
-        "Example: rent of $2,400 and a total payment of $2,000 gives a DSCR of 1.2. A ratio of 1.0 means the rent exactly covers the payment; lenders usually price better at 1.2–1.25 or above, and some offer programs below 1.0 with stronger compensating factors.",
+        "Example: rent of $2,400 and a total payment of $2,000 gives a DSCR of 1.2. That pair of numbers is the formula only, not a market rent and not a loan quote. A ratio of 1.0 means the rent exactly covers the payment; lenders usually price better at 1.2 to 1.25 or above, and some offer programs below 1.0 with stronger compensating factors.",
       ],
     },
     {
-      heading: "Typical DSCR loan requirements",
+      heading: "DSCR loan requirements",
       table: {
         headers: ["Requirement", "Typical range"],
         rows: [
           ["Minimum DSCR", "1.0 is the common benchmark; varies by lender"],
           ["Credit score", "About 620 minimum; 740+ gets better pricing and lower down payments"],
-          ["Down payment", "20–25% (75–80% loan-to-value); some programs 15% for strong borrowers"],
+          ["Down payment", "20 to 25% (75 to 80% loan-to-value); some programs 15% for strong borrowers"],
           ["Reserves", "Several months of the property's payment, in cash or eligible accounts"],
           ["Income documents", "Usually no tax returns, W-2s or pay stubs; no personal debt-to-income ratio"],
           ["Ownership", "Can usually close in an LLC or other entity, often with a personal guarantee"],
-          ["Property types", "Single-family, 2–4 units, condos and townhomes; short-term rentals at some lenders"],
+          ["Property types", "Single-family, 2 to 4 units, condos and townhomes; short-term rentals at some lenders"],
           ["Prepayment penalty", "Common; a longer penalty period can buy a lower rate"],
         ],
-        note: "Requirements as published by DSCR lenders in 2026. Programs differ, so compare several lenders.",
+        note: "Requirements as published by DSCR lenders in 2026. Programs differ, so compare several lenders. This table is not a rate quote.",
+      },
+    },
+    {
+      heading: "DSCR loan pros and cons",
+      paragraphs: [
+        "These are the tradeoffs investors ask about. They are not a promise of approval, and they are not a rate quote.",
+      ],
+      table: {
+        caption: "General pros and cons of a DSCR loan in Texas",
+        headers: ["Pros", "Cons"],
+        rows: [
+          [
+            "Qualifies from the property's rent instead of W-2s or tax returns.",
+            "Not for a home you plan to live in. DSCR loans are for investment property.",
+          ],
+          [
+            "Can fit self-employed investors and buyers whose tax returns show low income because of depreciation.",
+            "Down payments are often higher than an owner-occupant loan. Programs differ by lender.",
+          ],
+          [
+            "Many lenders allow an LLC or other entity, often with a personal guarantee. Confirm before you write the contract.",
+            "Prepayment penalties are common. Ask how long the penalty lasts and what a payoff would cost.",
+          ],
+          [
+            "Often used to refinance a rental out of short-term debt. Seasoning rules differ. See the [BRRRR guide](/investors/brrrr).",
+            "Texas property taxes and insurance sit inside PITIA and can pull the ratio down even when the price looks fine.",
+          ],
+          [
+            "Most DSCR lenders do not use a personal debt-to-income ratio. Credit, reserves, and the property still matter.",
+            "One lender's minimum DSCR is not another's. Compare the full payment, not a teaser.",
+          ],
+        ],
       },
     },
     {
       heading: "Why Texas taxes and insurance matter so much",
       paragraphs: [
         "Because DSCR divides rent by the full payment including taxes and insurance, a high tax rate or an expensive insurance quote can push a property below 1.0 even when the purchase price looks good.",
-        "Before you write an offer, get the property's actual tax rate (including MUD or special districts in many Houston suburbs) and a real insurance quote, especially in flood-prone areas. Don't rely on the seller's current tax bill if it includes a homestead exemption you won't get.",
+        "Before you write an offer, get the property's actual tax rate, including any MUD or special district, and a real insurance quote. Along the Texas Gulf Coast, ask whether flood or windstorm coverage will be part of the payment. Do not rely on the seller's current tax bill if it includes a homestead exemption you will not get.",
       ],
+    },
+    {
+      heading: "Texas non-homestead property taxes",
+      paragraphs: [
+        "A homestead exemption is for a principal residence. It does not stay with the house when an investor buys it as a rental. The seller's tax bill can be lower than the bill you will pay, because those exemptions do not transfer to you.",
+        "Read the county appraisal district account and the tax certificate. Use the taxes an investor would actually escrow, not last year's owner-occupant bill.",
+      ],
+    },
+    {
+      heading: "MUD districts in Texas",
+      paragraphs: [
+        "Many master-planned communities in Texas use a municipal utility district. A MUD can levy its own property tax on top of county, school, and city taxes. That extra line is part of annual taxes, so it is part of PITIA.",
+        "The tax certificate shows whether a MUD or another special district is on the property. Two houses at the same price can produce different DSCR results when only one sits in a MUD. Confirm the district before you write an offer.",
+      ],
+    },
+    {
+      heading: "Windstorm and flood insurance on the Texas Gulf Coast",
+      paragraphs: [
+        "Insurance is not a side cost on a DSCR loan. If you carry it, or if the lender requires it, the premium is inside the monthly payment the ratio uses.",
+        "Along the Texas Gulf Coast, windstorm coverage and flood insurance are the lines that most often change the payment. Get a quote on the specific property. A quote from a different house, or a guess, will not tell you the ratio. Natalie does not quote insurance premiums.",
+      ],
+    },
+    {
+      heading: "HOA and deed restrictions",
+      paragraphs: [
+        "Some Texas HOAs and deed restrictions limit long-term rentals, cap the number of rentals, or ban short-term stays. A restriction that blocks the rent you counted on changes the DSCR, because the income is no longer available.",
+        "Read the restrictions and any leasing rules before you rely on a rent number. Short-term rental rules also vary by city and county. Confirm the rules where the property sits, and ask the lender whether they will count that income. This page does not promise that a lender will count it.",
+      ],
+    },
+    {
+      heading: "A Texas example with hypothetical assumptions",
+      paragraphs: [
+        "The table below uses round numbers so you can see the math. It is not a property Natalie has listed, and the interest rate is not a quote.",
+      ],
+      widget: "dscr-example",
+    },
+    {
+      heading: "Estimate the ratio with your own rate",
+      paragraphs: [
+        "Use your own estimated interest rate. Natalie does not publish or quote rates. The full calculator, with an option to email the numbers, is on the [DSCR calculator](/investors/dscr-calculator).",
+      ],
+      widget: "dscr-calculator",
     },
     {
       heading: "When a DSCR loan fits, and when it doesn't",
@@ -337,6 +423,10 @@ export const dscrGuide: AcademyGuide = {
         "Less ideal: buyers who qualify easily for a conventional loan, which may offer a lower rate and no prepayment penalty.",
         "Not for: a home you plan to live in. DSCR loans are for investment properties only.",
       ],
+    },
+    {
+      heading: "For DSCR lenders and investor-friendly vendors",
+      widget: "vendor-sponsor",
     },
   ],
   natalieTake: {
@@ -348,15 +438,41 @@ export const dscrGuide: AcademyGuide = {
   },
   recommended: {
     heading: "Where Natalie sends investors for DSCR loans",
-    intro: "Natalie works with Brian Lupton at HomeRock Mortgage on investor financing. Compare his terms with any lender you're considering.",
+    intro:
+      "Natalie works with Brian Lupton at HomeRock Mortgage on investor financing. That is a working relationship, not a ranking of DSCR lenders. Compare his terms with any lender you are considering, and browse the [investor vendor list](/investors/vendors). Paid placements are labeled Sponsored.",
     providers: [homeRockMortgage],
     disclosure: lenderDisclosure,
   },
   faqs: [
     {
+      question: "What are the pros and cons of a DSCR loan in Texas?",
+      answer:
+        "The main advantage is qualifying on the property's rent instead of your tax returns, which can fit self-employed investors and LLC closings. The tradeoffs are a down payment that is often higher than an owner-occupant loan, common prepayment penalties, and a ratio that Texas taxes and insurance can pull down. None of that is a rate quote or an approval.",
+    },
+    {
+      question: "Does Natalie make DSCR loans?",
+      answer:
+        "No. Natalie Pilkinton is a REALTOR, not a lender. You are free to work with whatever lender you choose. The [investor vendor list](/investors/vendors) is where she points investors who want to compare DSCR lenders and other pros. Paid placements are labeled Sponsored.",
+    },
+    {
+      question: "Do Texas rental properties get a homestead exemption?",
+      answer:
+        "A homestead exemption is for a principal residence. An investor buying a rental generally does not keep the seller's homestead exemption. Confirm the exemptions on the appraisal district account before you use a tax bill in a DSCR calculation.",
+    },
+    {
+      question: "What is a MUD, and why does it change DSCR in Texas?",
+      answer:
+        "A municipal utility district can add its own property tax. That tax is part of PITIA, so it lowers the ratio if the rent stays the same. The tax certificate shows whether a MUD is on the property.",
+    },
+    {
+      question: "How do flood and windstorm insurance affect a Texas DSCR loan?",
+      answer:
+        "If the premium is part of the payment, it is part of PITIA. Along the Texas Gulf Coast, windstorm and flood coverage can raise that payment. Get a quote on the property. This page does not quote premiums.",
+    },
+    {
       question: "What is a good DSCR for a rental property?",
       answer:
-        "1.0 means the rent exactly covers the payment and is a common minimum. Most lenders give better pricing at 1.2–1.25 or higher, which also leaves you a cushion for vacancies and repairs.",
+        "1.0 means the rent exactly covers the payment and is a common minimum. Most lenders give better pricing at 1.2 to 1.25 or higher, which also leaves you a cushion for vacancies and repairs. Lenders set their own minimums.",
     },
     {
       question: "Do DSCR loans require tax returns?",
@@ -364,7 +480,7 @@ export const dscrGuide: AcademyGuide = {
     },
     {
       question: "How much down payment does a DSCR loan need?",
-      answer: "Typically 20–25%. Some lenders offer 15% down for borrowers with strong credit.",
+      answer: "Typically 20 to 25%. Some lenders offer 15% down for borrowers with strong credit.",
     },
     {
       question: "Can I get a DSCR loan in an LLC in Texas?",
@@ -373,15 +489,15 @@ export const dscrGuide: AcademyGuide = {
     {
       question: "Can I use a DSCR loan for a BRRRR refinance?",
       answer:
-        "Yes, it's one of the most common uses. Many DSCR lenders allow a cash-out refinance after 3–6 months of ownership. See [the BRRRR guide](/investors/brrrr) for seasoning details.",
+        "Yes, it's one of the most common uses. Many DSCR lenders allow a cash-out refinance after 3 to 6 months of ownership. See [the BRRRR guide](/investors/brrrr) for seasoning details.",
     },
   ],
   related: [
+    { label: "DSCR calculator", href: "/investors/dscr-calculator", description: "Enter your own rate estimate and see PITIA and the ratio." },
+    { label: "Compare DSCR lenders in Texas", href: "/investors/dscr-lenders-texas", description: "Questions to ask. No rankings and no rate quotes." },
+    { label: "Investor vendor list", href: "/investors/vendors", description: "DSCR lenders and investor-friendly pros. Sponsored listings are labeled." },
     { label: "BRRRR strategy in Texas", href: "/investors/brrrr", description: "Where DSCR refinances fit in the cycle." },
-    { label: "Private lending", href: "/investors/private-lending", description: "Lenders and partners who want to fund real estate deals." },
-    { label: "How to start investing", href: "/investors/beginner", description: "How much you need for your first rental." },
-    { label: "Houston property taxes", href: "/blog/market-news/houston-property-taxes", description: "Why taxes drive the payment." },
-    { label: "Financing options for buyers", href: "/buyers/financing", description: "Loan programs if you'll live in the home." },
+    { label: "How to analyze an investment property", href: "/blog/investing/analyze-investment-properties", description: "Cap rate, cash-on-cash and DSCR." },
   ],
   sources: [
     { label: "Griffin Funding: DSCR loan requirements (2026)", url: "https://griffinfunding.com/blog/dscr-loans/dscr-loan-requirements/" },
@@ -389,7 +505,7 @@ export const dscrGuide: AcademyGuide = {
     { label: "HomeRock Mortgage: Loan officers", url: "https://www.homerockmortgage.com/loan-officer" },
   ],
   disclaimer:
-    "This guide is education, not lending advice. DSCR programs vary by lender and change often; compare offers and read the prepayment terms before you commit.",
+    "This guide is education, not lending advice. DSCR programs vary by lender and change often; compare offers and read the prepayment terms before you commit. Calculator results and the Texas example use assumptions, including an interest rate you enter or a placeholder rate. They are not a rate quote or a loan approval. Natalie is a REALTOR, not a lender.",
   cta: investorBooking,
 };
 
@@ -472,6 +588,8 @@ export const privateLendingGuide: AcademyGuide = {
     { label: "BRRRR strategy in Texas", href: "/investors/brrrr", description: "How buy, rehab, rent, and refinance can work." },
     { label: "Multifamily investing", href: "/investors/multifamily", description: "How larger residential deals are looked at." },
     { label: "Passive investing", href: "/investors/passive", description: "How people invest alongside an operator." },
+    { label: "Compare DSCR lenders", href: "/investors/dscr-lenders-texas", description: "Questions investors ask. No rate quotes and no ranking." },
+    { label: "Advertise to investors", href: "/vendor-sponsorship/advertise-to-investors", description: "For vendors and lenders who want to reach Texas investors." },
     { label: "All investor guides", href: "/investors", description: "The rest of Natalie's investor pages." },
   ],
   disclaimer:

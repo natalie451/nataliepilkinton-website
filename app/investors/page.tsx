@@ -41,8 +41,20 @@ const learningPath: { step: string; guides: Guide[] }[] = [
       {
         category: "Guide",
         title: "DSCR Loans in Texas",
-        description: "Qualify on the property's rent instead of your W-2 income.",
+        description: "Requirements, pros and cons, and how Texas taxes and insurance change the ratio.",
         href: "/investors/dscr-loans-texas",
+      },
+      {
+        category: "Tool",
+        title: "DSCR Calculator",
+        description: "Enter your own rate estimate. See monthly PITIA and the ratio.",
+        href: "/investors/dscr-calculator",
+      },
+      {
+        category: "Checklist",
+        title: "Compare DSCR Lenders in Texas",
+        description: "Questions to ask. No rate quotes and no lender ranking.",
+        href: "/investors/dscr-lenders-texas",
       },
       {
         category: "Guide",
@@ -113,6 +125,12 @@ export default function InvestorsPage() {
               Here&rsquo;s how each one works
             </Link>
             .
+          </p>
+          <p className="text-gray-dark">
+            <Link href="/lenders/brian-lupton" className="font-semibold underline underline-offset-2">
+              Talk to Brian Lupton, HomeRock Mortgage
+            </Link>{" "}
+            about a Texas rental loan. Natalie is a REALTOR, not a lender, and you can choose any lender.
           </p>
         </Container>
       </Section>
