@@ -68,9 +68,13 @@ function formatDate(iso: string) {
 export function AcademyGuidePage({
   guide,
   widgets,
+  beforeContent,
+  afterContent,
 }: {
   guide: AcademyGuide;
   widgets?: Partial<Record<NonNullable<GuideSection["widget"]>, ReactNode>>;
+  beforeContent?: ReactNode;
+  afterContent?: ReactNode;
 }) {
   const updated = guide.dateModified ?? guide.datePublished;
 
@@ -129,6 +133,8 @@ export function AcademyGuidePage({
               </p>
             ))}
           </div>
+
+          {beforeContent}
 
           {guide.sponsor && (
             <aside id="jet-lending" className="mb-2xl rounded-xs border border-blue/30 bg-cream p-lg shadow-brand-sm">
@@ -309,6 +315,8 @@ export function AcademyGuidePage({
               ))}
             </ul>
           </section>
+
+          {afterContent}
 
           {(guide.disclaimer || guide.sources) && (
             <footer className="text-sm text-gray-dark border-t border-gray-light pt-lg">

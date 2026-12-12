@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { BreadcrumbBar } from "@/components/layout/BreadcrumbBar";
+import { FeaturedLenderCallout } from "@/components/investors/FeaturedLenderCallout";
 import { buildMetadata } from "@/lib/seo/metadata";
 
 export const metadata: Metadata = buildMetadata({
@@ -85,6 +86,12 @@ export default function VendorDirectoryPage() {
               Vetted service providers for Natalie&apos;s investor community. Natalie is a REALTOR, not a lender. You are free to work with whatever lender or vendor you choose. Paid placements are labeled Sponsored.
             </p>
           </div>
+        </div>
+      </section>
+
+      <section className="px-4 pt-10">
+        <div className="mx-auto max-w-6xl">
+          <FeaturedLenderCallout />
         </div>
       </section>
 

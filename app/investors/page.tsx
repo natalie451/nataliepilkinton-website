@@ -126,6 +126,12 @@ export default function InvestorsPage() {
             </Link>
             .
           </p>
+          <p className="text-gray-dark">
+            <Link href="/lenders/brian-lupton" className="font-semibold underline underline-offset-2">
+              Talk to Brian Lupton, HomeRock Mortgage
+            </Link>{" "}
+            about a Texas rental loan. Natalie is a REALTOR, not a lender, and you can choose any lender.
+          </p>
         </Container>
       </Section>
 

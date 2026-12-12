@@ -117,6 +117,7 @@ export const primaryNav: NavItem[] = [
       { label: "DSCR Loans", href: "/investors/dscr-loans-texas" },
       { label: "DSCR Calculator", href: "/investors/dscr-calculator" },
       { label: "DSCR Lenders", href: "/investors/dscr-lenders-texas" },
+      { label: "Brian Lupton", href: "/lenders/brian-lupton" },
       { label: "Investor Vendors", href: "/investors/vendors" },
       { label: "Case Studies", href: "/investors/case-studies" },
     ],

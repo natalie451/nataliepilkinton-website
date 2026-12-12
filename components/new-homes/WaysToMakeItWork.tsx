@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Section } from "@/components/ui/Section";
 import { Container } from "@/components/ui/Container";
 import { Button } from "@/components/ui/Button";
@@ -113,7 +114,11 @@ export function WaysToMakeItWork({
           ))}
         </div>
         <p className="mt-lg max-w-[46rem] text-navy">
-          Natalie is a REALTOR, not a lender. She works with whatever lender the buyer chooses.
+          Natalie is a REALTOR, not a lender. She works with whatever lender the buyer chooses.{" "}
+          <Link href="/lenders/brian-lupton" className="font-semibold underline underline-offset-2">
+            Talk to Brian Lupton, HomeRock Mortgage
+          </Link>
+          .
         </p>
         <div className="flex flex-wrap gap-sm">
           <Button href={ctaHref} external={ctaExternal}>

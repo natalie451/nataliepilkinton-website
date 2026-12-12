@@ -7,6 +7,7 @@ import { Section } from "@/components/ui/Section";
 import { Container } from "@/components/ui/Container";
 import { DscrCalculator } from "@/components/investors/DscrCalculator";
 import { DscrSponsorLink, DscrVendorCta } from "@/components/investors/DscrCtas";
+import { FeaturedLenderCallout } from "@/components/investors/FeaturedLenderCallout";
 import { buildMetadata } from "@/lib/seo/metadata";
 import { faqSchema, jsonLdScriptProps } from "@/lib/seo/schema";
 
@@ -71,6 +72,9 @@ export default function DscrCalculatorPage() {
             </Link>
             .
           </p>
+          <div className="mb-2xl">
+            <FeaturedLenderCallout />
+          </div>
           <DscrCalculator showEmail />
           <div className="mt-2xl">
             <h2>Compare DSCR lenders and investor-friendly pros</h2>
