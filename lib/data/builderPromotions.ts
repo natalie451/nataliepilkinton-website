@@ -36,6 +36,7 @@ const promoLastCheckedByCommunity: Record<string, string> = {
   valencia: "December 10, 2026",
   midline: "December 10, 2026",
   legacy: "December 10, 2026",
+  "gardenlight-city-place": "December 13, 2026",
   ...dec10LastChecked,
 };
 

@@ -60,6 +60,10 @@ export type NewHomeCommunity = {
   metaDescription?: string;
   /** Visible note that needs an internal link, such as a neighboring community. */
   callouts?: { href: string; label: string; text: string }[];
+  /** Linked source mention shown under the summary. */
+  pressMention?: { label: string; url: string; text: string };
+  /** Lead tag sent as the form resource. Defaults to new-homes-{slug}. */
+  tourResource?: string;
 };
 
 const phone = "(832) 981-5271";
@@ -104,7 +108,7 @@ export const newHomeCities: NewHomeCity[] = [
     name: "Spring",
     headline: "Grand Parkway, Rayford, and Natalie's home base",
     summary:
-      "Spring is where Natalie is based. Harmony and Woodson's Reserve are the master-planned communities buyers ask about along the Grand Parkway, Rayford Road, and Riley Fuzzel Road.",
+      "Spring is where Natalie is based. Harmony and Woodson's Reserve are the master-planned communities buyers ask about along the Grand Parkway, Rayford Road, and Riley Fuzzel Road. Gardenlight City Place is Brookfield Residential's new district at City Place, formerly Springwoods Village, at I-45 and the Grand Parkway. Those pages say the homes are coming in 2028.",
   },
   {
     slug: "cypress",
@@ -1490,6 +1494,96 @@ const communities: NewHomeCommunity[] = [
         question: "How big is Woodson's Reserve?",
         answer:
           "Toll Brothers describes a 692-acre community in Spring with more than 115 acres of preserved nature and 4.7 acres of amenities, including the 9,000-square-foot Woodson's Club.",
+      },
+    ],
+  },
+  {
+    slug: "gardenlight-city-place",
+    citySlug: "spring",
+    name: "Gardenlight City Place",
+    developer: "Brookfield Residential",
+    address: "I-45, Grand Parkway, and Hardy Toll Road, Spring, TX",
+    location:
+      "Checked December 2026. Brookfield's Gardenlight site places City Place just north of central Houston and just south of The Woodlands, at I-45, the Grand Parkway, and the Hardy Toll Road. City Place's FAQ says the community was formerly called Springwoods Village. A City Place news page still on the site describes Springwoods Village as a 2,000-acre master-planned community in Spring, TX. City Place's partners page names property owner CDC Houston, Inc., a subsidiary of Coventry Development Corporation, and says Brookfield Residential is developing the Gardenlight District. No Gardenlight sales-office street address is published. Ask Natalie where to meet.",
+    summary:
+      "Gardenlight City Place is Brookfield Residential's new residential district inside City Place in Spring. City Place is the master-planned community that used to be called Springwoods Village. Brookfield's site says the homes are coming in 2028. HomeRock Realty is the listing team, and Natalie is the contact.",
+    priceNote:
+      "Ask Natalie. Checked December 2026. The Gardenlight site and the City Place site do not publish a starting price or an HOA fee. Both say the homes are coming in 2028.",
+    homes:
+      "Checked December 2026. City Place's homepage describes a vision to build 3,000 uniquely designed homes in the Gardenlight District, with new amenities, expanded trails, and more usable green space, coming in 2028. The Gardenlight site does not publish floor plans, lot sizes, or its own home count. The Houston Business Journal article reports a 476-acre purchase. Ask Natalie which plan applies to a homesite.",
+    builders: [
+      {
+        name: "Brookfield Residential",
+        detail:
+          "Checked December 2026. The Gardenlight site says these are new homes by Brookfield Residential, coming in 2028. It describes a grassy park in every neighborhood and a signature amenity in the woods. It does not publish floor plans, prices, or other builders. Ask Natalie.",
+      },
+    ],
+    amenities: [
+      "Planned at Gardenlight, per its own site: a grassy park in every neighborhood and a signature amenity in the woods. The site says the homes are coming in 2028.",
+      "City Place's partners page says Brookfield Residential is bringing neighborhood parks and amenities to the Gardenlight District beginning in 2028.",
+      "City Place parks page: more than 290 acres of parks and natural corridors, a dog park, a nature preserve, and trails. It lists nine mapped routes, from just over a half mile to 5.37 miles.",
+      "City Place homepage: bike trails that link to the 46-mile Spring Creek Greenway.",
+      "City Place Plaza: more than 300 public events a year, a waterfront park, Star Cinema Grill, and a 38,000-square-foot 24 Hour Fitness. The plaza page names Common Bond Bistro & Bakery, Island Grill, and Sushi Rebel.",
+      "The Market, at the southeast corner of Holzwarth Road and the Grand Parkway, anchored by a 100,000-square-foot Kroger.",
+    ],
+    schoolDistrict: "",
+    schools:
+      "Ask Natalie. Checked December 2026. The Gardenlight site and the City Place pages used for this guide do not name a school district or a campus.",
+    sources: [
+      {
+        label: "Houston Business Journal, November 10, 2026",
+        url: "https://www.bizjournals.com/houston/news/2026/11/10/brookfield-residential-gardenlight-city-place-cdc.html",
+      },
+      { label: "Brookfield Residential: Gardenlight City Place", url: "https://www.gardenlightcityplace.com/" },
+      { label: "City Place", url: "https://cityplacenow.com/" },
+      { label: "City Place partners (CDC Houston and Brookfield Residential)", url: "https://cityplacenow.com/partners/" },
+      { label: "City Place FAQ", url: "https://cityplacenow.com/faq/" },
+      { label: "City Place parks and trails", url: "https://cityplacenow.com/whats-here/parks-trails/" },
+      { label: "City Place Plaza", url: "https://cityplacenow.com/whats-here/city-place-plaza/" },
+      { label: "The Market at City Place", url: "https://cityplacenow.com/whats-here/the-market/" },
+      {
+        label: "City Place leasing overview (CDC Houston)",
+        url: "https://cityplacenow.com/leasing-overview/",
+      },
+      {
+        label: "City Place news: Springwoods Village in Spring, TX",
+        url: "https://cityplacenow.com/city-place-news/adam-meech-joins-springwoods-village-development-team-as-project-manager/",
+      },
+    ],
+    seoTitle: "Gardenlight City Place New Homes | Natalie Pilkinton",
+    metaDescription:
+      "Gardenlight City Place new homes by Brookfield Residential in Spring, TX. Coming in 2028. HomeRock Realty is the listing team. Ask Natalie. She is a REALTOR.",
+    pressMention: {
+      label: "Featured in the Houston Business Journal",
+      url: "https://www.bizjournals.com/houston/news/2026/11/10/brookfield-residential-gardenlight-city-place-cdc.html",
+      text: " on November 10, 2026. That report says Brookfield Residential bought 476 acres for another residential development at City Place, near ExxonMobil and HPE headquarters. It describes City Place as a 2,000-acre master-planned community at Interstate 45 and the Grand Parkway, formerly Springwoods Village.",
+    },
+    tourResource: "gardenlight-city-place",
+    faqs: [
+      {
+        question: "When will Gardenlight City Place homes be available?",
+        answer:
+          "Checked December 2026. Brookfield's Gardenlight site and City Place both say the homes are coming in 2028. City Place's partners page says Brookfield Residential is bringing new homes, neighborhood parks, and amenities beginning in 2028. A model home may not be open yet. Ask Natalie before you plan a visit.",
+      },
+      {
+        question: "Who is the listing contact for Gardenlight City Place?",
+        answer:
+          "HomeRock Realty is the listing team. Natalie Pilkinton is the contact. Call or text (832) 981-5271. She is a REALTOR with HomeRock Realty, not a lender, and she works with whatever lender the buyer chooses.",
+      },
+      {
+        question: "What do Gardenlight homes cost, and what is the HOA?",
+        answer:
+          "Ask Natalie. Checked December 2026, the Gardenlight site and the City Place site do not publish a price or an HOA fee. This page does not estimate either one.",
+      },
+      {
+        question: "What home styles is Brookfield building at Gardenlight?",
+        answer:
+          "Ask Natalie. Checked December 2026, the Gardenlight site says the homes are by Brookfield Residential and describes neighborhoods with parks. It does not publish floor plans, bedroom counts, or a list of other builders.",
+      },
+      {
+        question: "Where is Gardenlight City Place?",
+        answer:
+          "It is inside City Place in Spring, at I-45, the Grand Parkway, and the Hardy Toll Road, just south of The Woodlands. City Place's FAQ says the community was formerly Springwoods Village. A City Place news page describes it as a 2,000-acre community in Spring, TX. No sales-office street address is published. Ask Natalie where to meet.",
       },
     ],
   },
@@ -3172,7 +3266,12 @@ const newHomesBatchPaths = new Set([
   "/new-homes/league-city/legacy",
 ]);
 
+const gardenlightChecked = "2026-12-13";
+
 export function newHomeLastModified(path: string) {
+  if (path === "/new-homes/spring/gardenlight-city-place" || path === "/new-homes/spring") {
+    return gardenlightChecked;
+  }
   return newHomesBatchPaths.has(path) ? newHomesBatchDate : newHomesContentDate;
 }
 

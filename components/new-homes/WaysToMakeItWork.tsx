@@ -1,8 +1,8 @@
-import Link from "next/link";
 import { Section } from "@/components/ui/Section";
 import { Container } from "@/components/ui/Container";
 import { Button } from "@/components/ui/Button";
 import { FAQ, type FAQEntry } from "@/components/sections/FAQ";
+import { FeaturedLenderCallout } from "@/components/investors/FeaturedLenderCallout";
 import { siteConfig } from "@/lib/data/navigation";
 
 type Card = {
@@ -114,13 +114,10 @@ export function WaysToMakeItWork({
           ))}
         </div>
         <p className="mt-lg max-w-[46rem] text-navy">
-          Natalie is a REALTOR, not a lender. She works with whatever lender the buyer chooses.{" "}
-          <Link href="/lenders/brian-lupton" className="font-semibold underline underline-offset-2">
-            Talk to Brian Lupton, HomeRock Mortgage
-          </Link>
-          .
+          Natalie is a REALTOR, not a lender. She works with whatever lender the buyer chooses.
         </p>
-        <div className="flex flex-wrap gap-sm">
+        <FeaturedLenderCallout />
+        <div className="mt-lg flex flex-wrap gap-sm">
           <Button href={ctaHref} external={ctaExternal}>
             Ask Natalie which options fit you
           </Button>
