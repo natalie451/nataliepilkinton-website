@@ -28,6 +28,12 @@ export const guides: ResourceItem[] = [
 ];
 
 export const calculators: ResourceItem[] = [
+  {
+    category: "Calculator",
+    title: "DSCR Calculator",
+    description: "Educational estimate of monthly PITIA and the DSCR. You enter your own interest rate.",
+    href: "/investors/dscr-calculator",
+  },
   { category: "Calculator", title: "Budget Calculator", description: "Calculate your maximum budget based on income and expenses." },
   { category: "Calculator", title: "ROI Calculator", description: "Calculate your return on investment for potential deals." },
   { category: "Calculator", title: "Cash Flow Analyzer", description: "Project monthly cash flow for rental properties." },

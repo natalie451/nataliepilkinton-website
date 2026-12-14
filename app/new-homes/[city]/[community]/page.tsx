@@ -52,11 +52,12 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   const lead = `${community.name} new homes in ${city.name}, TX. ${community.developer}.`;
   const withPrice = `${lead} ${community.priceNote}`.replace(/\s+/g, " ").trim();
   return buildMetadata({
-    title: `${community.name} new homes in ${city.name}, TX`,
-    description: withPrice.length <= 160 ? withPrice : lead,
+    title: community.seoTitle ?? `${community.name} new homes in ${city.name}, TX`,
+    description: community.metaDescription ?? (withPrice.length <= 160 ? withPrice : lead),
     path: `/new-homes/${city.slug}/${community.slug}`,
     image: gallery?.photos[0]?.src,
     imageAlt: gallery?.photos[0]?.alt,
+    absoluteTitle: Boolean(community.seoTitle),
   });
 }
 
@@ -122,7 +123,12 @@ export default async function NewHomeCommunityPage({ params }: { params: Promise
           <div className="absolute inset-0 bg-gradient-to-t from-[#0a1a33] via-[#0a1a33]/75 to-[#0a1a33]/25" />
           <Container className="relative z-10 py-3xl max-md:pb-36">
             <p className="mb-sm text-xs font-semibold uppercase tracking-[0.16em] text-cream">{city.name}, TX</p>
-            <h1 className="mb-sm max-w-[16ch] text-cream">{community.name}</h1>
+            <h1 className={`mb-sm text-cream ${community.seoTitle ? "max-w-[24rem]" : "max-w-[16ch]"}`}>
+              {community.name}
+              {community.seoTitle ? (
+                <span className="mt-xs block text-2xl font-semibold leading-snug text-cream">in {city.name}, TX</span>
+              ) : null}
+            </h1>
             <p className="mb-md max-w-[40rem] text-lg text-cream">{community.developer}. {community.address}</p>
             <div className="mb-lg flex flex-wrap gap-sm">
               {price && (
@@ -149,8 +155,8 @@ export default async function NewHomeCommunityPage({ params }: { params: Promise
         <Hero
           align="left"
           eyebrow={`${city.name}, TX`}
-          title={community.name}
-          subheading={`${community.developer}. ${community.address}. The community site did not publish usable photographs.`}
+          title={community.seoTitle ? `${community.name} in ${city.name}, TX` : community.name}
+          subheading={`${community.developer.replace(/\.\s*$/, "")}. ${community.address}. Ask Natalie if you want photos before you tour.`}
         />
       )}
 
@@ -160,7 +166,7 @@ export default async function NewHomeCommunityPage({ params }: { params: Promise
             <h2>Around {community.name}</h2>
             <p className="max-w-[42rem] text-gray-dark">
               {galleryPhotos.some((photo) => !photo.creditName)
-                ? "Photographs from the community website are credited to that site. Any photo marked Natalie Pilkinton was taken by her."
+                ? "Images from the community or builder website are credited to that site. Renderings are labeled in the caption. Any photo marked Natalie Pilkinton was taken by her."
                 : "Photographs by Natalie Pilkinton."}
             </p>
             <CommunityPhotoGrid photos={galleryPhotos} />
@@ -194,6 +200,27 @@ export default async function NewHomeCommunityPage({ params }: { params: Promise
       <Section>
         <Container className="max-w-[52rem]">
           <p className="text-gray-dark">{community.summary}</p>
+          {community.pressMention ? (
+            <p className="text-gray-dark">
+              <a
+                href={community.pressMention.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-semibold text-blue"
+              >
+                {community.pressMention.label}
+              </a>
+              {community.pressMention.text}
+            </p>
+          ) : null}
+          {community.callouts?.map((callout) => (
+            <p key={callout.href} className="text-gray-dark">
+              <Link href={callout.href} className="font-semibold text-blue">
+                {callout.label}
+              </Link>
+              {callout.text}
+            </p>
+          ))}
           <p className="text-sm text-gray-dark">
             Prices, incentives, lot availability, and school zones change. The figures below are the ones published by
             the sources at the bottom of this page. Confirm them before you sign a builder contract.
@@ -238,8 +265,6 @@ export default async function NewHomeCommunityPage({ params }: { params: Promise
 
       <BuildersInCommunity community={community} />
 
-      <WaysToMakeItWork variant="full" ctaHref="#tour" />
-
       <Section>
         <Container className="max-w-[48rem]">
           <h2>Amenities</h2>
@@ -250,6 +275,8 @@ export default async function NewHomeCommunityPage({ params }: { params: Promise
           </ul>
         </Container>
       </Section>
+
+      <WaysToMakeItWork variant="full" ctaHref="#tour" />
 
       <NewHomesTrust />
 
@@ -279,7 +306,10 @@ export default async function NewHomeCommunityPage({ params }: { params: Promise
             </div>
             <div className="bg-cream text-navy rounded-xs p-lg [&_h3]:text-navy [&_p]:text-navy">
               <h3 className="mt-0 text-navy">Ask Natalie to schedule the tour</h3>
-              <TourCommunityForm communityName={community.name} resource={`new-homes-${community.slug}`} />
+              <TourCommunityForm
+                communityName={community.name}
+                resource={community.tourResource ?? `new-homes-${community.slug}`}
+              />
             </div>
           </div>
         </Container>

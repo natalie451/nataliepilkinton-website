@@ -7,6 +7,12 @@ export type LeadSubmission = {
   note?: string;
   address?: string;
   honeypot?: string;
+  firstName?: string;
+  lastName?: string;
+  goal?: string;
+  loan?: string;
+  timeline?: string;
+  consent?: boolean;
 };
 
 /** Browser helper for every public lead form. */
