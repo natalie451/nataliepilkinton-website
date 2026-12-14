@@ -8,6 +8,7 @@ import { ComingSoonButton } from "@/components/ui/ComingSoonButton";
 import { ResourceCard } from "@/components/cards/ResourceCard";
 import { buildMetadata } from "@/lib/seo/metadata";
 import { sellerJourney } from "@/lib/content/sellers";
+import { SqueezePageLink } from "@/components/squeeze/SqueezePageLink";
 
 export const metadata: Metadata = buildMetadata({
   title: "Sell a Home in Spring, TX",
@@ -33,7 +34,7 @@ const resources = [
   {
     category: "Request",
     title: "What's my home worth?",
-    description: "Send your address and timeline. Natalie will follow up with a free market analysis.",
+    description: "Ask Natalie for a custom home value from recent HAR neighborhood comps. It is not an automated estimate.",
     cta: { label: "Get your home value", href: "/sellers/home-value" },
   },
 ];
@@ -46,6 +47,12 @@ export default function SellersPage() {
       subheading="Pricing, marketing, and a selling plan for homes in Spring and Greater Houston, especially north of I-10 up to Huntsville."
       audience="seller"
     >
+      <SqueezePageLink
+        title="Want a custom home value?"
+        text="Natalie prepares a HAR neighborhood comp report herself. It is not an automated estimate."
+        href="/sellers/home-value"
+        label="Get your home value"
+      />
       <Section>
         <Container>
           <h2>The Seller&rsquo;s Journey</h2>

@@ -41,7 +41,9 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
     .find(Boolean);
   return buildMetadata({
     title: `New homes in ${city.name}, TX`,
-    description: `New construction in ${city.name}, TX. ${city.headline}. Tour with Natalie before you register at a builder model.`,
+    description:
+      city.metaDescription ??
+      `New construction in ${city.name}, TX. ${city.headline}. Tour with Natalie before you register at a builder model.`,
     path: `/new-homes/${city.slug}`,
     image: cover?.src,
     imageAlt: cover?.alt,

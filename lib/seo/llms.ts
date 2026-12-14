@@ -26,6 +26,12 @@ const pages: { path: string; title: string; summary: string }[] = [
     summary: "Buying a home in Spring, TX and Greater Houston.",
   },
   {
+    path: "/buyers/free-home-list",
+    title: "Free home list",
+    summary:
+      "Lead form for a custom list of move-in ready homes, current builder incentives, and upcoming listings in north Houston.",
+  },
+  {
     path: "/buyers/relocation",
     title: "Relocation",
     summary: "Hub for people moving to north Houston, with city pages, corporate relocation, and a free guide.",
@@ -45,7 +51,8 @@ const pages: { path: string; title: string; summary: string }[] = [
   {
     path: "/sellers/home-value",
     title: "Home value",
-    summary: "Start a home value conversation with Natalie.",
+    summary:
+      "Lead form for a custom HAR neighborhood comp report prepared by Natalie. Not an automated estimate.",
   },
   {
     path: "/investors",
