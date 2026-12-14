@@ -1,8 +1,11 @@
+import { dec10LastChecked, dec10PromoAdditions } from "@/lib/data/builderPromotionsDec10";
+
 /**
  * Current builder promotions, keyed by community slug.
  * Update this file weekly. Pages read it and do not hard-code offers.
  * Only include language printed on that community's or builder's official page.
  * Last checked: December 7, 2026.
+ * Toll Brothers and Perry Homes additions: December 10, 2026.
  */
 
 export type BuilderPromo = {
@@ -18,7 +21,36 @@ export type BuilderPromo = {
 export const promoLastChecked = "December 7, 2026";
 
 /** Communities checked on a later date than promoLastChecked. */
-const promoLastCheckedByCommunity: Record<string, string> = {};
+const promoLastCheckedByCommunity: Record<string, string> = {
+  cielo: "December 9, 2026",
+  "madeley-creek-preserve": "December 9, 2026",
+  "hills-of-westlake": "December 9, 2026",
+  silverthorne: "December 9, 2026",
+  stonebrooke: "December 9, 2026",
+  "pine-rock-south": "December 9, 2026",
+  briarley: "December 9, 2026",
+  candela: "December 10, 2026",
+  "candela-south": "December 10, 2026",
+  "austin-point": "December 10, 2026",
+  "the-george": "December 10, 2026",
+  brookewater: "December 10, 2026",
+  valencia: "December 10, 2026",
+  midline: "December 10, 2026",
+  legacy: "December 10, 2026",
+  "gardenlight-city-place": "December 13, 2026",
+  ...dec10LastChecked,
+};
+
+/** Perry Year End Sales Event terms checked December 10, 2026. Same banner on these communities. */
+function perryYearEndPromo(): BuilderPromo {
+  return {
+    builder: "Perry Homes",
+    text: "Perry Homes Year End Sales Event, checked December 10, 2026. Up to $55,000 in incentives, flex cash and a low rate, on select Perry inventory homes in Houston. The published rate is 4.99% (5.898% APR) on a 30-year 7/6 ARM, with the initial rate fixed for 84 months. Rates are effective 10/7/2026. The rate is an interest buydown by points. The total incentive is capped at 6% of the contract price, so a lower price may not receive the full $55,000. The home must be a select home designated for the offer, it must be the principal residence, and it must close by 12/31/2026. The offer flyer must be presented on the first visit to a Perry model home. Natalie should join that first visit. The offer cannot be combined with other Perry special incentives. To get this offer the buyer must use Crestmark Mortgage Company, LTD or Parkstone Mortgage, LLC, which are Perry affiliates. Buyers are not required to use them to buy the home. Perry is not a lender. Natalie is a REALTOR, not a lender, and works with whatever lender the buyer chooses.",
+    expires: "12/31/2026",
+    sourceLabel: "Perry Homes Year End Sales Event 2026",
+    sourceUrl: "https://www.perryhomes.com/promotion/year-end-sales-event-2026/houston",
+  };
+}
 
 export function lastCheckedLabel(slug: string) {
   return promoLastCheckedByCommunity[slug] ?? promoLastChecked;
@@ -742,7 +774,140 @@ export const builderPromotions: Record<string, BuilderPromo[]> = {
         "https://www.centurycommunities.com/promos/century-communities/texas/houston-metro/hometown-heroes-houston/",
     },
   ],
+  cielo: [
+    {
+      builder: "Brohn Homes",
+      text: "On select homes, an interest rate of 4.99% with a rate buydown, or the seller may contribute up to 6% in flex cash, and up to $10,000 in closing costs, for contracts closed and funded by December 15, 2026. The offer says the buyer must use the preferred lender and title company. Brohn also says a free pre-selected washer, dryer, and refrigerator on select move-in ready homes closed and funded by December 15, 2026. The offers are printed for select Houston division homes.",
+      expires: "December 15, 2026",
+      sourceLabel: "Brohn Homes Houston incentive",
+      sourceUrl: "https://brohnhomes.com/houston-incentive/",
+    },
+    {
+      builder: "First America Homes",
+      text: "More Choices. More Home. Up to $75,000 in total Design Center funds, extended through December 24. The offer is valid only on contracts for dirt-sale and to-be-built homes in Houston signed between December 1 and December 24, 2026. First America Homes contributes up to $37,500 and the buyer contributes an equal amount, up to $37,500. Eligibility requires Stone Meadow Lending and Platinum Title Company.",
+      expires: "December 24, 2026",
+      sourceLabel: "First America Homes Houston promotion",
+      sourceUrl: "https://www.firstamericahomes.com/hou-promotion/",
+    },
+    {
+      builder: "DRB Homes",
+      text: "Celebrate the Season with up to $30,000 in DRB Flex Cash on your new home, on select quick move-in homes. This is the Houston division page. It is not written as a Cielo-only offer, and it does not print an end date.",
+      sourceLabel: "DRB Homes Houston Flex Cash",
+      sourceUrl: "https://www.drbhomes.com/promo/texas/houston/houston-joy-of-owning-new-2026",
+    },
+  ],
+  "madeley-creek-preserve": [
+    {
+      builder: "D.R. Horton",
+      text: "Special Interest Rate Offer: 5.50% (6.022% APR) on a conventional 30-year fixed with 5% down. Available on certain D.R. Horton homes in select communities in Texas. The buyer must contract on or after September 21, 2026 and close by December 31, 2026. Financing is through DHI Mortgage.",
+      expires: "December 31, 2026",
+      sourceLabel: "D.R. Horton, Madeley Creek",
+      sourceUrl: "https://www.drhorton.com/texas/houston/conroe/madely-creek",
+    },
+  ],
+  "hills-of-westlake": [
+    {
+      builder: "D.R. Horton",
+      text: "Special Interest Rate Offer: 5.50% (6.022% APR) on a conventional 30-year fixed with 5% down. Available on certain D.R. Horton homes in select communities in Texas. The buyer must contract on or after September 21, 2026 and close by December 31, 2026. Financing is through DHI Mortgage. The Hills of Westlake page also says Final Opportunities, with 0 homes for sale.",
+      expires: "December 31, 2026",
+      sourceLabel: "D.R. Horton, Hills of Westlake",
+      sourceUrl: "https://www.drhorton.com/texas/houston/conroe/hills-of-westlake",
+    },
+    {
+      builder: "D.R. Horton",
+      text: "Main Street Stars: purchase a D.R. Horton home across Houston between January 1 and December 31, 2026 and receive up to $1,000 toward closing costs or an options allowance. The offer is for everyday heroes, including firefighters, law enforcement, military, and educators, plus airline employees and industrial and transportation workers.",
+      expires: "December 31, 2026",
+      sourceLabel: "D.R. Horton, Hills of Westlake",
+      sourceUrl: "https://www.drhorton.com/texas/houston/conroe/hills-of-westlake",
+    },
+  ],
+  silverthorne: [
+    {
+      builder: "D.R. Horton",
+      text: "Limited Time Opportunity: a 5.50% rate (6.022% APR) on a conventional 30-year fixed with 5% down, available on certain homes. Available on certain D.R. Horton homes in select communities in Texas. The buyer must contract on or after September 21, 2026 and close by December 31, 2026. Financing is through DHI Mortgage.",
+      expires: "December 31, 2026",
+      sourceLabel: "D.R. Horton, Silverthorne",
+      sourceUrl: "https://www.drhorton.com/texas/houston/conroe/silverthorne",
+    },
+    {
+      builder: "D.R. Horton",
+      text: "Main Street Stars: purchase a D.R. Horton home across Houston between January 1 and December 31, 2026 and receive up to $1,000 toward closing costs or an options allowance. The offer is for everyday heroes, including firefighters, law enforcement, military, and educators, plus airline employees and industrial and transportation workers.",
+      expires: "December 31, 2026",
+      sourceLabel: "D.R. Horton, Silverthorne",
+      sourceUrl: "https://www.drhorton.com/texas/houston/conroe/silverthorne",
+    },
+  ],
+  stonebrooke: [
+    {
+      builder: "Starlight Homes",
+      text: "3/2/1 buydown on the Stonebrooke page. The program is a 3% decrease on the interest rate for year one, a 2% decrease for year two, and a 1% decrease for year three. Year one is 2.99%. Year two is 3.99%. Year three is 4.99%. Beginning in year four, the fixed rate of 5.99% applies. The example is a 30-year fixed FHA loan at 5.99% (6.677% APR), with 3.5% down and a 620 credit score. It is only available in Starlight Homes Houston communities for contracts written between December 1, 2026 and December 31, 2026, on certain available homes. The home must close on or before January 31, 2027. It requires the Starlight Homes Advantage program.",
+      expires: "Contract by December 31, 2026. Close by January 31, 2027.",
+      sourceLabel: "Starlight Homes, Stonebrooke",
+      sourceUrl: "https://www.starlighthomes.com/houston/stonebrooke",
+    },
+  ],
+  "pine-rock-south": [],
+  briarley: [],
+  candela: [perryYearEndPromo()],
+  "candela-south": [perryYearEndPromo()],
+  "austin-point": [perryYearEndPromo()],
+  brookewater: [perryYearEndPromo()],
+  valencia: [perryYearEndPromo()],
+  legacy: [perryYearEndPromo()],
+  "the-george": [
+    perryYearEndPromo(),
+    {
+      builder: "Chesmar Homes",
+      text: "Imagine Happier Bonus: select features and finishes included at no charge. The George builder incentives page lists this offer. Confirm terms with the builder.",
+      sourceLabel: "The George builder incentives",
+      sourceUrl: "https://lifeatthegeorge.com/builder-incentives",
+    },
+    {
+      builder: "Highland Homes",
+      text: "Highland Homes 60-foot: 5.99% fixed 30-year rate on select homes. The George builder incentives page lists this offer. A rate offer can require that builder's lender. Confirm terms with the builder. Natalie is a REALTOR, not a lender, and works with whatever lender the buyer chooses.",
+      sourceLabel: "The George builder incentives",
+      sourceUrl: "https://lifeatthegeorge.com/builder-incentives",
+    },
+    {
+      builder: "Highland Homes",
+      text: "Highland Homes 60-foot to-be-built offer: $50,000 toward design options, plus up to $25,000 toward upgrades and $10,000 toward closing costs. The George builder incentives page lists this offer. Confirm terms with the builder.",
+      sourceLabel: "The George builder incentives",
+      sourceUrl: "https://lifeatthegeorge.com/builder-incentives",
+    },
+    {
+      builder: "J. Patrick Homes",
+      text: "J. Patrick Homes 60-foot: $60,000 in Design Center options on a to-be-built home, and up to $20,000 financing incentive with a J. Patrick Homes preferred lender. The George builder incentives page lists this offer. Confirm terms with the builder. Natalie is a REALTOR, not a lender, and works with whatever lender the buyer chooses.",
+      sourceLabel: "The George builder incentives",
+      sourceUrl: "https://lifeatthegeorge.com/builder-incentives",
+    },
+    {
+      builder: "Empire Homes",
+      text: "Empire Homes 45-foot Smart Move Sales Event: save up to $40,000 or a 3.99% starting rate. The George builder incentives page lists this offer. A rate offer can require that builder's lender. Confirm terms with the builder. Natalie is a REALTOR, not a lender, and works with whatever lender the buyer chooses.",
+      sourceLabel: "The George builder incentives",
+      sourceUrl: "https://lifeatthegeorge.com/builder-incentives",
+    },
+    {
+      builder: "David Weekley Homes",
+      text: "David Weekley Homes 50-foot: a starting payment rate as low as 2.99% for the first year. The George builder incentives page lists this offer. A rate offer can require that builder's lender. Confirm terms with the builder. Natalie is a REALTOR, not a lender, and works with whatever lender the buyer chooses.",
+      sourceLabel: "The George builder incentives",
+      sourceUrl: "https://lifeatthegeorge.com/builder-incentives",
+    },
+  ],
+  midline: [
+    perryYearEndPromo(),
+    {
+      builder: "Toll Brothers",
+      text: "Toll Brothers Year-End Savings Event, December 5, 2026 to January 3, 2027. The deposit and the agreement of sale must both fall in that window. Up to $60,000 flex credit plus $15,000 in closing costs with Toll Brothers Mortgage Company on select homes, and an extended rate lock at 5.99% (6.28% APR) with a no-cost extended rate lock. The best credits require Toll Brothers Mortgage Company. Buyers are not required to use Toll Brothers Mortgage to buy the home. Natalie is a REALTOR, not a lender, and works with whatever lender the buyer chooses. Terms and restrictions apply. Confirm with Toll.",
+      expires: "January 3, 2027",
+      sourceLabel: "Toll Brothers Year-End Savings",
+      sourceUrl: "https://www.tollbrothers.com/year-end-savings",
+    },
+  ],
 };
+
+for (const [slug, promos] of Object.entries(dec10PromoAdditions)) {
+  builderPromotions[slug] = [...(builderPromotions[slug] ?? []), ...promos];
+}
 
 export function promosForCommunity(slug: string) {
   return builderPromotions[slug] ?? [];

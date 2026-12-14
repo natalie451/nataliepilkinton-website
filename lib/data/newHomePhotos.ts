@@ -1,5 +1,6 @@
 import fs from "fs";
 import path from "path";
+import { tollPerryGalleries } from "@/lib/data/newHomePhotosTollPerry";
 
 export type CommunityPhoto = {
   src: string;
@@ -292,6 +293,69 @@ export const communityGalleries: Record<string, CommunityGallery> = {
       {"src":"/new-homes/stewarts-ranch/hero.webp","alt":"Single-story stone home published on the Meritage Homes Stewart's Ranch page","width":1600,"height":1200},
     ],
   },
+  cielo: {
+    creditName: "Cielo",
+    creditUrl: "https://www.cieloconroe.com/",
+    photos: [
+      {"src":"/new-homes/cielo/hero.webp","alt":"Two-story brick and white home published on the Cielo site","width":1800,"height":1200},
+      {"src":"/new-homes/cielo/home-stone.webp","alt":"Two-story brick and stone home published on the Cielo site","width":1800,"height":1192},
+      {"src":"/new-homes/cielo/landing.webp","alt":"Covered pavilion and picnic tables at The Landing in Cielo","width":1800,"height":1012},
+      {"src":"/new-homes/cielo/aerial-amenity.webp","alt":"Aerial of the pickleball courts and The Landing at Cielo","width":550,"height":310},
+      {"src":"/new-homes/cielo/playground.webp","alt":"Playground at The Landing in Cielo","width":553,"height":310},
+      {"src":"/new-homes/cielo/aerial.webp","alt":"Aerial of Cielo with the community monument, homes, and the on-site school","width":1800,"height":1350},
+      {"src":"/new-homes/cielo/green.webp","alt":"Walking path and lawn in a Cielo community photo","width":1800,"height":1202},
+      {"src":"/new-homes/cielo/school.webp","alt":"Janet Bartlett Elementary in a photo from the Cielo gallery","width":1800,"height":1202},
+    ],
+  },
+  "madeley-creek-preserve": {
+    creditName: "Beazer Homes",
+    creditUrl: "https://www.beazer.com/houston-TX/conroe/madeley-creek",
+    photos: [
+      {"src":"/new-homes/madeley-creek-preserve/hero.webp","alt":"Two-story brick home published on the Beazer Homes Madeley Creek Preserve page","width":1800,"height":1350},
+    ],
+  },
+  "hills-of-westlake": {
+    creditName: "D.R. Horton",
+    creditUrl: "https://www.drhorton.com/texas/houston/conroe/hills-of-westlake",
+    photos: [
+      {"src":"/new-homes/hills-of-westlake/hero.webp","alt":"Brick and stone home published by D.R. Horton for Hills of Westlake","width":1150,"height":648},
+      {"src":"/new-homes/hills-of-westlake/pool.webp","alt":"Community pool at Hills of Westlake, published by D.R. Horton","width":1150,"height":648},
+      {"src":"/new-homes/hills-of-westlake/pool-pavilion.webp","alt":"Pool and pavilion at Hills of Westlake, published by D.R. Horton","width":1150,"height":648},
+      {"src":"/new-homes/hills-of-westlake/playground.webp","alt":"Playground at Hills of Westlake, published by D.R. Horton","width":1150,"height":648},
+      {"src":"/new-homes/hills-of-westlake/swings.webp","alt":"Playground and swings at Hills of Westlake, published by D.R. Horton","width":1150,"height":648},
+    ],
+  },
+  silverthorne: {
+    creditName: "D.R. Horton",
+    creditUrl: "https://www.drhorton.com/texas/houston/conroe/silverthorne",
+    photos: [
+      {"src":"/new-homes/silverthorne/hero.webp","alt":"White farmhouse-style home published by D.R. Horton for Silverthorne","width":1149,"height":648},
+      {"src":"/new-homes/silverthorne/monument.webp","alt":"Silverthorne community monument","width":1040,"height":586},
+      {"src":"/new-homes/silverthorne/amenity.webp","alt":"Amenity center published on the D.R. Horton Silverthorne page","width":1072,"height":604},
+      {"src":"/new-homes/silverthorne/pool.webp","alt":"Resort-style pool at Silverthorne, published by D.R. Horton","width":1150,"height":648},
+      {"src":"/new-homes/silverthorne/pickleball.webp","alt":"Pickleball court at Silverthorne, published by D.R. Horton","width":1150,"height":648},
+      {"src":"/new-homes/silverthorne/playground.webp","alt":"Playground at Silverthorne, published by D.R. Horton","width":1150,"height":648},
+      {"src":"/new-homes/silverthorne/fire-pit.webp","alt":"Community fire pit at Silverthorne, published by D.R. Horton","width":1150,"height":648},
+      {"src":"/new-homes/silverthorne/fitness.webp","alt":"Outdoor fitness equipment at Silverthorne, published by D.R. Horton","width":1600,"height":900},
+    ],
+  },
+  stonebrooke: {
+    creditName: "Starlight Homes",
+    creditUrl: "https://www.starlighthomes.com/houston/stonebrooke",
+    photos: [
+      {"src":"/new-homes/stonebrooke/hero.webp","alt":"Voyager elevation published on the Starlight Homes Stonebrooke page","width":1800,"height":1198},
+      {"src":"/new-homes/stonebrooke/discovery.webp","alt":"Discovery elevation published on the Starlight Homes Stonebrooke page","width":1800,"height":1250},
+      {"src":"/new-homes/stonebrooke/magellan.webp","alt":"Magellan elevation published on the Starlight Homes Stonebrooke page","width":1800,"height":1120},
+      {"src":"/new-homes/stonebrooke/monument.webp","alt":"Stonebrooke community monument","width":1800,"height":1350},
+    ],
+  },
+  briarley: {
+    creditName: "J. Patrick Homes",
+    creditUrl: "https://www.jpatrickhomes.com/communities/briarley/",
+    photos: [
+      {"src":"/new-homes/briarley/hero.webp","alt":"Rear exterior of a Briarley home published by J. Patrick Homes","width":1800,"height":1200},
+    ],
+  },
   "two-step-farm": {
     creditName: "Two Step Farm",
     creditUrl: "https://twostepfarm.com/",
@@ -389,6 +453,69 @@ export const communityGalleries: Record<string, CommunityGallery> = {
       {"src":"/new-homes/sienna/pool.webp","alt":"Pool with a Sienna Plantation chair, published on the Sienna homepage","width":1200,"height":800},
     ],
   },
+  candela: {
+    creditName: "Perry Homes",
+    creditUrl: "https://www.perryhomes.com/new-homes/texas/houston/candela",
+    photos: [
+      { src: "/images/new-homes/candela/model.jpg", alt: "Perry Homes model exterior at 26527 Gleaming Dawn Way in Candela, Richmond", width: 1600, height: 900 },
+      { src: "/images/new-homes/candela/monument.jpg", alt: "Candela entry monument with the community name", width: 1600, height: 900 },
+    ],
+  },
+  "candela-south": {
+    creditName: "Perry Homes",
+    creditUrl: "https://www.perryhomes.com/new-homes/texas/houston/candela-south",
+    photos: [
+      { src: "/images/new-homes/candela-south/model.jpg", alt: "Perry Homes model exterior at 8606 Gleaming Village Way in Candela South, Richmond", width: 1600, height: 900 },
+      { src: "/images/new-homes/candela-south/playground.jpg", alt: "Playground published by Perry Homes for Candela South", width: 1600, height: 900 },
+    ],
+  },
+  "austin-point": {
+    creditName: "Perry Homes",
+    creditUrl: "https://www.perryhomes.com/new-homes/texas/houston/austin-point",
+    photos: [
+      { src: "/images/new-homes/austin-point/model-40.jpg", alt: "Perry Homes 40-foot model exterior at 4714 North Star Trail in Austin Point, Richmond", width: 1600, height: 900 },
+      { src: "/images/new-homes/austin-point/model-60.jpg", alt: "Perry Homes 60-foot model exterior at 4902 North Star Trail in Austin Point, Richmond", width: 1600, height: 1067 },
+      { src: "/images/new-homes/austin-point/the-1824.jpg", alt: "The 1824 gathering place at Austin Point, with the community mark and no builder sign", width: 1600, height: 1198 },
+    ],
+  },
+  "the-george": {
+    creditName: "Perry Homes",
+    creditUrl: "https://www.perryhomes.com/new-homes/texas/houston/the-george",
+    photos: [
+      { src: "/images/new-homes/the-george/model.jpg", alt: "Perry Homes model exterior at 7722 Tribute Circle in The George, Richmond", width: 1600, height: 900 },
+    ],
+  },
+  brookewater: {
+    creditName: "Perry Homes",
+    creditUrl: "https://www.perryhomes.com/new-homes/texas/houston/brookewater",
+    photos: [
+      { src: "/images/new-homes/brookewater/model.jpg", alt: "Perry Homes model exterior at 5202 Eloise Harper Lane in Brookewater, Rosenberg", width: 1600, height: 900 },
+      { src: "/images/new-homes/brookewater/monument.jpg", alt: "Brookewater entry monument with the community name", width: 1600, height: 900 },
+    ],
+  },
+  valencia: {
+    creditName: "Perry Homes",
+    creditUrl: "https://www.perryhomes.com/new-homes/texas/houston/valencia",
+    photos: [
+      { src: "/images/new-homes/valencia/model.jpg", alt: "Perry Homes 45-foot model exterior at 5923 Regala Drive in Valencia by Hillwood, Manvel", width: 1600, height: 900 },
+      { src: "/images/new-homes/valencia/monument.jpg", alt: "Valencia entry monument reading Valencia, Manvel, Texas", width: 1600, height: 900 },
+    ],
+  },
+  midline: {
+    creditName: "Perry Homes",
+    creditUrl: "https://www.perryhomes.com/new-homes/texas/houston/midline",
+    photos: [
+      { src: "/images/new-homes/midline/model.jpg", alt: "Perry Homes model exterior at 18114 Midline Landing Trail in Midline, Webster", width: 1600, height: 900 },
+    ],
+  },
+  legacy: {
+    creditName: "Perry Homes",
+    creditUrl: "https://www.perryhomes.com/new-homes/texas/houston/legacy",
+    photos: [
+      { src: "/images/new-homes/legacy/model.jpg", alt: "Perry Homes model exterior at 637 Barrel Oak Drive in Legacy by Hillwood, League City", width: 1600, height: 900 },
+      { src: "/images/new-homes/legacy/arch.jpg", alt: "Legacy entry arch with the community name", width: 1600, height: 900 },
+    ],
+  },
 };
 
 function imageSize(file: string) {
@@ -464,7 +591,7 @@ function natalieElysonPhotos(): CommunityPhoto[] {
 }
 
 export function getCommunityGallery(slug: string) {
-  const gallery = communityGalleries[slug];
+  const gallery = communityGalleries[slug] ?? tollPerryGalleries[slug];
   if (!gallery) return undefined;
   if (slug !== "elyson") return gallery;
   const natalie = natalieElysonPhotos();

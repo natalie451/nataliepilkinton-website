@@ -5,6 +5,8 @@
  */
 
 import { pass2Communities } from "@/lib/data/newHomesPass2";
+import { perryOuterCommunities } from "@/lib/data/newHomesPerryOuter";
+import { tollPerryCommunities } from "@/lib/data/newHomesTollPerry";
 
 export type NewHomeSource = {
   label: string;
@@ -14,6 +16,8 @@ export type NewHomeSource = {
 export type NewHomeBuilder = {
   name: string;
   detail: string;
+  /** Optional in-page anchor, used when one card covers a second section. */
+  id?: string;
 };
 
 export type NewHomeFaq = {
@@ -50,6 +54,16 @@ export type NewHomeCommunity = {
   schools: string;
   sources: NewHomeSource[];
   faqs: NewHomeFaq[];
+  /** Exact title, 50 to 60 characters. Passed through with absoluteTitle. */
+  seoTitle?: string;
+  /** Exact meta description, 140 to 160 characters. */
+  metaDescription?: string;
+  /** Visible note that needs an internal link, such as a neighboring community. */
+  callouts?: { href: string; label: string; text: string }[];
+  /** Linked source mention shown under the summary. */
+  pressMention?: { label: string; url: string; text: string };
+  /** Lead tag sent as the form resource. Defaults to new-homes-{slug}. */
+  tourResource?: string;
 };
 
 const phone = "(832) 981-5271";
@@ -73,42 +87,42 @@ export const newHomeCities: NewHomeCity[] = [
     name: "Conroe",
     headline: "SH 242, I-45, and the north side of The Woodlands",
     summary:
-      "Conroe's largest new-home searches cluster along SH 242 and I-45. This page covers ARTAVIA, Evergreen, Grand Central Park, Harper's Preserve, and Stewart's Ranch, plus a link to The Woodlands Hills, which sits in both Conroe and Willis.",
+      "Conroe's largest new-home searches cluster along SH 242 and I-45. This page covers ARTAVIA, Evergreen, Grand Central Park, Harper's Preserve, and Stewart's Ranch, plus Cielo, Madeley Creek Preserve, Hills of Westlake, Silverthorne, Stonebrooke, and Pine Rock South. It also links to The Woodlands Hills, which sits in both Conroe and Willis.",
   },
   {
     slug: "montgomery",
     name: "Montgomery",
     headline: "Lake Conroe, FM 2854, and FM 1488",
     summary:
-      "Woodforest and Fairwater sit south of Lake Conroe. Woodforest is the large Johnson Development community. Fairwater is the smaller Forestar community on FM 2854. Two Step Farm is the Oxland Group community north of FM 1488, between I-45 and Highway 249.",
+      "Woodforest and Fairwater sit south of Lake Conroe. Woodforest is the large Johnson Development community. Fairwater is the smaller Forestar community on FM 2854. Two Step Farm is the Oxland Group community north of FM 1488, between I-45 and Highway 249. Briarley is the J. Patrick Homes community in Montgomery, minutes from Lake Conroe, and Perry Homes also publishes homes there. Walden Creek is the Lake Conroe-area community where Perry Homes and David Weekley publish homes.",
   },
   {
     slug: "willis",
     name: "Willis",
     headline: "I-45 north of Conroe, along FM 830",
     summary:
-      "Willis is the north end of this new-home corridor. The Woodlands Hills, a Howard Hughes community, has neighborhoods in both Willis and Conroe and is zoned to Willis ISD.",
+      "Willis is the north end of this new-home corridor. The Woodlands Hills, a Howard Hughes community, has neighborhoods in both Willis and Conroe and is zoned to Willis ISD. Regency at Chambers Creek is a Toll Brothers 55+ community in Willis.",
   },
   {
     slug: "spring",
     name: "Spring",
     headline: "Grand Parkway, Rayford, and Natalie's home base",
     summary:
-      "Spring is where Natalie is based. Harmony and Woodson's Reserve are the master-planned communities buyers ask about along the Grand Parkway, Rayford Road, and Riley Fuzzel Road.",
+      "Spring is where Natalie is based. Harmony and Woodson's Reserve are the master-planned communities buyers ask about along the Grand Parkway, Rayford Road, and Riley Fuzzel Road. Gardenlight City Place is Brookfield Residential's new district at City Place, formerly Springwoods Village, at I-45 and the Grand Parkway. Those pages say the homes are coming in 2028.",
   },
   {
     slug: "cypress",
     name: "Cypress",
     headline: "Northwest Houston, from FM 529 to Tuckerton",
     summary:
-      "Cypress new construction here means Bridgeland, Towne Lake, and Marvida. Elyson uses a Katy address and has its own page under Katy.",
+      "Cypress new construction here means Bridgeland, Towne Lake, and Marvida, plus Toll Brothers at Dunham Pointe and the coming-soon Watersong community announced December 10, 2026. Elyson uses a Katy address and has its own page under Katy.",
   },
   {
     slug: "waller",
     name: "Waller",
     headline: "Waller ISD and Waller County, including Hockley and Brookshire",
     summary:
-      "The City of Waller is small. The new-home searches that use the Waller name usually mean Waller ISD in Hockley, or Waller County communities sold from Brookshire and the west Katy edge. Dellrose and Everly use Hockley addresses and Waller ISD. Sunterra and Sunterra Lakes are the Waller County communities.",
+      "The City of Waller is small. The new-home searches that use the Waller name usually mean Waller ISD in Hockley, or Waller County communities sold from Brookshire and the west Katy edge. Dellrose, Everly, Jubilee, and The Grand Prairie use Hockley addresses and Waller ISD. Sunterra and Sunterra Lakes are the Waller County communities.",
   },
   {
     slug: "porter",
@@ -143,14 +157,14 @@ export const newHomeCities: NewHomeCity[] = [
     name: "Katy",
     headline: "FM 529, the Grand Parkway, and Fulshear south of I-10",
     summary:
-      "Elyson and Cane Island are north of Interstate 10. Sunterra and Sunterra Lakes are linked here and filed under Waller. Cross Creek West, Tamarron, and Jordan Ranch are in Fulshear, south of I-10, and are linked here with their full pages under Fulshear.",
+      "Elyson, Cane Island, Grange, and Legacy Prairie at Katy Court are the Katy-address communities. Sunterra and Sunterra Lakes are linked here and filed under Waller. Cross Creek West, Tamarron, Jordan Ranch, Pecan Ridge, Heritage Bend, and Fulshear Lakes are in Fulshear, south of I-10, and are linked here with their full pages under Fulshear.",
   },
   {
     slug: "magnolia",
     name: "Magnolia",
     headline: "SH 249, FM 1488, and FM 1486",
     summary:
-      "Audubon and COLTON are the Magnolia-area master plans with current community sites. Audubon uses a Magnolia address at SH 249 and FM 1488. COLTON uses a Todd Mission address at SH 249 and FM 1486 and publishes Magnolia ISD schools.",
+      "Audubon, COLTON, Kresston, Wildtree, Woodhavyn, and Escondido are the Magnolia-area communities with pages here. Audubon uses a Magnolia address at SH 249 and FM 1488. COLTON uses a Todd Mission address at SH 249 and FM 1486 and publishes Magnolia ISD schools. Kresston's welcome center uses a Montgomery address.",
   },
   {
     slug: "humble",
@@ -178,21 +192,21 @@ export const newHomeCities: NewHomeCity[] = [
     name: "Fulshear",
     headline: "FM 359, Jordan Road, and the Katy Freeway",
     summary:
-      "Cross Creek West, Tamarron, and Jordan Ranch are Fulshear communities with current builder pages that name prices and Lamar CISD. All three are south of I-10 and are also linked from the Katy page.",
+      "Cross Creek West, Tamarron, Jordan Ranch, Pecan Ridge, Heritage Bend, and Fulshear Lakes are Fulshear communities with pages here. Heritage Bend is coming soon. The established pages name Lamar CISD. They are south of I-10 and are also linked from the Katy page.",
   },
   {
     slug: "missouri-city",
     name: "Missouri City",
     headline: "Fort Bend Parkway and Highway 6",
     summary:
-      "Sienna is the Johnson Development community in Missouri City with a current builder directory, published prices, and Fort Bend ISD schools inside the community. Riverstone's sales office is in Sugar Land and is linked here.",
+      "Sienna is the Johnson Development community in Missouri City with a current builder directory, published prices, and Fort Bend ISD schools inside the community. Regency at Sienna, a Toll Brothers 55+ section, is described on the Sienna page. Riverstone's sales office is in Sugar Land and is linked here.",
   },
   {
     slug: "manvel",
     name: "Manvel",
     headline: "Highway 288, south of Pearland",
     summary:
-      "Meridiana and Pomona publish current builder lists, prices, and Alvin ISD schools. Meridiana's information center address is in Iowa Colony. Pomona's contact address is in Manvel.",
+      "Meridiana and Pomona publish current builder lists, prices, and Alvin ISD schools. Meridiana's information center address is in Iowa Colony. Pomona's contact address is in Manvel. Valencia by Hillwood is also in Manvel, in Alvin ISD. The page uses the full name so it is not confused with Perry's Valencia product in other communities.",
   },
   {
     slug: "sugar-land",
@@ -206,7 +220,7 @@ export const newHomeCities: NewHomeCity[] = [
     name: "Richmond",
     headline: "Fort Bend County, along the Grand Parkway and US 59",
     summary:
-      "Harvest Green, Veranda, and Briscoe Falls have official pages that name a builder, a from-price, and a school district. Harvest Green and Veranda name Fort Bend ISD or Lamar CISD on their own sites. Briscoe Falls is a KB Home community in Lamar CISD.",
+      "Harvest Green, Veranda, and Briscoe Falls have official pages that name a builder, a from-price, and a school district. Candela, Candela South, Austin Point, The George, Evergrove, Revera, and StoneCreek Estates are also in Richmond. Harvest Green names Fort Bend ISD. Veranda, Briscoe Falls, Candela, Candela South, Austin Point, and The George name Lamar CISD. Evergrove, Revera, and StoneCreek Estates include Toll Brothers, and Perry Homes builds at Revera and StoneCreek Estates.",
   },
   {
     slug: "pearland",
@@ -220,7 +234,7 @@ export const newHomeCities: NewHomeCity[] = [
     name: "League City",
     headline: "I-45, between Houston and Galveston",
     summary:
-      "Westland Ranch is a Forestar community in League City with new homes from the $270,000s. The community site says it is in Clear Creek ISD and Santa Fe ISD.",
+      "Westland Ranch is a Forestar community in League City with new homes from the $270,000s. The community site says it is in Clear Creek ISD and Santa Fe ISD. Legacy by Hillwood is a separate League City community at League City Parkway and Legacy Drive, with Clear Creek ISD schools.",
   },
   {
     slug: "texas-city",
@@ -241,7 +255,7 @@ export const newHomeCities: NewHomeCity[] = [
     name: "Mont Belvieu",
     headline: "Barbers Hill ISD, near the Grand Parkway",
     summary:
-      "Grand Oaks by Century Communities and Riceland by Autograph Homes both publish a from-price and Barbers Hill ISD.",
+      "Grand Oaks by Century Communities and Riceland by Autograph Homes both publish a from-price and Barbers Hill ISD. Perry Homes also publishes homes at Riceland.",
   },
   {
     slug: "huntsville",
@@ -256,6 +270,20 @@ export const newHomeCities: NewHomeCity[] = [
     headline: "Lennar community in Huffman",
     summary:
       "Sila is a Lennar community in Huffman. Lennar lists homes from $132,990. The Lennar page does not name a school district.",
+  },
+  {
+    slug: "rosenberg",
+    name: "Rosenberg",
+    headline: "US 59 and Finney Valley Road, Fort Bend County",
+    summary:
+      "Brookewater is the community on file. It is in Lamar CISD. The information center address is in Rosenberg 77471.",
+  },
+  {
+    slug: "webster",
+    name: "Webster",
+    headline: "I-45 South and Bay Area Boulevard, Harris County",
+    summary:
+      "Midline is the community on file. Brookfield Residential and CDC Houston are the developers. It is in Clear Creek ISD, near Baybrook Mall.",
   },
 ];
 
@@ -274,7 +302,7 @@ export const newHomeRegions: { name: string; citySlugs: string[] }[] = [
   },
   {
     name: "Southwest/Fort Bend",
-    citySlugs: ["sugar-land", "missouri-city", "richmond"],
+    citySlugs: ["sugar-land", "missouri-city", "richmond", "rosenberg"],
   },
   {
     name: "South/Brazoria",
@@ -282,7 +310,7 @@ export const newHomeRegions: { name: string; citySlugs: string[] }[] = [
   },
   {
     name: "Bay Area/Galveston",
-    citySlugs: ["league-city", "texas-city", "dickinson"],
+    citySlugs: ["league-city", "texas-city", "dickinson", "webster"],
   },
   {
     name: "East",
@@ -474,7 +502,7 @@ const communities: NewHomeCommunity[] = [
     location:
       "The Evergreen homepage says the community is a 740-acre Shea Homes community at the northwest corner of FM 242 and FM 1314 in Conroe. From I-45, the connect page says to take FM 242 east and proceed 5 miles. Evergreen is on the left. Shea lists The Arbor amenity village at 16305 Gulf Coast Road, Conroe, TX 77302, and a Trilogy model gallery at 16135 Reunion Rd., Conroe, TX 77302.",
     summary:
-      "Evergreen is Shea Homes' 740-acre master-planned community in Conroe, at FM 242 and FM 1314. The community map says about 2,000 homes at completion, on homesites from 40 feet to 70 feet, with Shea Homes, Perry Homes, Highland Homes, and Chesmar Homes. Trilogy Evergreen is the 55+ section Shea calls Converde on the builders page.",
+      "Evergreen is Shea Homes' 740-acre master-planned community in Conroe, at FM 242 and FM 1314. The community map says about 2,000 homes at completion, on homesites from 40 feet to 70 feet, with Shea Homes, Perry Homes, Highland Homes, and Chesmar Homes. Toll Brothers lists a coming-soon section here, anticipated in the mid $500s. Trilogy Evergreen is the 55+ section Shea calls Converde on the builders page.",
     priceNote:
       "Trilogy Evergreen is priced from $334,950. Shea Homes lists the 40-foot collection from $334,990, the 45-foot from $361,990, the 50-foot from $386,990, the 55-foot from $439,990, the 60-foot from $505,990, and the 70-foot from $605,990. Highland Homes lists the Portofino plan starting at $346,990. Chesmar lists the 40-foot collection from $350,000 and the 60-foot collection from $490,000. Perry Homes lists the 50-foot section from the $440s and the 70-foot section from the $670s. Prices change.",
     homes:
@@ -505,6 +533,11 @@ const communities: NewHomeCommunity[] = [
         detail:
           "Shea's 55+ section, also called Converde on the Evergreen builders page. Priced from $334,950, about 1,514 to 2,524 square feet, single story. Model gallery at 16135 Reunion Rd., Conroe, TX 77302. The collection pages print Founders Circle credits of $20,000, $25,000, and $35,000.",
       },
+      {
+        name: "Toll Brothers",
+        detail:
+          "Coming soon, checked December 10, 2026. Anticipated in the mid $500s, about 3,078 to 3,634 square feet. Sales address 12433 Everleaf Ln, Conroe, TX 77302. Conroe ISD, with Mittie J. Campbell Elementary on site and The Arbor amenity complex. No Year-End Savings Event was listed. Ask Natalie about current incentives.",
+      },
     ],
     amenities: [
       "The Arbor amenity village at 16305 Gulf Coast Road, with a clubhouse, playground, pickleball courts, and event space",
@@ -532,6 +565,7 @@ const communities: NewHomeCommunity[] = [
       { label: "Chesmar Homes Evergreen 40s", url: "https://www.chesmar.com/texas/houston-new-homes/conroe/evergreen-40s/" },
       { label: "Chesmar Homes Evergreen 60s", url: "https://www.chesmar.com/texas/houston-new-homes/conroe/evergreen-60s/" },
       { label: "Chesmar Homes incentives", url: "https://www.chesmar.com/incentives/" },
+      { label: "Toll Brothers at Evergreen", url: "https://www.tollbrothers.com/luxury-homes-for-sale/Texas/Toll-Brothers-at-Evergreen" },
     ],
     faqs: [
       {
@@ -542,7 +576,7 @@ const communities: NewHomeCommunity[] = [
       {
         question: "What do new homes in Evergreen cost?",
         answer:
-          "Shea Homes lists collections from $334,990, and Trilogy Evergreen from $334,950. Highland, Chesmar, and Perry publish their own starting prices on their Evergreen pages. Confirm the homesite.",
+          "Shea Homes lists collections from $334,990, and Trilogy Evergreen from $334,950. Highland, Chesmar, and Perry publish their own starting prices on their Evergreen pages. Toll Brothers lists a coming-soon section anticipated in the mid $500s. Confirm the homesite.",
       },
       {
         question: "What schools does Evergreen name?",
@@ -602,6 +636,404 @@ const communities: NewHomeCommunity[] = [
         question: "Does Meritage name the schools?",
         answer:
           "The Stewart's Ranch page does not name a school district. The map on that page lists Bozman Intermediate School. Confirm the lot with the district before you rely on a campus.",
+      },
+    ],
+  },
+  {
+    slug: "cielo",
+    citySlug: "conroe",
+    name: "Cielo",
+    developer: "The Signorelli Co.",
+    address: "Off Airport Road, Conroe, TX 77303",
+    location:
+      "Cielo is just off Airport Road in Conroe, with access to I-45 and Loop 336. First America Homes gives these directions: I-45 North to Exit 90 (League Line Road), right on League Line for 2.5 miles, left on FM 1484 for about 1.5 miles, then right on Airport Boulevard. Cielo is on the left.",
+    summary:
+      "Cielo is a Signorelli Company community just off Airport Road in Conroe. The community site says it covers more than 256 acres, with 837 single-family homes planned. CastleRock Communities, Brohn Homes, DRB Homes, and First America Homes sell homes. The Village at Cielo by Invitation Homes is a build-to-rent section. CastleRock's page calls the amenity center future. The Cielo gallery already shows The Landing, so this page follows the community's own amenity list. The July 2026 community information sheet lists a $650 annual HOA assessment managed by Inframark, a $650 HOA cap fee, and a $275 transfer fee. That sheet also lists a 2026 estimated total tax rate of 2.929900, including Airport Road MUD at 1.3500, and says the tax rates are estimates. Confirm the rate for the homesite.",
+    priceNote:
+      "Builder pages checked December 9, 2026 list homes from $221,990 (CastleRock), from $232,990 (DRB), from the $240s (Brohn), and from $249,427 (First America). Prices change.",
+    homes:
+      "More than 256 acres, with 837 single-family homes planned. The for-sale models on the community site are on Flight Deck Court. The Village at Cielo by Invitation Homes is lease only, at 11005 Inflow Drive.",
+    builders: [
+      {
+        name: "CastleRock Communities",
+        detail:
+          "Model at 10610 Flight Deck Ct. The builder page says homes start at $221,990, and the embedded listing data on that page runs from $221,990 to $355,502. No current promotion text was retrieved from the CastleRock site. Ask Natalie about current incentives.",
+      },
+      {
+        name: "Brohn Homes",
+        detail:
+          "Traditions collection on 40-foot homesites. Model at 10602 Flight Deck Ct. Starting in the $240s. Plans run from the Cielo 1657 at $244,990 (1,657 square feet) to the Cielo 3007 at $324,990. The page lists five quick move-ins from $269,990 to $329,990, marked December 2026.",
+      },
+      {
+        name: "DRB Homes",
+        detail:
+          "Model at 10606 Flight Deck Ct. Homes from $232,990 on 50-foot homesites, about 1,550 to 2,740 square feet, with 3 to 5 bedrooms. Quick move-ins on the page: 11721 Airspeed Dr at $249,990, 11819 Stratosphere St at $254,990, and 11834 Stratosphere St at $264,990.",
+      },
+      {
+        name: "First America Homes",
+        detail:
+          "Model at 10607 Flight Deck Ct. Homes from $249,427. Six floor plans, about 1,556 to 2,416 square feet, with 3 to 6 bedrooms. Available homes on Avian Avenue are listed from $249,427 to $352,317.",
+      },
+      {
+        name: "Invitation Homes",
+        detail:
+          "The Village at Cielo is build-to-rent and lease only, at 11005 Inflow Dr. Listed from $1,899 a month all-in, with 3 to 5 bedrooms. These homes are for lease, not for sale. Ask Natalie about current incentives.",
+      },
+    ],
+    amenities: [
+      "Walking paths, about 10 miles as the community site lists them",
+      "Green spaces and lakes",
+      "On-site elementary school",
+      "The Landing amenity park, with a playground, covered pavilion, dog park, pickleball courts, and an activity lawn",
+    ],
+    schoolDistrict: "Conroe ISD",
+    schools:
+      "The community information sheet, as of July 2026, lists Bartlett Elementary (Pre-K through 4th, on site), Anderson Elementary (Pre-K through 4th), Bozman Intermediate (5th through 6th), Stockton Junior High (7th through 8th), and Conroe High School (9th through 12th). Confirm the lot with Conroe ISD.",
+    sources: [
+      { label: "Cielo community site", url: "https://www.cieloconroe.com/" },
+      {
+        label: "Cielo community information sheet, July 2026",
+        url: "https://www.cieloconroe.com/uploads/Cielo_CommunityInformation_06172026_Proof1.pdf",
+      },
+      { label: "CastleRock at Cielo", url: "https://www.c-rock.com/community/texas/houston/cielo" },
+      { label: "Brohn Homes at Cielo", url: "https://brohnhomes.com/communities/texas/houston/conroe/cielo/" },
+      {
+        label: "DRB Homes at Cielo",
+        url: "https://www.drbhomes.com/drbhomes/find-your-home/communities/texas/houston/cielo/overview",
+      },
+      { label: "First America Homes at Cielo", url: "https://www.firstamericahomes.com/new-homes/tx/conroe/cielo/" },
+      { label: "Invitation Homes at Cielo", url: "https://www.invitationhomes.com/communities/houston/cielo/" },
+    ],
+    faqs: [
+      {
+        question: "Who builds in Cielo?",
+        answer:
+          "CastleRock Communities, Brohn Homes, DRB Homes, and First America Homes build homes for sale. The Village at Cielo by Invitation Homes is a build-to-rent section.",
+      },
+      {
+        question: "What do homes in Cielo start at?",
+        answer:
+          "Builder pages checked December 9, 2026 list homes from $221,990 (CastleRock), from $232,990 (DRB), from the $240s (Brohn), and from $249,427 (First America). Prices change.",
+      },
+      {
+        question: "What schools serve Cielo?",
+        answer:
+          "Conroe ISD. The community information sheet lists Bartlett Elementary (on site), Anderson Elementary, Bozman Intermediate, Stockton Junior High, and Conroe High School. Confirm the lot with the district.",
+      },
+      {
+        question: "What amenities does Cielo have?",
+        answer:
+          "The community site lists miles of walking paths, green spaces, lakes, an on-site elementary school, and The Landing amenity park with a playground, covered pavilion, dog park, pickleball courts, and an activity lawn.",
+      },
+      {
+        question: "What are the HOA fees in Cielo?",
+        answer:
+          "The community information sheet lists a $650 annual HOA assessment managed by Inframark, a $650 HOA cap fee, and a $275 transfer fee. The same sheet lists a 2026 estimated total tax rate of 2.929900, including Airport Road MUD at 1.3500, and says tax rates are estimates. Confirm the homesite.",
+      },
+    ],
+  },
+  {
+    slug: "madeley-creek-preserve",
+    citySlug: "conroe",
+    name: "Madeley Creek Preserve",
+    developer: "Beazer Homes and D.R. Horton",
+    address: "2112 Madeley Creek Drive, Conroe, TX 77304",
+    location:
+      "Beazer Homes publishes 2112 Madeley Creek Drive, Conroe, TX 77304. D.R. Horton publishes 7235 Rolling Valley Lane, Conroe, TX 77304. D.R. Horton's community URL spells the name Madely Creek.",
+    summary:
+      "Madeley Creek Preserve is in Conroe, with homes from Beazer Homes and D.R. Horton. D.R. Horton labels its section Coming Soon. The builder pages do not name a separate developer. A November 2026 Montgomery County MUD 138 financial statement, which is not a builder page, names Beazer Homes Texas, L.P. Ask Natalie to confirm the developer. Beazer's HOA information lists a $1,000 annual fee managed by Goodwin & Co. and a tax rate of 2.87%. Confirm both before you rely on them.",
+    priceNote:
+      "D.R. Horton lists homes from $274,990. Beazer Homes lists homes from $289,990. Those figures were on the builder pages checked December 9, 2026. Prices change.",
+    homes:
+      "Builder pages do not publish acreage or a lot count. A November 2026 MUD 138 financial statement describes 104 single-family lots on about 26 acres. An EHRA engineering description says the site is about 53.4 acres. Those figures are not on the builder pages. Ask Natalie. The homesite width also conflicts: Beazer's HOA document dated November 23, 2026 says 60-foot homesites in the header, and a Beazer feature sheet linked from the page says 45-foot homesites. Confirm the width with Beazer.",
+    builders: [
+      {
+        name: "Beazer Homes",
+        detail:
+          "Sales address 2112 Madeley Creek Drive, Conroe, TX 77304. Homes from $289,990, with 3 to 4 bedrooms, 2 to 3 bathrooms, and about 1,767 to 2,501 square feet. Plans on the page: Maxwell $289,990, Quintera $295,990, Abilene $315,990, Meridian $322,990, and Alder $328,990. The page says Beazer Homes is now part of Dream Finders Homes. No promotion was published on the Madeley Creek Preserve page. Ask Natalie about current incentives.",
+      },
+      {
+        name: "D.R. Horton",
+        detail:
+          "7235 Rolling Valley Lane, Conroe, TX 77304. The page is labeled Coming Soon, Express Series, from $274,990, from 1,409 square feet, with 3 to 4 bedrooms and 2 to 3 bathrooms. Homes listed: 7412 Forest Stream Ct at $295,990, 7416 Forest Stream Ct at $274,990, and 7420 Forest Stream Ct at $324,990. Plans run from the Baxter in the $275s (1,409 square feet) to the Pierce in the $326s (2,336 square feet).",
+      },
+    ],
+    amenities: [
+      "Walking trails, which Beazer says are coming soon as a scenic network",
+      "Community park and HOA landscaping",
+      "Playground on the Horton page",
+    ],
+    schoolDistrict: "Willis ISD",
+    schools:
+      "The district is Willis ISD on the Beazer and D.R. Horton pages. The campus names do not match. Beazer's HOA document lists Eddie Ruth Lagway Elementary, Calfee Middle School, and Willis High School. The Beazer school block and the D.R. Horton page list Turner Elementary (Pre-K through 5th), Brabham Middle School (6th through 8th), and Willis High School (9th through 12th). Confirm the zoned campuses with Willis ISD.",
+    sources: [
+      { label: "Beazer Homes, Madeley Creek Preserve", url: "https://www.beazer.com/houston-TX/conroe/madeley-creek" },
+      { label: "D.R. Horton, Madeley Creek", url: "https://www.drhorton.com/texas/houston/conroe/madely-creek" },
+    ],
+    faqs: [
+      {
+        question: "Who builds in Madeley Creek Preserve?",
+        answer: "Beazer Homes and D.R. Horton. D.R. Horton labels its section Coming Soon.",
+      },
+      {
+        question: "What do homes in Madeley Creek Preserve start at?",
+        answer:
+          "On December 9, 2026, D.R. Horton listed homes from $274,990 and Beazer listed homes from $289,990. Prices change.",
+      },
+      {
+        question: "What school district is Madeley Creek Preserve in?",
+        answer:
+          "Willis ISD. Builder documents list different elementary and middle school names, so confirm the zoned campuses with Willis ISD.",
+      },
+      {
+        question: "What are the HOA dues in Madeley Creek Preserve?",
+        answer:
+          "Beazer's HOA information lists a $1,000 annual fee managed by Goodwin & Co., covering the community park, landscaped walking trails, and landscaping. The same information lists a tax rate of 2.87%. Confirm both.",
+      },
+      {
+        question: "How wide are the homesites in Madeley Creek Preserve?",
+        answer:
+          "The documents do not agree. Beazer's HOA document header says 60-foot homesites. A Beazer feature sheet linked from the page says 45-foot homesites. Confirm the homesite with Beazer.",
+      },
+    ],
+  },
+  {
+    slug: "hills-of-westlake",
+    citySlug: "conroe",
+    name: "Hills of Westlake",
+    developer: "D.R. Horton",
+    address: "602 Paisley Harbor Court, Conroe, TX 77304",
+    location:
+      "602 Paisley Harbor Court, Conroe, TX 77304. D.R. Horton says Hills of Westlake is off Highway 105, minutes from Lake Conroe, with access to Interstate 45. The page does not name a developer separate from D.R. Horton.",
+    summary:
+      "Hills of Westlake is in Final Opportunities. D.R. Horton's page shows 0 homes for sale and two homes under contract. Ask Natalie about current availability before you plan a visit. It is a Tradition Series community off Highway 105 in Conroe, minutes from Lake Conroe. The description says the community will include a large pool, playground, and walking trails. D.R. Horton does not publish HOA dues or a tax rate. Ask Natalie.",
+    priceNote:
+      "D.R. Horton lists homes from $323,990. The page says Final Opportunities, with 0 homes for sale and two homes under contract. Ask Natalie about current availability. Prices were checked December 9, 2026 and they change.",
+    homes:
+      "Floor plans from about 1,612 to 2,766 square feet, one and two stories, with 3 to 5 bedrooms. The page says 0 homes for sale. Two homes are shown under contract, at 437 Summerset Landing Ct and 611 Paisley Harbor Ct. Lot width is not stated in the page text. Ask Natalie.",
+    builders: [
+      {
+        name: "D.R. Horton",
+        detail:
+          "Tradition Series. Homes from $323,990, with 3 to 5 bedrooms, 2 to 3 bathrooms, a 2-car garage, and plans from 1,612 square feet. The description says floor plans run about 1,620 to 2,733 square feet. Plans on the page include Opal in the $324s (1,612), Pearl in the $334s (1,859), Onyx in the $349s (2,060), Garnet in the $356s (2,243), Amethyst in the $360s (2,258), Emerald in the $360s (2,255), Tourmaline in the $386s (2,596), and Sapphire in the $400s (2,766). The page says 0 homes for sale.",
+      },
+    ],
+    amenities: [
+      "Park",
+      "Pool",
+      "Cabana",
+      "Playground",
+      "Sidewalks",
+      "Community pier",
+    ],
+    schoolDistrict: "Conroe ISD",
+    schools:
+      "D.R. Horton says students attend Conroe ISD schools, all less than 4 miles away. The page lists Gordon Reed Elementary (Pre-K through 6th, 3.4 miles), Peet Junior High (7th through 8th, 2.6 miles), and Conroe High School (9th through 12th, 3.8 miles). Confirm the lot with Conroe ISD.",
+    sources: [
+      { label: "D.R. Horton, Hills of Westlake", url: "https://www.drhorton.com/texas/houston/conroe/hills-of-westlake" },
+    ],
+    faqs: [
+      {
+        question: "Who builds in Hills of Westlake?",
+        answer: "D.R. Horton, in the Tradition Series. The page does not name a separate developer.",
+      },
+      {
+        question: "Is Hills of Westlake still for sale?",
+        answer:
+          "D.R. Horton labels the community Final Opportunities. On December 9, 2026 the page showed 0 homes for sale and two homes under contract, at 437 Summerset Landing Ct and 611 Paisley Harbor Ct. Ask Natalie about current availability.",
+      },
+      {
+        question: "What do homes in Hills of Westlake start at?",
+        answer:
+          "D.R. Horton lists homes from $323,990, with floor plans from about 1,612 to 2,766 square feet. That was the published range on December 9, 2026. Prices change, and inventory may already be under contract.",
+      },
+      {
+        question: "Where is Hills of Westlake?",
+        answer:
+          "602 Paisley Harbor Court, Conroe, TX 77304, off Highway 105, minutes from Lake Conroe, with access to I-45.",
+      },
+      {
+        question: "What schools serve Hills of Westlake?",
+        answer:
+          "Conroe ISD. D.R. Horton lists Gordon Reed Elementary, Peet Junior High, and Conroe High School. Confirm the lot with the district.",
+      },
+      {
+        question: "What amenities are in Hills of Westlake?",
+        answer:
+          "D.R. Horton lists an HOA, park, pool, cabana, playground, sidewalks, and a community pier. HOA dues and the tax rate are not published. Ask Natalie.",
+      },
+    ],
+  },
+  {
+    slug: "silverthorne",
+    citySlug: "conroe",
+    name: "Silverthorne",
+    developer: "D.R. Horton",
+    address: "4212 Marigold Meadows Ct., Conroe, TX 77303",
+    location:
+      "4212 Marigold Meadows Ct., Conroe, TX 77303. D.R. Horton says Silverthorne is at FM 1484 and E. Wally Wilkerson Parkway, about 3 miles east of I-45. The page does not name a developer separate from D.R. Horton.",
+    summary:
+      "Silverthorne is now selling. D.R. Horton calls it a Tradition Series community and its newest flagship in Conroe, at FM 1484 and E. Wally Wilkerson Parkway, about 3 miles east of I-45. Acreage, a planned home count, HOA dues, and the tax rate are not on the official pages. Ask Natalie. A third-party home count is not used on this page.",
+    priceNote:
+      "D.R. Horton lists homes from $244,990, and says floor plans range in price from the $230s to $500s. A landing page says new homes from the $300s. Checked December 9, 2026. Prices change.",
+    homes:
+      "The page said 29 homes for sale, with some marked under contract. Plans start at 1,156 square feet, with 3 to 6 bedrooms, 2 to 3.5 bathrooms, and 2 to 4 car garages, in one and two stories. The page says homesite lots of all sizes. D.R. Horton's photo folders use 50-foot and 60-foot names. Confirm the section. Plans on the page run from the Atlanta in the $245s to the Diamond in the $500s.",
+    builders: [
+      {
+        name: "D.R. Horton",
+        detail:
+          "Tradition Series, now selling, at 4212 Marigold Meadows Ct., Conroe, TX 77303. Homes from $244,990. The description says floor plans range from the $230s to $500s. HOA dues and the tax rate are not published. Ask Natalie.",
+      },
+    ],
+    amenities: [
+      "Resort-style pool and an amenity center",
+      "Playgrounds and pickleball courts",
+      "Community fire pit, outdoor fitness equipment, ponds, and nature walking trails",
+    ],
+    schoolDistrict: "Conroe ISD",
+    schools:
+      "D.R. Horton lists Bartlett Elementary (kindergarten through 4th), Bozman Intermediate (5th through 6th), Stockton Junior High (7th through 8th), and Conroe High School (9th through 12th). A landing page says Bartlett Elementary opened for the 2024-2025 school year. Confirm the lot with Conroe ISD.",
+    sources: [
+      { label: "D.R. Horton, Silverthorne", url: "https://www.drhorton.com/texas/houston/conroe/silverthorne" },
+      { label: "D.R. Horton, Silverthorne landing page", url: "https://www.drhorton.com/texas/houston/conroe/silverthornetx" },
+    ],
+    faqs: [
+      {
+        question: "Where is Silverthorne?",
+        answer:
+          "At FM 1484 and E. Wally Wilkerson Parkway in Conroe, about 3 miles east of I-45. The published address is 4212 Marigold Meadows Ct., Conroe, TX 77303.",
+      },
+      {
+        question: "What do homes in Silverthorne start at?",
+        answer:
+          "D.R. Horton lists homes from $244,990, and says floor plans range in price from the $230s to $500s. A landing page says new homes from the $300s. Prices change.",
+      },
+      {
+        question: "What amenities does Silverthorne have?",
+        answer:
+          "D.R. Horton lists a resort-style pool, an amenity center, playgrounds, pickleball courts, a community fire pit, outdoor fitness equipment, ponds, and nature walking trails.",
+      },
+      {
+        question: "What schools serve Silverthorne?",
+        answer:
+          "Conroe ISD. D.R. Horton lists Bartlett Elementary, Bozman Intermediate, Stockton Junior High, and Conroe High School. Confirm the lot with the district.",
+      },
+      {
+        question: "Are HOA dues published for Silverthorne?",
+        answer: "No. D.R. Horton does not print HOA dues or a tax rate for Silverthorne. Ask Natalie.",
+      },
+    ],
+  },
+  {
+    slug: "stonebrooke",
+    citySlug: "conroe",
+    name: "Stonebrooke",
+    developer: "Starlight Homes, an Ashton Woods company",
+    address: "9116 Stonebrooke Chase Dr, Conroe, TX 77303",
+    location:
+      "The sales office is 9116 Stonebrooke Chase Dr, Conroe, TX 77303. Starlight Homes says Stonebrooke is near Highway 59 and Interstate 45. The page does not name a developer separate from Starlight Homes.",
+    summary:
+      "Stonebrooke is a Starlight Homes community in Conroe. Starlight Homes is an Ashton Woods company. The page is written for move-in ready homes and, on December 9, 2026, listed six homes marked Ready Now. Starlight lists a neighborhood park. The page says Stonebrooke may include a municipal utility district, along with HOA costs that fund the roads and amenities, and it does not print the amounts. Ask Natalie.",
+    priceNote:
+      "Starlight Homes lists six move-in ready homes from $209,990 to $274,800 (December 2026). The page header shows a monthly payment and does not publish one community starting list price. Prices change.",
+    homes:
+      "Six homes were marked Ready Now on December 9, 2026. Starlight lists 3 to 4 bedroom plans from 1,412 to 2,258 square feet, one and two stories, with 2 to 3 bathrooms and a 2-car garage. Plan names on the page: Odyssey (1,412), Athena (1,499), Voyager (1,826), Discovery (2,121), and Magellan (2,258).",
+    builders: [
+      {
+        name: "Starlight Homes",
+        detail:
+          "An Ashton Woods company. Sales office at 9116 Stonebrooke Chase Dr, Conroe, TX 77303. The header shows a payment starting at $1,564 a month and does not publish one starting list price. Ready Now homes on December 9, 2026: 9510 Travertine Ct reduced from $262,790 to $209,990; 9350 Boulder Blvd reduced from $313,500 to $224,990; 9108 Stonebrooke Chase Dr reduced from $265,800 to $234,990; 9120 Stonebrooke Chase Dr reduced from $272,000 to $239,990; 9112 Stonebrooke Chase Dr reduced from $289,500 to $259,990; and 9380 Boulder Blvd at $274,800. The FAQ mentions $0 down payment options for eligible buyers and does not print the terms. Ask Natalie.",
+      },
+    ],
+    amenities: ["A neighborhood park, which is the amenity Starlight Homes lists"],
+    schoolDistrict: "Confirm zoning with Conroe ISD",
+    schools:
+      "Starlight's Explore Your Area list names nearby schools with distances. It does not call them the zoned schools, and it does not name a district. The nearby names are Bartlett Elementary (3.1 miles), Stockton Junior High (3.9 miles), Bozman Intermediate (4.1 miles), Conroe High School 9th Grade Campus (7.7 miles), and Conroe High School (10.1 miles). Confirm zoning with Conroe ISD. This page does not rate schools.",
+    sources: [
+      { label: "Starlight Homes, Stonebrooke", url: "https://www.starlighthomes.com/houston/stonebrooke" },
+    ],
+    faqs: [
+      {
+        question: "Who builds in Stonebrooke?",
+        answer: "Starlight Homes, an Ashton Woods company. The page does not name a separate developer.",
+      },
+      {
+        question: "Are there move-in ready homes in Stonebrooke?",
+        answer:
+          "Yes. On December 9, 2026 Starlight Homes listed six homes marked Ready Now, priced from $209,990 to $274,800. Inventory changes.",
+      },
+      {
+        question: "What sizes are Stonebrooke homes?",
+        answer: "Starlight lists three to four bedroom homes from 1,412 to 2,258 square feet.",
+      },
+      {
+        question: "What amenities does Stonebrooke have?",
+        answer: "Starlight lists a neighborhood park.",
+      },
+      {
+        question: "What schools serve Stonebrooke?",
+        answer:
+          "Starlight lists nearby schools with distances and does not label them as the zoned schools. Confirm zoning with Conroe ISD. The nearby names on the page are Bartlett Elementary, Stockton Junior High, Bozman Intermediate, the Conroe High School 9th Grade Campus, and Conroe High School.",
+      },
+      {
+        question: "What are the HOA dues in Stonebrooke?",
+        answer:
+          "Starlight says Stonebrooke may include a municipal utility district, along with HOA costs that fund the roads and amenities. The page does not print the amounts. Ask Natalie.",
+      },
+    ],
+  },
+  {
+    slug: "pine-rock-south",
+    citySlug: "conroe",
+    name: "Pine Rock South",
+    developer: "K. Hovnanian Homes",
+    address: "Crockett Martin Road, Conroe, TX 77306",
+    location:
+      "K. Hovnanian's page data lists the street address as Crockett Martin Road, Conroe, TX 77306. The community is offered by K. Hovnanian of Houston II, L.L.C. It is not Steward Estates, which is a different K. Hovnanian community in Conroe.",
+    summary:
+      "Pine Rock South is coming soon. K. Hovnanian says it is a community of new-construction homes coming soon to Conroe, on Crockett Martin Road, with an interest list. Homes are listed from the low $500s on homesites up to 1 acre. The page says low taxes and no MUD tax, and it does not print a tax rate or HOA dues. Ask Natalie. The builder page did not publish a usable photograph of this community. Images there are labeled as other communities or as stock, so this page does not use them.",
+    priceNote:
+      "K. Hovnanian lists single-family homes from the low $500s. The community is coming soon. That wording was on the page checked December 9, 2026. Prices change.",
+    homes:
+      "Coming soon. Single-family homes from the low $500s. The page says homesites up to 1 acre, and also says oversized homesites just under 1 acre. It lists 4 floor plans of up to 2 stories, 5 bedrooms, 4.5 bathrooms, and 3-car or 4-car garages. Select plans feature an extra suite. Interior looks named on the page are Loft, Farmhouse, and Classic.",
+    builders: [
+      {
+        name: "K. Hovnanian Homes",
+        detail:
+          "Coming soon on Crockett Martin Road, offered by K. Hovnanian of Houston II, L.L.C. Single-family homes from the low $500s. The page says low taxes and no MUD tax and does not print a figure. HOA dues are not published. Ask Natalie. No community-specific promotion was published. Ask Natalie about current incentives.",
+      },
+    ],
+    amenities: [
+      "Ask Natalie what is planned. The coming-soon page does not publish an amenity list.",
+    ],
+    schoolDistrict: "Conroe ISD",
+    schools:
+      "K. Hovnanian says Pine Rock South is zoned to Conroe ISD and lists Creighton Elementary, Veterans Memorial Intermediate, Moorhead Junior High, and Caney Creek High School. Confirm the lot with Conroe ISD. This page does not publish school ratings.",
+    sources: [
+      {
+        label: "K. Hovnanian, Pine Rock South",
+        url: "https://www.khov.com/new-construction-homes/texas/conroe/pine-rock-south/",
+      },
+    ],
+    faqs: [
+      {
+        question: "What is Pine Rock South?",
+        answer:
+          "A K. Hovnanian Homes community coming soon on Crockett Martin Road in Conroe, with homes on homesites up to 1 acre. The page says the homesites are also just under 1 acre. Join the builder's interest list, or ask Natalie to watch it with you.",
+      },
+      {
+        question: "What do homes in Pine Rock South start at?",
+        answer: "K. Hovnanian lists single-family homes from the low $500s. The community is coming soon, so that figure can change.",
+      },
+      {
+        question: "What schools serve Pine Rock South?",
+        answer:
+          "Conroe ISD. K. Hovnanian lists Creighton Elementary, Veterans Memorial Intermediate, Moorhead Junior High, and Caney Creek High School. Confirm the lot with the district.",
+      },
+      {
+        question: "Is there a MUD tax in Pine Rock South?",
+        answer:
+          "K. Hovnanian says the community has low taxes and no MUD tax. The page does not print a tax rate, and it does not publish HOA dues. Ask Natalie.",
       },
     ],
   },
@@ -816,6 +1248,79 @@ const communities: NewHomeCommunity[] = [
     ],
   },
   {
+    slug: "briarley",
+    citySlug: "montgomery",
+    name: "Briarley",
+    developer: "J. Patrick Homes",
+    address: "126 Plott Hound Drive, Montgomery, TX 77316",
+    location:
+      "J. Patrick Homes says Briarley is a planned community in Montgomery, just minutes from Lake Conroe. The model is 126 Plott Hound Drive, Montgomery, TX 77316. Directions on the page: take TX-249 North to FM 149 North, continue to Plott Hound Drive, and follow signs to the model home park.",
+    summary:
+      "Briarley is a J. Patrick Homes community in Montgomery, just minutes from Lake Conroe. The model is at 126 Plott Hound Drive. Homes are listed from the $680s, at about 3,488 to 5,580 square feet. The page lists nature trails, a future pool, a future amenity center, a future fitness center, and a location near Lake Conroe. HOA dues are $1,200 a year through Sterling Association Services. The tax rate is not published. Ask Natalie.",
+    priceNote:
+      "J. Patrick Homes lists single-family homes from the $680s. Plans on the same page include the McKenzie II at $674,990. Checked December 9, 2026. Prices change.",
+    homes:
+      "From the $680s, about 3,488 to 5,580 square feet, with 3 to 6 bedrooms, 2.5 to 6 bathrooms, 3-car or 4-car garages, one and two stories, and 14 floor plans. Plans shown on December 9, 2026 include the McKenzie II at $674,990 (3,578 square feet), the Oxford at $682,990 (3,600 square feet), the Madison at $683,990 (3,488 square feet), and the Raleigh at $688,990 (3,530 square feet).",
+    builders: [
+      {
+        name: "J. Patrick Homes",
+        detail:
+          "Model at 126 Plott Hound Drive, Montgomery, TX 77316. Single-family homes from the $680s, about 3,488 to 5,580 square feet. HOA dues are $1,200 a year through Sterling Association Services. The tax rate is not published. Ask Natalie. No promotion with terms was printed on the Briarley page. Ask Natalie about current J. Patrick incentives.",
+      },
+      {
+        name: "Perry Homes",
+        detail:
+          "Checked December 10, 2026. Now open. 60-foot homesites from the $530s and 70-foot homesites from the $600s. Ask Natalie for the Perry model address.",
+      },
+    ],
+    amenities: [
+      "Nature trails",
+      "Future pool",
+      "Future amenity center",
+      "Future fitness center",
+      "Near Lake Conroe",
+    ],
+    schoolDistrict: "Montgomery ISD",
+    schools:
+      "J. Patrick Homes lists Montgomery Elementary, Montgomery Junior High, and Montgomery High School. Confirm the lot with Montgomery ISD. This page does not publish school ratings.",
+    sources: [
+      { label: "J. Patrick Homes, Briarley", url: "https://www.jpatrickhomes.com/communities/briarley/" },
+      { label: "Perry Homes at Briarley", url: "https://www.perryhomes.com/new-homes/texas/houston/briarley" },
+    ],
+    faqs: [
+      {
+        question: "Who builds in Briarley?",
+        answer:
+          "J. Patrick Homes lists the model at 126 Plott Hound Drive. Perry Homes also publishes homes here, checked December 10, 2026: 60-foot homesites from the $530s and 70-foot homesites from the $600s, marked Now Open. Ask Natalie which model to see first.",
+      },
+      {
+        question: "What do homes in Briarley start at?",
+        answer:
+          "J. Patrick Homes says single-family homes start from the $680s, at about 3,488 to 5,580 square feet, with 3 to 6 bedrooms. The plans shown on December 9, 2026 include the McKenzie II at $674,990. Prices change.",
+      },
+      {
+        question: "Where is Briarley?",
+        answer:
+          "126 Plott Hound Drive, Montgomery, TX 77316, minutes from Lake Conroe. From TX-249 North, take FM 149 North to Plott Hound Drive.",
+      },
+      {
+        question: "What schools serve Briarley?",
+        answer:
+          "Montgomery ISD. J. Patrick Homes lists Montgomery Elementary, Montgomery Junior High, and Montgomery High School. Confirm the lot with the district.",
+      },
+      {
+        question: "What are the HOA dues in Briarley?",
+        answer:
+          "J. Patrick Homes lists Sterling Association Services and dues of $1,200 a year. The tax rate is not published. Ask Natalie.",
+      },
+      {
+        question: "What amenities does Briarley list?",
+        answer:
+          "Nature trails, a future pool, a future amenity center, a future fitness center, and a location near Lake Conroe.",
+      },
+    ],
+  },
+  {
     slug: "the-woodlands-hills",
     citySlug: "willis",
     alsoListedOn: ["conroe"],
@@ -944,11 +1449,15 @@ const communities: NewHomeCommunity[] = [
     summary:
       "Woodson's Reserve is a 692-acre community in Spring with two builders still publishing new homes: Toll Brothers and Tri Pointe Homes. The community site says Grand Oaks High School and Clark Intermediate School are on site.",
     priceNote:
-      "The community builder page says Toll Brothers homes start in the mid $400s and Tri Pointe Homes start in the low $400s. Tri Pointe's own page says plans run about 2,128 to 5,316 square feet, with 3 to 5 bedrooms. Prices change.",
+      "Checked December 10, 2026, Toll Brothers lists homes from $404,995, with five collections. The community builder page had said Toll starts in the mid $400s and Tri Pointe Homes starts in the low $400s. Tri Pointe's own page says plans run about 2,128 to 5,316 square feet, with 3 to 5 bedrooms. Prices change.",
     homes:
       "692 acres, with Toll Brothers describing 4.7 acres of amenities and more than 115 acres of preserved nature. Tri Pointe says it sells 45-foot, 50-foot, 60-foot, 70-foot, and 80-foot home collections.",
     builders: [
-      { name: "Toll Brothers", detail: "New homes starting in the mid $400s, as listed on the community builder page" },
+      {
+        name: "Toll Brothers",
+        detail:
+          "Checked December 10, 2026. From $404,995, with five collections. The community builder page had listed Toll from the mid $400s.",
+      },
       {
         name: "Tri Pointe Homes",
         detail: "From the low $400s. About 2,128 to 5,316 square feet, 3 to 5 bedrooms, 2 to 5 baths",
@@ -974,7 +1483,7 @@ const communities: NewHomeCommunity[] = [
       {
         question: "Who is building in Woodson's Reserve?",
         answer:
-          "The community builder page lists Toll Brothers, from the mid $400s, and Tri Pointe Homes, from the low $400s. Tri Pointe publishes plans of about 2,128 to 5,316 square feet on 45-foot to 80-foot collections.",
+          "Checked December 10, 2026, Toll Brothers lists five collections from $404,995. Tri Pointe Homes is listed from the low $400s, with plans of about 2,128 to 5,316 square feet on 45-foot to 80-foot collections.",
       },
       {
         question: "Which schools are inside Woodson's Reserve?",
@@ -985,6 +1494,96 @@ const communities: NewHomeCommunity[] = [
         question: "How big is Woodson's Reserve?",
         answer:
           "Toll Brothers describes a 692-acre community in Spring with more than 115 acres of preserved nature and 4.7 acres of amenities, including the 9,000-square-foot Woodson's Club.",
+      },
+    ],
+  },
+  {
+    slug: "gardenlight-city-place",
+    citySlug: "spring",
+    name: "Gardenlight City Place",
+    developer: "Brookfield Residential",
+    address: "I-45, Grand Parkway, and Hardy Toll Road, Spring, TX",
+    location:
+      "Checked December 2026. Brookfield's Gardenlight site places City Place just north of central Houston and just south of The Woodlands, at I-45, the Grand Parkway, and the Hardy Toll Road. City Place's FAQ says the community was formerly called Springwoods Village. A City Place news page still on the site describes Springwoods Village as a 2,000-acre master-planned community in Spring, TX. City Place's partners page names property owner CDC Houston, Inc., a subsidiary of Coventry Development Corporation, and says Brookfield Residential is developing the Gardenlight District. No Gardenlight sales-office street address is published. Ask Natalie where to meet.",
+    summary:
+      "Gardenlight City Place is Brookfield Residential's new residential district inside City Place in Spring. City Place is the master-planned community that used to be called Springwoods Village. Brookfield's site says the homes are coming in 2028. HomeRock Realty is the listing team, and Natalie is the contact.",
+    priceNote:
+      "Ask Natalie. Checked December 2026. The Gardenlight site and the City Place site do not publish a starting price or an HOA fee. Both say the homes are coming in 2028.",
+    homes:
+      "Checked December 2026. City Place's homepage describes a vision to build 3,000 uniquely designed homes in the Gardenlight District, with new amenities, expanded trails, and more usable green space, coming in 2028. The Gardenlight site does not publish floor plans, lot sizes, or its own home count. The Houston Business Journal article reports a 476-acre purchase. Ask Natalie which plan applies to a homesite.",
+    builders: [
+      {
+        name: "Brookfield Residential",
+        detail:
+          "Checked December 2026. The Gardenlight site says these are new homes by Brookfield Residential, coming in 2028. It describes a grassy park in every neighborhood and a signature amenity in the woods. It does not publish floor plans, prices, or other builders. Ask Natalie.",
+      },
+    ],
+    amenities: [
+      "Planned at Gardenlight, per its own site: a grassy park in every neighborhood and a signature amenity in the woods. The site says the homes are coming in 2028.",
+      "City Place's partners page says Brookfield Residential is bringing neighborhood parks and amenities to the Gardenlight District beginning in 2028.",
+      "City Place parks page: more than 290 acres of parks and natural corridors, a dog park, a nature preserve, and trails. It lists nine mapped routes, from just over a half mile to 5.37 miles.",
+      "City Place homepage: bike trails that link to the 46-mile Spring Creek Greenway.",
+      "City Place Plaza: more than 300 public events a year, a waterfront park, Star Cinema Grill, and a 38,000-square-foot 24 Hour Fitness. The plaza page names Common Bond Bistro & Bakery, Island Grill, and Sushi Rebel.",
+      "The Market, at the southeast corner of Holzwarth Road and the Grand Parkway, anchored by a 100,000-square-foot Kroger.",
+    ],
+    schoolDistrict: "",
+    schools:
+      "Ask Natalie. Checked December 2026. The Gardenlight site and the City Place pages used for this guide do not name a school district or a campus.",
+    sources: [
+      {
+        label: "Houston Business Journal, November 10, 2026",
+        url: "https://www.bizjournals.com/houston/news/2026/11/10/brookfield-residential-gardenlight-city-place-cdc.html",
+      },
+      { label: "Brookfield Residential: Gardenlight City Place", url: "https://www.gardenlightcityplace.com/" },
+      { label: "City Place", url: "https://cityplacenow.com/" },
+      { label: "City Place partners (CDC Houston and Brookfield Residential)", url: "https://cityplacenow.com/partners/" },
+      { label: "City Place FAQ", url: "https://cityplacenow.com/faq/" },
+      { label: "City Place parks and trails", url: "https://cityplacenow.com/whats-here/parks-trails/" },
+      { label: "City Place Plaza", url: "https://cityplacenow.com/whats-here/city-place-plaza/" },
+      { label: "The Market at City Place", url: "https://cityplacenow.com/whats-here/the-market/" },
+      {
+        label: "City Place leasing overview (CDC Houston)",
+        url: "https://cityplacenow.com/leasing-overview/",
+      },
+      {
+        label: "City Place news: Springwoods Village in Spring, TX",
+        url: "https://cityplacenow.com/city-place-news/adam-meech-joins-springwoods-village-development-team-as-project-manager/",
+      },
+    ],
+    seoTitle: "Gardenlight City Place New Homes | Natalie Pilkinton",
+    metaDescription:
+      "Gardenlight City Place new homes by Brookfield Residential in Spring, TX. Coming in 2028. HomeRock Realty is the listing team. Ask Natalie. She is a REALTOR.",
+    pressMention: {
+      label: "Featured in the Houston Business Journal",
+      url: "https://www.bizjournals.com/houston/news/2026/11/10/brookfield-residential-gardenlight-city-place-cdc.html",
+      text: " on November 10, 2026. That report says Brookfield Residential bought 476 acres for another residential development at City Place, near ExxonMobil and HPE headquarters. It describes City Place as a 2,000-acre master-planned community at Interstate 45 and the Grand Parkway, formerly Springwoods Village.",
+    },
+    tourResource: "gardenlight-city-place",
+    faqs: [
+      {
+        question: "When will Gardenlight City Place homes be available?",
+        answer:
+          "Checked December 2026. Brookfield's Gardenlight site and City Place both say the homes are coming in 2028. City Place's partners page says Brookfield Residential is bringing new homes, neighborhood parks, and amenities beginning in 2028. A model home may not be open yet. Ask Natalie before you plan a visit.",
+      },
+      {
+        question: "Who is the listing contact for Gardenlight City Place?",
+        answer:
+          "HomeRock Realty is the listing team. Natalie Pilkinton is the contact. Call or text (832) 981-5271. She is a REALTOR with HomeRock Realty, not a lender, and she works with whatever lender the buyer chooses.",
+      },
+      {
+        question: "What do Gardenlight homes cost, and what is the HOA?",
+        answer:
+          "Ask Natalie. Checked December 2026, the Gardenlight site and the City Place site do not publish a price or an HOA fee. This page does not estimate either one.",
+      },
+      {
+        question: "What home styles is Brookfield building at Gardenlight?",
+        answer:
+          "Ask Natalie. Checked December 2026, the Gardenlight site says the homes are by Brookfield Residential and describes neighborhoods with parks. It does not publish floor plans, bedroom counts, or a list of other builders.",
+      },
+      {
+        question: "Where is Gardenlight City Place?",
+        answer:
+          "It is inside City Place in Spring, at I-45, the Grand Parkway, and the Hardy Toll Road, just south of The Woodlands. City Place's FAQ says the community was formerly Springwoods Village. A City Place news page describes it as a 2,000-acre community in Spring, TX. No sales-office street address is published. Ask Natalie where to meet.",
       },
     ],
   },
@@ -1718,7 +2317,11 @@ const communities: NewHomeCommunity[] = [
     builders: [
       { name: "Lennar", detail: "From the $210s on 40-foot homesites, with other Lennar collections listed from the $220s, $280s, $320s, and $400s" },
       { name: "M/I Homes", detail: "From the $300s on 50-foot homesites. A model address on the page is 23408 Sentosa Bluff Court" },
-      { name: "Perry Homes", detail: "From the $460s on 55-foot homesites and from the $480s on 65-foot homesites" },
+      {
+        name: "Perry Homes",
+        detail:
+          "The Friendswood page prints Perry from the $460s on 55-foot homesites and from the $480s on 65-foot homesites. Perry's Tavola sales-center page returned a 404 on December 10, 2026, and Tavola is not on Perry's active Houston community list. Ask Natalie about current availability rather than assuming Perry is selling here.",
+      },
       { name: "Westin Homes", detail: "From the $490s on 55-foot homesites" },
     ],
     amenities: [
@@ -1736,7 +2339,7 @@ const communities: NewHomeCommunity[] = [
       {
         question: "Who is building in Tavola?",
         answer:
-          "The Friendswood Development page lists Lennar, M/I Homes, Perry Homes, and Westin Homes. Printed starting prices run from the $210s for a Lennar 40-foot homesite to the $490s for Westin. Confirm which of those collections are still selling.",
+          "The Friendswood Development page lists Lennar, M/I Homes, Perry Homes, and Westin Homes. Perry's Tavola page returned a 404 on December 10, 2026, and Tavola is not on Perry's active Houston list. Ask Natalie about current Perry availability. Confirm which of the other collections are still selling.",
       },
       {
         question: "What schools does Tavola name?",
@@ -1810,12 +2413,16 @@ const communities: NewHomeCommunity[] = [
     summary:
       "Oakhill Reserve is a new Tomball community with Tri Pointe Homes and Toll Brothers both publishing homes. Both say the community is in Tomball ISD.",
     priceNote:
-      "Tri Pointe lists homes from the high $300s, with a 50-foot collection from the mid $400s. Toll Brothers lists the Foxtail Collection from $349,995 and the Longleaf Collection from $449,995. An April 2026 Toll Brothers announcement said pricing starts from the upper $300,000s.",
+      "Tri Pointe lists homes from the high $300s, with a 50-foot collection from the mid $400s. Checked December 10, 2026, Toll Brothers lists the Foxtail Collection from $339,995. Longleaf was previously listed from $449,995. Ask Natalie for the current Longleaf price.",
     homes:
       "Tri Pointe: 45-foot plans about 2,128 to 2,931 square feet, and 50-foot plans about 2,391 to 3,289 square feet. Toll Brothers: Foxtail about 1,884 to 3,039 square feet and Longleaf about 2,230 to 3,436 square feet, on 45-foot and 50-foot homesites.",
     builders: [
       { name: "Tri Pointe Homes", detail: "From the high $300s on 45-foot homesites and from the mid $400s on 50-foot homesites. Address 22514 Pearl Valley Drive." },
-      { name: "Toll Brothers", detail: "Foxtail Collection from $349,995. Longleaf Collection from $449,995." },
+      {
+        name: "Toll Brothers",
+        detail:
+          "Checked December 10, 2026. Foxtail Collection from $339,995. Longleaf was previously listed from $449,995. Ask Natalie for the current Longleaf price.",
+      },
     ],
     amenities: [
       "Toll Brothers' April 2026 opening note describes a resort-style pool, green space, walking and biking trails, pickleball, and a playground",
@@ -1833,7 +2440,7 @@ const communities: NewHomeCommunity[] = [
       {
         question: "Who is selling in Oakhill Reserve?",
         answer:
-          "Tri Pointe Homes publishes homes from the high $300s. Toll Brothers publishes the Foxtail Collection from $349,995 and the Longleaf Collection from $449,995.",
+          "Tri Pointe Homes publishes homes from the high $300s. Checked December 10, 2026, Toll Brothers lists the Foxtail Collection from $339,995. Ask Natalie for the current Longleaf price.",
       },
       {
         question: "What school district is Oakhill Reserve in?",
@@ -1866,7 +2473,16 @@ const communities: NewHomeCommunity[] = [
       { name: "Chesmar Homes", detail: "About 1,474 to 4,011 square feet, from the low $300s" },
       { name: "David Weekley Homes", detail: "About 1,639 to 2,795 square feet, from the mid $300s" },
       { name: "Highland Homes", detail: "Collections from the low $400s and the mid $400s, with plans up to about 4,994 square feet" },
-      { name: "Toll Brothers", detail: "Collections from the mid $400s, about 2,210 to 4,634 square feet and about 2,410 to 3,905 square feet" },
+      {
+        name: "Toll Brothers",
+        detail:
+          "Checked December 10, 2026. Cypress, Sycamore, and Aspen collections, from $404,995. Earlier Elyson copy listed collections from the mid $400s, about 2,210 to 4,634 square feet and about 2,410 to 3,905 square feet.",
+      },
+      {
+        name: "Perry Homes",
+        detail:
+          "Checked December 10, 2026. 45-foot homesites from the $440s, 55-foot from the $540s, 65-foot from the $670s, 70-foot from the $730s, and Valencia 65-foot from the $850s.",
+      },
     ],
     amenities: [
       "The homepage describes parks and a new neighborhood where Brookfield and David Weekley models start in the low $300s",
@@ -1879,6 +2495,8 @@ const communities: NewHomeCommunity[] = [
       { label: "Elyson homepage", url: "https://www.elyson.com/" },
       { label: "Elyson builders", url: "https://www.elyson.com/homes/homebuilders/" },
       { label: "Elyson schools", url: "https://www.elyson.com/schools/" },
+      { label: "Toll Brothers at Elyson", url: "https://www.tollbrothers.com/luxury-homes-for-sale/Texas/Toll-Brothers-at-Elyson" },
+      { label: "Perry Homes at Elyson", url: "https://www.perryhomes.com/new-homes/texas/houston/elyson" },
     ],
     faqs: [
       {
@@ -1889,7 +2507,7 @@ const communities: NewHomeCommunity[] = [
       {
         question: "Who is building in Elyson?",
         answer:
-          "The builders page names Beazer Homes, Brookfield Residential, Chesmar Homes, David Weekley Homes, Highland Homes, and Toll Brothers, with starting prices from the low $300s to the mid $400s. The homepage says the community has 9 builders.",
+          "The builders page names Beazer Homes, Brookfield Residential, Chesmar Homes, David Weekley Homes, Highland Homes, and Toll Brothers, with starting prices from the low $300s to the mid $400s. Toll Brothers lists Cypress, Sycamore, and Aspen collections from $404,995 as of December 10, 2026. Perry Homes also publishes 45-foot through 70-foot sections, plus a Valencia 65-foot section. The homepage says the community has 9 builders.",
       },
       {
         question: "Which school district is Elyson in?",
@@ -1915,6 +2533,11 @@ const communities: NewHomeCommunity[] = [
     builders: [
       { name: "Six premier builders", detail: "The current hometown page says six builders and 14 models, with homes from the $400s to the millions. It does not print all six names in the text." },
       { name: "William David Custom Homes", detail: "From $1.75 million and up, listed on the builders page." },
+      {
+        name: "Perry Homes",
+        detail:
+          "Checked December 10, 2026. Perry calls this section Lakes of Cane Island and marks it Coming Soon. 45-foot homesites from the $430s, 55-foot from the $570s, 60-foot from the $600s, and 80-foot from the $820s. Ask Natalie whether any homes are open to tour.",
+      },
     ],
     amenities: [
       "The hometown page lists an on-site Katy ISD elementary, a yoga studio, and an on-site restaurant",
@@ -1927,6 +2550,7 @@ const communities: NewHomeCommunity[] = [
       { label: "Cane Island hometown", url: "https://caneisland.com/hometown" },
       { label: "Cane Island builders", url: "https://caneisland.com/homes/builders" },
       { label: "Cane Island schools", url: "https://caneisland.com/schools" },
+      { label: "Perry Homes at Lakes of Cane Island", url: "https://www.perryhomes.com/new-homes/texas/houston/cane-island" },
     ],
     faqs: [
       {
@@ -1964,6 +2588,16 @@ const communities: NewHomeCommunity[] = [
       { name: "Creekside North", detail: "The FAQ names Anglia Homes and Smith Douglas Homes on 40-foot and 50-foot homesites. The districts page also names Century Communities, David Weekley, Drees, Newmark, Perry, and Sitterle in the Creekside districts." },
       { name: "Audubon Park", detail: "The FAQ names Drees Custom Homes, Empire, Perry Homes, and Ravenna Homes on 60-foot and 70-foot homesites." },
       { name: "Creekside South", detail: "The FAQ names David Weekley Homes, Drees Custom Homes, Newmark Homes, Perry Homes, and Sitterle Homes." },
+      {
+        name: "Perry Homes",
+        detail:
+          "Checked December 10, 2026. Perry Homes lists the Park section at 45-foot homesites from the $390s, 60-foot homesites from the $500s, and 70-foot homesites from the $580s. The district cards above also name Perry in Creekside and Audubon Park.",
+      },
+      {
+        name: "Toll Brothers",
+        detail:
+          "Checked December 10, 2026. 80-foot lots from $719,995. Toll's Audubon community page lists about 3,623 to over 6,145 square feet. The Houston list card shows 4,033 to 5,989 square feet. Ask Natalie which range matches the plan. Sales address 38549 Dancing Pair Way, Magnolia, TX 77354. Magnolia ISD.",
+      },
     ],
     amenities: [
       "Screech Park in Heron Heights, with a play structure, swings, lawns, and trails",
@@ -1977,6 +2611,9 @@ const communities: NewHomeCommunity[] = [
     sources: [
       { label: "Audubon FAQ", url: "https://audubonliving.com/faq/" },
       { label: "Audubon districts", url: "https://audubonliving.com/districts/" },
+      { label: "Toll Brothers at Audubon", url: "https://www.tollbrothers.com/luxury-homes-for-sale/Texas/Toll-Brothers-at-Audubon" },
+      { label: "Perry Homes at Audubon", url: "https://www.perryhomes.com/new-homes/texas/houston/audubon" },
+      { label: "Toll Brothers Year-End Savings", url: "https://www.tollbrothers.com/year-end-savings" },
     ],
     faqs: [
       {
@@ -2257,7 +2894,7 @@ const communities: NewHomeCommunity[] = [
     summary:
       "Cross Creek West is a Johnson Development community in Fulshear planned for more than 3,000 homes on 1,258 acres. The builder page lists homes from the $390s, and the schools page places it in Lamar CISD with Haygood Elementary on site.",
     priceNote:
-      "The builder directory prints Perry Homes 45-foot homesites from the $390s, Newmark 50-foot from the $430s, Westin 45-foot from the $450s, Coventry 50-foot from the $450s, Village Builders 60-foot from the $470s, Perry 55-foot from the $490s, Westin 55-foot from the $560s, Highland 60-foot from the $580s, Ravenna 60-foot from the $600s, Toll Brothers 65-foot from the $600s, and Highland 70-foot from the $700s.",
+      "The builder directory prints Perry Homes 45-foot homesites from the $390s, Newmark 50-foot from the $430s, Westin 45-foot from the $450s, Coventry 50-foot from the $450s, Village Builders 60-foot from the $470s, Perry 55-foot from the $490s, Westin 55-foot from the $560s, Highland 60-foot from the $580s, Ravenna 60-foot from the $600s, Toll Brothers 65-foot from the $600s, and Highland 70-foot from the $700s. Toll Brothers is not on Toll's current Houston list, checked December 10, 2026. Ask Natalie before you treat that Toll line as an active sale.",
     homes:
       "Johnson Development says the 1,258-acre plan is for more than 3,000 homes. The north phase adds 65-, 70-, and 80-foot homesites. The south tract is still selling.",
     builders: [
@@ -2269,7 +2906,11 @@ const communities: NewHomeCommunity[] = [
       { name: "David Weekley Homes", detail: "65-foot model listed at 32015 Monarch Skies Dr. That line does not print a from-price." },
       { name: "Highland Homes", detail: "60-foot from the $580s at 31523 Wild Yukon Court. 70-foot from the $700s at 32003 Monarch Skies Dr." },
       { name: "Ravenna Homes", detail: "60-foot from the $600s at 31511 Wild Yukon Ct. The page says the model is coming soon." },
-      { name: "Toll Brothers", detail: "65-foot from the $600s at 32011 Monarch Skies Dr." },
+      {
+        name: "Toll Brothers",
+        detail:
+          "The community directory still prints a 65-foot line from the $600s at 32011 Monarch Skies Dr. Toll Brothers is not on Toll's current Houston-area community list, checked December 10, 2026. Ask Natalie whether that model is still selling before you plan a Toll tour here.",
+      },
     ],
     amenities: [
       "Resort-style pool, 3-lane lap pool, kids splash park, tennis or pickleball courts, playground, and fitness center at The Waterhole",
@@ -2290,7 +2931,7 @@ const communities: NewHomeCommunity[] = [
       {
         question: "Who builds in Cross Creek West?",
         answer:
-          "The builder directory lists Perry Homes, Newmark Homes, Westin Homes, Coventry Homes, Village Builders, David Weekley Homes, Highland Homes, Ravenna Homes, and Toll Brothers, with published from-prices starting at the $390s.",
+          "The builder directory lists Perry Homes, Newmark Homes, Westin Homes, Coventry Homes, Village Builders, David Weekley Homes, Highland Homes, Ravenna Homes, and a Toll Brothers line. Toll Brothers is not on Toll's current Houston list, checked December 10, 2026. Ask Natalie before you plan a Toll tour.",
       },
       {
         question: "What school district is Cross Creek West in?",
@@ -2361,14 +3002,19 @@ const communities: NewHomeCommunity[] = [
     summary:
       "Sienna is a 10,800-acre Johnson Development community in Missouri City. The facts page says homes start from the $250s. The FAQ says prices typically run from the $300s to more than $1 million. Fort Bend ISD campuses are inside the community.",
     priceNote:
-      "The facts page says homes from the $250s. The FAQ says prices typically range from the $300s to more than $1 million. The builders page prints Beazer from the $290s and a Toll Brothers ladder from the $380s on 45-foot homesites through from the $850s on 90-foot homesites.",
+      "The facts page says homes from the $250s. The FAQ says prices typically range from the $300s to more than $1 million. Checked December 10, 2026, Toll Brothers lists six collections from $383,995. Regency at Sienna, the 55+ section, is listed from $359,995. The builders page also prints Beazer from the $290s and an older Toll ladder from the $380s on 45-foot homesites through from the $850s on 90-foot homesites.",
     homes:
       "The FAQ describes single-family homes, luxury estates, duets, and townhomes. Builder sections on the directory run from about 1,474 square feet in a Chesmar courtyard collection to about 6,092 square feet on Toll Brothers 90-foot homesites.",
     builders: [
       { name: "Beazer Homes", detail: "From the $290s. Signature Collection about 1,610 to 2,572 square feet." },
       { name: "Chesmar Homes", detail: "Courtyard Collection about 1,474 to 2,746 square feet. Chateau Collection about 1,710 to 1,901 square feet. The page also prints from the $330s and from the $400s on the Chesmar block." },
       { name: "David Weekley Homes", detail: "40-foot homesites about 1,592 to 2,502 square feet, with from the $320s printed on that section. 42-foot about 1,544 to 3,073 square feet. 65-foot about 2,564 to 4,537 square feet." },
-      { name: "Toll Brothers", detail: "45-foot from the $380s, 50-foot from the $420s, 60-foot from the $540s, 70-foot from the $640s, 80-foot from the $760s, and 90-foot from the $850s." },
+      {
+        id: "regency-at-sienna",
+        name: "Toll Brothers",
+        detail:
+          "Checked December 10, 2026. Six collections in Sienna, from $383,995. The builder directory also prints a ladder from the $380s on 45-foot homesites through from the $850s on 90-foot homesites. Regency at Sienna is the 55+ section: from $359,995, on 50-foot, 60-foot, and 70-foot lots, at 2231 Radiant Shore. The Year-End Savings headline for Regency at Sienna is up to $60,000 to $100,000 plus 2 years of HOA dues.",
+      },
       { name: "Newmark Homes", detail: "45-foot about 2,134 to 2,650 square feet. 50-foot about 1,926 to 2,989 square feet, with from the $470s printed beside the 50-foot line." },
       { name: "Westin Homes", detail: "45-foot about 2,599 to 2,800 square feet. 60-foot about 3,429 to 3,800 square feet, with from the $630s printed on the Westin block." },
       { name: "Tri Pointe Homes", detail: "45-foot about 2,125 to 2,688 square feet. 60-foot about 3,039 to 4,091 square feet. 80-foot about 3,799 to 5,344 square feet." },
@@ -2483,8 +3129,16 @@ const communities: NewHomeCommunity[] = [
       { name: "David Weekley Homes", detail: "Named on the Pomona FAQ builder list. The site plan price bands do not print a separate Weekley from-price." },
       { name: "Highland Homes", detail: "Named on the FAQ. The site plan pairs Highland with Perry from the $290s to the $360s and with other builders in higher bands." },
       { name: "Lennar", detail: "Named on the Pomona FAQ builder list." },
-      { name: "Toll Brothers", detail: "Named on the FAQ. The site plan shows a gated Toll section from the $410s to the $500s and a Coventry and Toll band from the $490s to the $670s." },
-      { name: "Perry Homes", detail: "Named on the site plan with Highland from the $290s to the $360s and in other bands. The FAQ builder list does not include Perry." },
+      {
+        name: "Toll Brothers",
+        detail:
+          "Toll Brothers says Pomona is sold out, checked December 10, 2026. The older site plan showed a gated Toll section from the $410s to the $500s and a Coventry and Toll band from the $490s to the $670s. Those are not current Toll sales. Ask Natalie before you plan a Toll tour here.",
+      },
+      {
+        name: "Perry Homes",
+        detail:
+          "Perry's Pomona sales-center page returned a 404 on December 10, 2026, and Pomona is not on Perry's active Houston community list. The older site plan named Perry in published price bands. Ask Natalie about current availability rather than assuming Perry is selling here.",
+      },
     ],
     amenities: [
       "The FAQ describes pocket parks, a fitness center, a lake with a Fish Camp and The Dock for electric boats, kayaks, and paddleboards",
@@ -2504,7 +3158,7 @@ const communities: NewHomeCommunity[] = [
       {
         question: "Who builds in Pomona?",
         answer:
-          "The FAQ names Coventry Homes, David Weekley Homes, Highland Homes, Lennar, and Toll Brothers. The site plan also names Perry Homes in published price bands.",
+          "The FAQ names Coventry Homes, David Weekley Homes, Highland Homes, Lennar, and Toll Brothers. Toll Brothers says Pomona is sold out. Perry's Pomona page returned a 404 on December 10, 2026. Ask Natalie about current availability for those two builders. The older site plan is not a current sales list.",
       },
       {
         question: "What is the Pomona contact address?",
@@ -2566,6 +3220,8 @@ const communities: NewHomeCommunity[] = [
     ],
   },
   ...pass2Communities,
+  ...tollPerryCommunities,
+  ...perryOuterCommunities,
 ];
 
 export const newHomeCommunities: NewHomeCommunity[] = communities.map((community) => ({
@@ -2588,11 +3244,43 @@ export function communitiesForCity(citySlug: string) {
 }
 
 /** Content date for sitemap lastmod. Not a build clock. */
-export const newHomesContentDate = "2026-11-08";
+export const newHomesContentDate = "2026-12-10";
+
+/** Outer-Houston Perry and Toll batch, checked December 10, 2026. */
+export const newHomesBatchDate = "2026-12-10";
+
+const newHomesBatchPaths = new Set([
+  "/new-homes",
+  "/new-homes/richmond",
+  "/new-homes/manvel",
+  "/new-homes/league-city",
+  "/new-homes/rosenberg",
+  "/new-homes/webster",
+  "/new-homes/richmond/candela",
+  "/new-homes/richmond/candela-south",
+  "/new-homes/richmond/austin-point",
+  "/new-homes/richmond/the-george",
+  "/new-homes/rosenberg/brookewater",
+  "/new-homes/manvel/valencia",
+  "/new-homes/webster/midline",
+  "/new-homes/league-city/legacy",
+]);
+
+const gardenlightChecked = "2026-12-13";
+
+export function newHomeLastModified(path: string) {
+  if (path === "/new-homes/spring/gardenlight-city-place" || path === "/new-homes/spring") {
+    return gardenlightChecked;
+  }
+  return newHomesBatchPaths.has(path) ? newHomesBatchDate : newHomesContentDate;
+}
 
 export function newHomePaths() {
   return [
     "/new-homes",
+    "/new-homes/builders",
+    "/new-homes/builders/toll-brothers",
+    "/new-homes/builders/perry-homes",
     ...newHomeCities.map((city) => `/new-homes/${city.slug}`),
     ...newHomeCommunities.map((community) => `/new-homes/${community.citySlug}/${community.slug}`),
   ];

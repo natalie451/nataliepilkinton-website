@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { BreadcrumbBar } from "@/components/layout/BreadcrumbBar";
+import { FeaturedLenderCallout } from "@/components/investors/FeaturedLenderCallout";
 import { buildMetadata } from "@/lib/seo/metadata";
 
 export const metadata: Metadata = buildMetadata({
@@ -78,13 +79,19 @@ export default function VendorDirectoryPage() {
             ← Back to Sponsorship
           </Link>
           <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8">
-            <h1 className="text-4xl font-bold tracking-tight sm:text-6xl lg:text-5xl leading-tight flex-1">
-              Investor-Friendly<br />Vendors
+            <h1 className="text-4xl font-bold tracking-tight text-white sm:text-6xl lg:text-5xl leading-tight flex-1">
+              Investor-Friendly Vendors
             </h1>
             <p className="text-lg sm:text-xl text-blue-100 leading-relaxed flex-1">
-              Discover vetted service providers trusted by our community
+              Vetted service providers for Natalie&apos;s investor community. Natalie is a REALTOR, not a lender. You are free to work with whatever lender or vendor you choose. Paid placements are labeled Sponsored.
             </p>
           </div>
+        </div>
+      </section>
+
+      <section className="px-4 pt-10">
+        <div className="mx-auto max-w-6xl">
+          <FeaturedLenderCallout />
         </div>
       </section>
 
@@ -172,15 +179,20 @@ export default function VendorDirectoryPage() {
                   Interested in Becoming a Vendor?
                 </h2>
                 <p className="text-base sm:text-lg text-gray-600 leading-relaxed px-2">
-                  Grow your business by partnering with our investor network and gaining access to active investors
+                  List your business on the vendor directory, on DSCR and investor pages, or at a meetup. Natalie will tell you what is open.
                 </p>
               </div>
               <a
-                href="/vendor-sponsorship"
+                href="/vendor-sponsorship/advertise-to-investors"
                 className="inline-block w-full sm:w-auto px-6 sm:px-8 py-3 sm:py-4 bg-blue hover:bg-blue-hover text-white font-semibold rounded-lg transition-colors shadow-brand-md"
               >
-                Explore Vendor Sponsorship Options →
+                Advertise to investors
               </a>
+              <p className="text-sm text-gray-600 mb-0">
+                <Link href="/vendor-sponsorship" className="underline underline-offset-2">
+                  See published sponsorship packages
+                </Link>
+              </p>
             </div>
           </div>
         </section>
