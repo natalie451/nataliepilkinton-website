@@ -20,7 +20,7 @@ const copy: Record<
   },
   seller: {
     title: "What's my home worth?",
-    description: "Natalie will follow up with a free market analysis.",
+    description: "Natalie prepares a custom home value from recent HAR comps. It is not an automated estimate.",
     label: "Get your home value",
     href: "/sellers/home-value",
   },

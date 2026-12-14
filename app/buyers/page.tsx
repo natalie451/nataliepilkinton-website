@@ -10,6 +10,7 @@ import Link from "next/link";
 import { Card, CardCategory, CardTitle, CardDescription } from "@/components/ui/Card";
 import { buildMetadata } from "@/lib/seo/metadata";
 import { BuyerSeminarCallout } from "@/components/content/BuyerSeminarCallout";
+import { SqueezePageLink } from "@/components/squeeze/SqueezePageLink";
 import { buyerJourney, buyerFaq, buyerModules } from "@/lib/content/buyers";
 
 export const metadata: Metadata = buildMetadata({
@@ -58,6 +59,12 @@ export default function BuyersPage() {
       subheading="Financing, offers, and closing for buyers in Spring and Greater Houston, especially north of I-10 up to Huntsville."
       audience="buyer"
     >
+      <SqueezePageLink
+        title="Want a custom home list?"
+        text="Move-in ready homes, current builder incentives, and upcoming listings matched to your budget and area."
+        href="/buyers/free-home-list"
+        label="Get your free home list"
+      />
       <Section>
         <Container>
           <h2>Start Here</h2>

@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import { BRIAN_SQUEEZE_RESOURCE, forwardBrianSqueeze, readBrianSqueeze } from "@/lib/leads/brianSqueeze";
-import { captureLead } from "@/lib/leads/capture";
+import { captureLead, sanitizeLeadDetails } from "@/lib/leads/capture";
 
 export const maxDuration = 30;
 
@@ -13,6 +13,7 @@ type LeadMagnetPayload = {
   honeypot?: unknown;
   note?: unknown;
   address?: unknown;
+  details?: unknown;
   firstName?: unknown;
   lastName?: unknown;
   goal?: unknown;
@@ -73,6 +74,7 @@ export async function POST(request: Request) {
     honeypot: typeof body.honeypot === "string" ? body.honeypot : "",
     note: typeof body.note === "string" ? body.note : undefined,
     address: typeof body.address === "string" ? body.address : undefined,
+    details: sanitizeLeadDetails(body.details),
   });
 
   if (!result.ok) {
