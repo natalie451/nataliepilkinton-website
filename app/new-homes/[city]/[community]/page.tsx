@@ -200,6 +200,19 @@ export default async function NewHomeCommunityPage({ params }: { params: Promise
       <Section>
         <Container className="max-w-[52rem]">
           <p className="text-gray-dark">{community.summary}</p>
+          {community.pressMention ? (
+            <p className="text-gray-dark">
+              <a
+                href={community.pressMention.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-semibold text-blue"
+              >
+                {community.pressMention.label}
+              </a>
+              {community.pressMention.text}
+            </p>
+          ) : null}
           {community.callouts?.map((callout) => (
             <p key={callout.href} className="text-gray-dark">
               <Link href={callout.href} className="font-semibold text-blue">
@@ -293,7 +306,10 @@ export default async function NewHomeCommunityPage({ params }: { params: Promise
             </div>
             <div className="bg-cream text-navy rounded-xs p-lg [&_h3]:text-navy [&_p]:text-navy">
               <h3 className="mt-0 text-navy">Ask Natalie to schedule the tour</h3>
-              <TourCommunityForm communityName={community.name} resource={`new-homes-${community.slug}`} />
+              <TourCommunityForm
+                communityName={community.name}
+                resource={community.tourResource ?? `new-homes-${community.slug}`}
+              />
             </div>
           </div>
         </Container>
