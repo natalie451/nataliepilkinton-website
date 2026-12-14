@@ -83,12 +83,12 @@ export const dec10PromoAdditions: Record<string, BuilderPromo[]> = {
     ),
     kresstonPromo(
       "Chesmar Homes",
-      "Up to $1,500 off upgrades and options, plus an Imagine Happier Bonus. The page does not print a dollar amount for that bonus.",
+      "Chesmar Loves Everyday Heroes. The Kresston incentives page says Teachers and Educational receive up to $1,500 off upgrades and options. A separate card offers an Imagine Happier Bonus to personalize with fixtures, finishes, and other features. The page does not print a dollar amount for that bonus.",
     ),
     kresstonPromo(
       "Westin Homes",
-      "Up to $75,000 on select inventory, close by December 31, 2026.",
-      "Close by December 31, 2026",
+      "Westin Wonderland. Up to $75,000 in incentives on select inventory homes. Must close by 12/31/26.",
+      "12/31/26",
     ),
   ],
   wildtree: [
