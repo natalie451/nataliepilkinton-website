@@ -1,16 +1,18 @@
 import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
-import { canonicalPathname } from "@/lib/seo/redirects";
+import { redirectDecision } from "@/lib/seo/redirects";
 
 const APEX_HOSTS = new Set(["nataliepilkinton.com", "nataliepilkinton.com:80", "nataliepilkinton.com:443"]);
 
 /**
  * Sends apex-host and trailing-slash requests to the www URL in one hop,
- * including legacy podcast transcript paths, so those requests do not chain.
+ * including legacy podcast transcript paths and the Woodlands Hills move
+ * from /new-homes/willis/the-woodlands-hills, so those requests do not chain.
  */
 export function proxy(request: NextRequest) {
   const host = (request.headers.get("host") ?? "").toLowerCase();
-  const nextPath = canonicalPathname(request.nextUrl.pathname);
+  const decision = redirectDecision(request.nextUrl.pathname);
+  const nextPath = decision?.path ?? request.nextUrl.pathname;
   const apex = APEX_HOSTS.has(host);
   const pathChanged = nextPath !== request.nextUrl.pathname;
 
@@ -21,7 +23,7 @@ export function proxy(request: NextRequest) {
   const hostname = apex ? "www.nataliepilkinton.com" : host;
   const location = `${protocol}//${hostname}${nextPath}${request.nextUrl.search}`;
   return new NextResponse(null, {
-    status: 308,
+    status: decision?.status ?? 308,
     headers: {
       Location: location,
       Refresh: `0;url=${location}`,

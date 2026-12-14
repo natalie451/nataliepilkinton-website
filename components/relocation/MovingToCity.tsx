@@ -89,12 +89,23 @@ export function MovingToCity({ city }: { city: RelocationCity }) {
                   All new homes
                 </Button>
               </div>
+              {city.communityLinks && city.communityLinks.length > 0 ? (
+                <ul className="text-gray-dark">
+                  {city.communityLinks.map((link) => (
+                    <li key={link.href}>
+                      <Link href={link.href} className="font-semibold text-blue underline underline-offset-2">
+                        {link.label}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              ) : null}
             </>
           ) : (
             <>
               <p className="text-gray-dark">
                 This site does not have a new-construction page named The Woodlands. Nearby pages cover Spring and
-                Conroe. The Woodlands Hills is a Howard Hughes community in Conroe and Willis. It is not The Woodlands.
+                Conroe. The Woodlands Hills is a Howard Hughes community in Conroe. It is not The Woodlands.
               </p>
               <ul className="text-gray-dark">
                 <li>
@@ -108,8 +119,8 @@ export function MovingToCity({ city }: { city: RelocationCity }) {
                   </Link>
                 </li>
                 <li>
-                  <Link href="/new-homes/willis" className="font-semibold text-blue underline underline-offset-2">
-                    The Woodlands Hills, filed under Willis
+                  <Link href="/new-homes/conroe/the-woodlands-hills" className="font-semibold text-blue underline underline-offset-2">
+                    The Woodlands Hills, a Conroe community
                   </Link>
                 </li>
                 <li>

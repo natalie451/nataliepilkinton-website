@@ -53,15 +53,36 @@ export const transcriptFallbacks = [
   "ep59-best-childhood",
 ];
 
+/** Moves that must answer 301, including when folded with the apex host or a trailing slash. */
+const moved301 = new Map<string, string>([
+  ["/new-homes/willis/the-woodlands-hills", "/new-homes/conroe/the-woodlands-hills"],
+]);
+
 const pathRedirects = new Map<string, string>([
   ["/realtors/agent-resources", "/realtors/agent-attraction"],
+  ...moved301,
   ...transcriptRedirects.map((item) => [`/podcast/transcripts/${item.source}`, `/podcast/${item.destination}`] as const),
   ...transcriptFallbacks.map((slug) => [`/podcast/transcripts/${slug}`, "/podcast"] as const),
 ]);
 
+function stripTrailingSlash(pathname: string): string {
+  const isFile = /\.[a-z0-9]+$/i.test(pathname);
+  return pathname.length > 1 && pathname.endsWith("/") && !isFile ? pathname.replace(/\/+$/, "") : pathname;
+}
+
 /** One path rewrite: drop a trailing slash, then apply a legacy redirect. */
 export function canonicalPathname(pathname: string): string {
-  const isFile = /\.[a-z0-9]+$/i.test(pathname);
-  const stripped = pathname.length > 1 && pathname.endsWith("/") && !isFile ? pathname.replace(/\/+$/, "") : pathname;
+  const stripped = stripTrailingSlash(pathname);
   return pathRedirects.get(stripped) ?? stripped;
+}
+
+/** 301 for a permanent move. 308 for a slash or other legacy path. Null when the path is already canonical. */
+export function redirectDecision(pathname: string): { path: string; status: 301 | 308 } | null {
+  const stripped = stripTrailingSlash(pathname);
+  const destination = pathRedirects.get(stripped);
+  if (destination) {
+    return { path: destination, status: moved301.has(stripped) ? 301 : 308 };
+  }
+  if (stripped !== pathname) return { path: stripped, status: 308 };
+  return null;
 }

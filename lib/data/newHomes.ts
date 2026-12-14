@@ -31,6 +31,8 @@ export type NewHomeCity = {
   /** Short line under the city name. */
   headline: string;
   summary: string;
+  /** Shown when this city has no community cards of its own. */
+  emptyCommunityLink?: { href: string; label: string };
   /** Used when the generated city description would land under 150 characters. */
   metaDescription?: string;
 };
@@ -91,7 +93,7 @@ export const newHomeCities: NewHomeCity[] = [
     metaDescription:
       "New construction in Conroe, TX. SH 242, I-45, and the north side of The Woodlands. Tour with Natalie Pilkinton before you register at a builder model.",
     summary:
-      "Conroe's largest new-home searches cluster along SH 242 and I-45. This page covers ARTAVIA, Evergreen, Grand Central Park, Harper's Preserve, and Stewart's Ranch, plus Cielo, Madeley Creek Preserve, Hills of Westlake, Silverthorne, Stonebrooke, and Pine Rock South. It also links to The Woodlands Hills, which sits in both Conroe and Willis.",
+      "Conroe's largest new-home searches cluster along SH 242 and I-45. This page covers ARTAVIA, Evergreen, Grand Central Park, Harper's Preserve, Stewart's Ranch, Cielo, Madeley Creek Preserve, Hills of Westlake, Silverthorne, Stonebrooke, Pine Rock South, and The Woodlands Hills.",
   },
   {
     slug: "montgomery",
@@ -105,7 +107,7 @@ export const newHomeCities: NewHomeCity[] = [
     name: "Willis",
     headline: "I-45 north of Conroe, along FM 830",
     summary:
-      "Willis is the north end of this new-home corridor. The Woodlands Hills, a Howard Hughes community, has neighborhoods in both Willis and Conroe and is zoned to Willis ISD. Regency at Chambers Creek is a Toll Brothers 55+ community in Willis.",
+      "Willis is the north end of this new-home corridor, along I-45 and FM 830. Regency at Chambers Creek is a Toll Brothers 55+ community in Willis. The Woodlands Hills is filed under Conroe, and it is zoned to Willis ISD.",
   },
   {
     slug: "spring",
@@ -1334,15 +1336,14 @@ const communities: NewHomeCommunity[] = [
   },
   {
     slug: "the-woodlands-hills",
-    citySlug: "willis",
-    alsoListedOn: ["conroe"],
+    citySlug: "conroe",
     name: "The Woodlands Hills",
     developer: "Howard Hughes",
     address: "Model park on Adoration Woods Court, Willis, TX 77318",
     location:
       "The community is about 2,000 acres on FM 830, west of I-45, with land running north toward FM 1097 and south toward League Line Road. Neighborhoods north of FM 830 use Willis addresses. Neighborhoods south of FM 830 use Conroe addresses. It is about 13 miles north of The Woodlands.",
     summary:
-      "The Woodlands Hills is a Howard Hughes community in Willis and Conroe, and a sister community to The Woodlands and Bridgeland. The community site lists nine builders and a 17-acre Founders Park. This page lives under Willis because the model park and the published school zone are Willis addresses. Conroe sections are the neighborhoods south of FM 830.",
+      "The Woodlands Hills is a Howard Hughes community in Conroe, and a sister community to The Woodlands and Bridgeland. The community site lists nine builders and a 17-acre Founders Park. This page is filed under Conroe. The model park and the published school zone use Willis addresses. Neighborhoods south of FM 830 use Conroe addresses.",
     priceNote:
       "The builder directory does not publish one community-wide starting price. It does publish size ranges for some collections, including Chesmar's Chateau Collection at about 1,628 to 1,901 square feet, J. Patrick Homes at about 2,802 to 4,600 square feet, and Ravenna Homes at about 2,688 to 3,799 square feet.",
     homes:
@@ -1383,7 +1384,7 @@ const communities: NewHomeCommunity[] = [
       {
         question: "Is The Woodlands Hills in Willis or Conroe?",
         answer:
-          "Both. Howard Hughes says the community is in Conroe and Willis. The resource guide says neighborhoods north of FM 830 are Willis and neighborhoods south of FM 830 are Conroe. The model park addresses on the builder page are mostly Willis, TX 77318.",
+          "Conroe. This page files The Woodlands Hills under Conroe. The resource guide says neighborhoods north of FM 830 use Willis addresses and neighborhoods south of FM 830 use Conroe addresses. The model park addresses on the builder page are mostly Willis, TX 77318.",
       },
       {
         question: "What schools does The Woodlands Hills name?",
