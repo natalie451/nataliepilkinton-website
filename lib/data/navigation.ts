@@ -29,6 +29,7 @@ export const primaryNav: NavItem[] = [
     href: "/buyers",
     children: [
       { label: "Search Homes", href: "/listings" },
+      { label: "Free Home List", href: "/buyers/free-home-list" },
       { label: "First-Time Buyers", href: "/buyers/first-time-buyers" },
       { label: "Financing", href: "/buyers/financing" },
       { label: "Credit", href: "/buyers/credit" },
@@ -41,7 +42,7 @@ export const primaryNav: NavItem[] = [
     label: "Sell",
     href: "/sellers",
     children: [
-      { label: "Home Value", href: "/sellers/home-value" },
+      { label: "Free Home Value", href: "/sellers/home-value" },
       { label: "Selling Process", href: "/sellers/process" },
       { label: "Marketing", href: "/sellers/marketing" },
       { label: "Pricing", href: "/sellers/pricing" },
