@@ -4,7 +4,7 @@ import { dec10LastChecked, dec10PromoAdditions } from "@/lib/data/builderPromoti
  * Current builder promotions, keyed by community slug.
  * Update this file weekly. Pages read it and do not hard-code offers.
  * Only include language printed on that community's or builder's official page.
- * Last checked: December 7, 2026.
+ * Last checked: December 14, 2026.
  * Toll Brothers and Perry Homes additions: December 10, 2026.
  */
 
@@ -18,7 +18,7 @@ export type BuilderPromo = {
   sourceUrl: string;
 };
 
-export const promoLastChecked = "December 7, 2026";
+export const promoLastChecked = "December 14, 2026";
 
 /** Communities checked on a later date than promoLastChecked. */
 const promoLastCheckedByCommunity: Record<string, string> = {
@@ -37,8 +37,12 @@ const promoLastCheckedByCommunity: Record<string, string> = {
   valencia: "December 10, 2026",
   midline: "December 10, 2026",
   legacy: "December 10, 2026",
-  "gardenlight-city-place": "December 13, 2026",
   ...dec10LastChecked,
+  "gardenlight-city-place": "December 14, 2026",
+  stonebrooke: "December 14, 2026",
+  kresston: "December 14, 2026",
+  "the-george": "December 14, 2026",
+  "enclave-at-newport": "December 14, 2026",
 };
 
 /** Perry Year End Sales Event terms checked December 10, 2026. Same banner on these communities. */
@@ -743,15 +747,7 @@ export const builderPromotions: Record<string, BuilderPromo[]> = {
   "enclave-at-newport": [
     {
       builder: "Davidson Homes",
-      text: "Gift Yourself 6% Flex Cash This Season. Get 6% flex cash to use your way. The Enclave at Newport page dates this card December 2, 2026 to December 31, 2026 and labels it Multiple Communities.",
-      expires: "December 31, 2026",
-      sourceLabel: "Davidson Homes, Enclave at Newport",
-      sourceUrl: "https://www.davidsonhomes.com/states/texas/houston-market-area/crosby/enclave-at-newport/",
-    },
-    {
-      builder: "Davidson Homes",
-      text: "Unwrap a 3.99% rate (4.342% APR) plus $10,000 flex cash on select homes. The Enclave at Newport page dates this card December 2, 2026 to December 31, 2026, says the offer ends 12/31/26, and labels it Multiple Communities.",
-      expires: "12/31/26",
+      text: "Merry and Made For You. New special rates as low as 3.99% (4.342% APR) on select quick move-in homes. The Enclave at Newport page says terms and conditions apply and does not print an end date or a dollar amount.",
       sourceLabel: "Davidson Homes, Enclave at Newport",
       sourceUrl: "https://www.davidsonhomes.com/states/texas/houston-market-area/crosby/enclave-at-newport/",
     },
@@ -889,6 +885,12 @@ export const builderPromotions: Record<string, BuilderPromo[]> = {
     {
       builder: "David Weekley Homes",
       text: "David Weekley Homes 50-foot: a starting payment rate as low as 2.99% for the first year. The George builder incentives page lists this offer. A rate offer can require that builder's lender. Confirm terms with the builder. Natalie is a REALTOR, not a lender, and works with whatever lender the buyer chooses.",
+      sourceLabel: "The George builder incentives",
+      sourceUrl: "https://lifeatthegeorge.com/builder-incentives",
+    },
+    {
+      builder: "Westin Homes",
+      text: "Westin Homes 50-foot: up to $75,000 in incentives on select inventory homes at The George. The incentives page does not print an end date.",
       sourceLabel: "The George builder incentives",
       sourceUrl: "https://lifeatthegeorge.com/builder-incentives",
     },
