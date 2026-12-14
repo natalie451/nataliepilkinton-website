@@ -14,6 +14,8 @@ export type GuideSection = {
   /** Numbered steps (rendered as an ordered list). */
   steps?: { title: string; body: string }[];
   table?: { caption?: string; headers: string[]; rows: string[][]; note?: string };
+  /** Interactive or shared block rendered after the section copy. */
+  widget?: "vendor-directory" | "dscr-example" | "dscr-calculator" | "vendor-sponsor" | "vendor-sponsor-cta";
 };
 
 export type GuideFaq = { question: string; answer: string };

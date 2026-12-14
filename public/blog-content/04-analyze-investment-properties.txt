@@ -22,6 +22,8 @@ DSCR = Net Operating Income / Annual Debt Service
 
 Lenders care about this number. It shows whether rental income covers your mortgage payments. Most lenders want to see a DSCR of at least 1.25. A DSCR of 1.5 is excellent.
 
+For a Texas rental, the payment lenders use is usually monthly PITIA, not just the mortgage. See the [DSCR loan Texas guide](/investors/dscr-loans-texas) and the [DSCR calculator](/investors/dscr-calculator). Natalie is a REALTOR, not a lender.
+
 PRICE-TO-RENT RATIO
 Price-to-Rent = Property Price / Annual Rental Income
 

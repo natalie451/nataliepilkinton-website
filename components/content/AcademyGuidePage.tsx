@@ -11,7 +11,7 @@ import { EndCta, type EndCtaAudience } from "@/components/cta/EndCta";
 import { ContactActions } from "@/components/cta/ContactActions";
 import { siteConfig } from "@/lib/data/navigation";
 import { articleSchema, faqSchema, jsonLdScriptProps } from "@/lib/seo/schema";
-import type { AcademyGuide } from "@/lib/content/academy/types";
+import type { AcademyGuide, GuideSection } from "@/lib/content/academy/types";
 import { MeetupCallout } from "@/components/content/MeetupCallout";
 import { BuyerSeminarCallout } from "@/components/content/BuyerSeminarCallout";
 
@@ -65,7 +65,17 @@ function formatDate(iso: string) {
  * Answer-first Academy guide: short answer, sections, Natalie's take,
  * visible FAQs (with FAQPage schema), sources and related reading.
  */
-export function AcademyGuidePage({ guide }: { guide: AcademyGuide }) {
+export function AcademyGuidePage({
+  guide,
+  widgets,
+  beforeContent,
+  afterContent,
+}: {
+  guide: AcademyGuide;
+  widgets?: Partial<Record<NonNullable<GuideSection["widget"]>, ReactNode>>;
+  beforeContent?: ReactNode;
+  afterContent?: ReactNode;
+}) {
   const updated = guide.dateModified ?? guide.datePublished;
 
   return (
@@ -124,6 +134,8 @@ export function AcademyGuidePage({ guide }: { guide: AcademyGuide }) {
             ))}
           </div>
 
+          {beforeContent}
+
           {guide.sponsor && (
             <aside id="jet-lending" className="mb-2xl rounded-xs border border-blue/30 bg-cream p-lg shadow-brand-sm">
               <div className="flex flex-wrap items-center gap-sm mb-md">
@@ -161,12 +173,13 @@ export function AcademyGuidePage({ guide }: { guide: AcademyGuide }) {
 
           {guide.sections.map((section) => (
             <section key={section.heading} className="mb-2xl">
-              <h2>{section.heading}</h2>
+              {section.widget !== "vendor-sponsor" && section.widget !== "vendor-sponsor-cta" && <h2>{section.heading}</h2>}
               {section.paragraphs?.map((paragraph, i) => (
                 <p key={i}>
                   <Rich text={paragraph} />
                 </p>
               ))}
+              {section.widget && widgets?.[section.widget]}
               {section.steps && (
                 <ol className="space-y-md pl-xl">
                   {section.steps.map((step) => (
@@ -302,6 +315,8 @@ export function AcademyGuidePage({ guide }: { guide: AcademyGuide }) {
               ))}
             </ul>
           </section>
+
+          {afterContent}
 
           {(guide.disclaimer || guide.sources) && (
             <footer className="text-sm text-gray-dark border-t border-gray-light pt-lg">

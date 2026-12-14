@@ -280,7 +280,7 @@ export const relocationCities: RelocationCity[] = [
     newHomesPath: "/new-homes/spring",
     overview: [
       "Spring is Natalie's home base. Her mailing address is 6046 FM 2920, Ste 326, Spring, TX 77379, and she is a REALTOR with HomeRock Realty.",
-      "The new-home pages for Spring cover Harmony, at Rayford Road and Riley Fuzzel Road, and Woodson's Reserve, on the Grand Parkway in southern Montgomery County.",
+      "The new-home pages for Spring cover Harmony, at Rayford Road and Riley Fuzzel Road, and Woodson's Reserve, on the Grand Parkway in southern Montgomery County. They also cover Gardenlight City Place, Brookfield Residential's district at City Place, formerly Springwoods Village, where the published pages say homes are coming in 2028.",
     ],
     commute: [
       "Those community pages name I-45, the Grand Parkway, Rayford Road, Riley Fuzzel Road, the Hardy Toll Road, and US 59. Harmony's page places it near the ExxonMobil campus. Woodson's Reserve's page describes access toward the ExxonMobil campus, The Woodlands, I-45, the Hardy Toll Road, and US 59.",
@@ -292,7 +292,7 @@ export const relocationCities: RelocationCity[] = [
     ],
     districts: ["Conroe ISD"],
     schools: [
-      "Harmony and Woodson's Reserve name Conroe ISD on this site. Campus lists from older announcements are not a current zone map. A Spring address can sit in a different district.",
+      "Harmony and Woodson's Reserve name Conroe ISD on this site. Campus lists from older announcements are not a current zone map. A Spring address can sit in a different district. The Gardenlight City Place page does not name a school district. Ask Natalie.",
       "Ask Natalie to confirm the district and campus for the address. This page does not rate schools.",
     ],
   },

@@ -47,9 +47,14 @@ const staticPaths = [
   "/investors/brrrr",
   "/investors/private-lending",
   "/investors/dscr-loans-texas",
+  "/investors/dscr-calculator",
+  "/investors/dscr-lenders-texas",
   "/investors/case-studies",
   "/investors/vendors",
+  "/lenders/brian-lupton",
+  "/lenders/brian-lupton/get-started",
   "/vendor-sponsorship",
+  "/vendor-sponsorship/advertise-to-investors",
 
   "/join-my-team",
   "/referral-agent",
@@ -91,6 +96,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // on every URL tells search engines nothing and gets ignored.
   const staticContentDates: Record<string, string> = {
     "/join-my-team": joinTeamContentDate,
+    "/investors/dscr-loans-texas": "2026-12-12",
+    "/investors/dscr-calculator": "2026-12-12",
+    "/investors/dscr-lenders-texas": "2026-12-12",
+    "/vendor-sponsorship/advertise-to-investors": "2026-12-11",
+    "/lenders/brian-lupton": "2026-12-12",
+    "/lenders/brian-lupton/get-started": "2026-12-12",
   };
 
   const entries: Entry[] = [

@@ -63,7 +63,11 @@ export default function BuyersPage() {
           <h2>Start Here</h2>
           <p className="max-w-[48rem] text-gray-dark mb-xl">
             Step-by-step guides for buying a home in Spring, TX and Greater Houston, built from Natalie&rsquo;s
-            Home Buyer Masterclass with lender Brian Lupton.
+            Home Buyer Masterclass with lender Brian Lupton.{" "}
+            <Link href="/lenders/brian-lupton" className="font-semibold underline underline-offset-2">
+              Talk to Brian Lupton, HomeRock Mortgage
+            </Link>
+            . Natalie is a REALTOR, not a lender, and you can choose any lender.
           </p>
           <div className="grid grid-cols-3 max-md:grid-cols-1 gap-lg">
             {guides.map((guide) => (
