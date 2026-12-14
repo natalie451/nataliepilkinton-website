@@ -21,6 +21,10 @@ type CaptureInput = {
   note?: string;
   address?: string;
   details?: Record<string, string>;
+  tags?: string[];
+  source?: string;
+  /** Which configured deliveries to use. Defaults to both. */
+  channels?: { ghl?: boolean; webhook?: boolean };
 };
 
 type CaptureResult = { ok: true } | { ok: false; status: number; message: string };
@@ -66,9 +70,9 @@ export async function captureLead(input: CaptureInput): Promise<CaptureResult> {
   }
 
   const kind = classifyLead({ resource, interest });
-  const webhookUrl = process.env.LEAD_CAPTURE_WEBHOOK_URL?.trim();
+  const webhookUrl = input.channels?.webhook === false ? undefined : process.env.LEAD_CAPTURE_WEBHOOK_URL?.trim();
   const boldtrailUrl = process.env.BOLDTRAIL_WEBHOOK_URL?.trim();
-  const sendGhl = ghlConfigured();
+  const sendGhl = input.channels?.ghl !== false && ghlConfigured();
 
   if (!sendGhl && !webhookUrl && !boldtrailUrl) {
     console.error(
@@ -80,7 +84,17 @@ export async function captureLead(input: CaptureInput): Promise<CaptureResult> {
   const deliveries: Promise<boolean>[] = [];
   if (sendGhl) {
     deliveries.push(
-      syncLeadToGhl({ name, email, phone, resource, kind, note, address }).catch((error: unknown) => {
+      syncLeadToGhl({
+        name,
+        email,
+        phone,
+        resource,
+        kind,
+        note,
+        address,
+        tags: input.tags,
+        source: input.source,
+      }).catch((error: unknown) => {
         console.error("GoHighLevel lead sync failed.", error instanceof Error ? error.message : "unknown error");
         return false;
       }),
@@ -115,9 +129,9 @@ export async function captureLead(input: CaptureInput): Promise<CaptureResult> {
           name,
           email,
           phone: phone ? toE164(phone) : "",
-          source: crmSource(resource),
+          source: input.source ?? crmSource(resource),
           hashtag: hashtag ?? "",
-          tags: leadTags(kind, resource),
+          tags: [...new Set([...leadTags(kind, resource), ...(input.tags ?? [])])].map((tag) => tag.slice(0, 50)),
           details: {
             resource,
             interest: kind,

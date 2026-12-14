@@ -14,6 +14,18 @@ export const homeRockMortgage = {
   license: "NMLS #2035744 · Company NMLS #1691956",
 };
 
+/** Verified on homerockmortgage.com/loan-officer on Dec 12, 2026. */
+export const brianLupton = {
+  name: "Brian Lupton",
+  company: "HomeRock Mortgage",
+  nmls: "2035744",
+  companyNmls: "1691956",
+  pageUrl: "https://www.homerockmortgage.com/loan-officer/brian-lupton",
+  applyUrl: "https://www.homerockmortgage.com/loan-officer/brian-lupton/apply-now",
+  cellDisplay: "281-467-3922",
+  cellHref: "tel:+12814673922",
+};
+
 /** Same lender, described for home buyers. */
 export const homeRockMortgageForBuyers = {
   ...homeRockMortgage,

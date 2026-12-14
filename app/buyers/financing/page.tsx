@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { AcademyGuidePage } from "@/components/content/AcademyGuidePage";
+import { FeaturedLenderCallout } from "@/components/investors/FeaturedLenderCallout";
 import { financingGuide } from "@/lib/content/academy/buyers";
 import { buildMetadata } from "@/lib/seo/metadata";
 
@@ -11,5 +12,14 @@ export const metadata: Metadata = buildMetadata({
 });
 
 export default function FinancingPage() {
-  return <AcademyGuidePage guide={financingGuide} />;
+  return (
+    <AcademyGuidePage
+      guide={financingGuide}
+      beforeContent={
+        <div className="mb-2xl">
+          <FeaturedLenderCallout />
+        </div>
+      }
+    />
+  );
 }
