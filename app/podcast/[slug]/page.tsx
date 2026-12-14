@@ -36,7 +36,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   const label = episodeLabel(episode.episodeNumber);
   return buildMetadata({
     title: label ? `${label}: ${episode.title}` : episode.title,
-    description: episode.summary,
+    description: episode.metaDescription ?? episode.summary,
     path: `/podcast/${episode.slug}`,
     image: episode.youtubeId ? `https://i.ytimg.com/vi/${episode.youtubeId}/hqdefault.jpg` : undefined,
     imageAlt: `${episode.title}, Sugar Spice and Spirits`,
