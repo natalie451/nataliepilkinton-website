@@ -466,8 +466,15 @@ export const moreBuilderPages: BuilderPageData[] = [
       "J. Patrick Homes says buyers personalize the home. Ask Natalie which lot width is still for sale in each community.",
       "No current Houston incentive was printed on jpatrickhomes.com when the homepage was checked Dec 15, 2026."
     ],
-    "promoHeading": "Current incentives",
-    "promos": [],
+    "promoHeading": "Free pool on select move-in ready homes",
+    "promos": [
+      {
+        "title": "Up to $50,000 toward a pool",
+        "text": "J. Patrick Homes' pool page links a flyer that says the builder will reduce the purchase price by the cost of the pool, up to $50,000, on select homes, with financing through CMG Home Loans. Eligible homes must sell and close by December 31, 2026. Natalie is a REALTOR, not a lender.",
+        "sourceLabel": "J. Patrick Homes pool offer",
+        "sourceUrl": "https://www.jpatrickhomes.com/free-pool-on-select-move-in-ready-homes/"
+      }
+    ],
     "disclosure": "Natalie is a REALTOR, not a lender, and she works with whatever lender the buyer chooses.",
     "faqs": [
       {
@@ -476,7 +483,7 @@ export const moreBuilderPages: BuilderPageData[] = [
       },
       {
         "question": "What incentive can I get on a J. Patrick Homes home?",
-        "answer": "Ask Natalie about current incentives. No current offer was found on the builder's site when this page was checked on Dec 15, 2026."
+        "answer": "The incentive section quotes only what the builder site printed on Dec 15, 2026. It can change. Natalie is a REALTOR, not a lender."
       },
       {
         "question": "Does Natalie charge buyers at J. Patrick Homes?",
@@ -503,9 +510,44 @@ export const moreBuilderPages: BuilderPageData[] = [
     "priceMode": "verified",
     "prices": {
       "the-george": {
-        "text": "J. Patrick Homes' homepage, checked Dec 15, 2026, spotlights new designs at The George from the $590s, about 2,600 to 4,300 square feet.",
-        "sourceLabel": "J. Patrick Homes",
-        "sourceUrl": "https://www.jpatrickhomes.com/"
+        "text": "J. Patrick's Where We Build page, checked Dec 15, 2026, shows The George 60-foot lots from the $590s.",
+        "sourceLabel": "J. Patrick Homes where we build",
+        "sourceUrl": "https://www.jpatrickhomes.com/where-we-build/"
+      },
+      "kresston": {
+        "text": "J. Patrick's Where We Build page, checked Dec 15, 2026, shows Kresston 80-foot lots from the $790s.",
+        "sourceLabel": "J. Patrick Homes where we build",
+        "sourceUrl": "https://www.jpatrickhomes.com/where-we-build/"
+      },
+      "artavia": {
+        "text": "J. Patrick's Where We Build page, checked Dec 15, 2026, shows ARTAVIA 70-foot lots from the $620s and ARTAVIA Nuvo Vista from the $490s.",
+        "sourceLabel": "J. Patrick Homes where we build",
+        "sourceUrl": "https://www.jpatrickhomes.com/where-we-build/"
+      },
+      "briarley": {
+        "text": "J. Patrick's Where We Build page, checked Dec 15, 2026, shows Briarley from the $680s.",
+        "sourceLabel": "J. Patrick Homes where we build",
+        "sourceUrl": "https://www.jpatrickhomes.com/where-we-build/"
+      },
+      "the-woodlands-hills": {
+        "text": "J. Patrick's Where We Build page, checked Dec 15, 2026, shows The Woodlands Hills from the $610s.",
+        "sourceLabel": "J. Patrick Homes where we build",
+        "sourceUrl": "https://www.jpatrickhomes.com/where-we-build/"
+      },
+      "colton": {
+        "text": "J. Patrick's Where We Build page, checked Dec 15, 2026, shows Colton from the $630s.",
+        "sourceLabel": "J. Patrick Homes where we build",
+        "sourceUrl": "https://www.jpatrickhomes.com/where-we-build/"
+      },
+      "sienna": {
+        "text": "J. Patrick's Where We Build page, checked Dec 15, 2026, shows Sienna 70-foot lots from the $690s and 90-foot lots from the $920s.",
+        "sourceLabel": "J. Patrick Homes where we build",
+        "sourceUrl": "https://www.jpatrickhomes.com/where-we-build/"
+      },
+      "jordan-ranch": {
+        "text": "J. Patrick's Where We Build page, checked Dec 15, 2026, shows Jordan Ranch 70-foot lots from the $900s.",
+        "sourceLabel": "J. Patrick Homes where we build",
+        "sourceUrl": "https://www.jpatrickhomes.com/where-we-build/"
       }
     },
     "heroSrc": "/new-homes/colton/builders/jpatrick-elevation.webp",
@@ -528,8 +570,15 @@ export const moreBuilderPages: BuilderPageData[] = [
     "styles": [
       "Ask Natalie which collections and homesite widths are still for sale in each community below."
     ],
-    "promoHeading": "Current incentives",
-    "promos": [],
+    "promoHeading": "Hometown Heroes",
+    "promos": [
+      {
+        "title": "$5,000 for military, first responders, and educators",
+        "text": "Newmark's Hometown Heroes page says military, first responders, and educators can get $5,000 toward a new home in 2026. It does not print an APR or a lender. Community pages also print flex spending, including up to $65,000 at Kresston and up to $100,000 at Fedrick Harris in COLTON. A 5.49% line had no APR in the page retrieved, so it is not repeated. Fedrick Harris Estate Homes is listed on Newmark's site. Natalie is a REALTOR, not a lender.",
+        "sourceLabel": "Newmark Homes Hometown Heroes",
+        "sourceUrl": "https://newmarkhomes.com/community-heroes"
+      }
+    ],
     "disclosure": "Natalie is a REALTOR, not a lender, and she works with whatever lender the buyer chooses.",
     "faqs": [
       {
@@ -538,7 +587,7 @@ export const moreBuilderPages: BuilderPageData[] = [
       },
       {
         "question": "What incentive can I get on a Newmark Homes home?",
-        "answer": "Ask Natalie about current incentives. No current offer was found on the builder's site when this page was checked on Dec 15, 2026."
+        "answer": "The incentive section quotes only what the builder site printed on Dec 15, 2026. It can change. Natalie is a REALTOR, not a lender."
       },
       {
         "question": "Does Natalie charge buyers at Newmark Homes?",
@@ -547,6 +596,10 @@ export const moreBuilderPages: BuilderPageData[] = [
       {
         "question": "Is Natalie a lender?",
         "answer": "No. Natalie is a REALTOR, not a lender. She works with whatever lender the buyer chooses."
+      },
+      {
+        "question": "Where do the Newmark Homes prices on this page come from?",
+        "answer": "Each price is copied from the builder's own site on Dec 15, 2026, and the line links to that page. A community that says Ask Natalie did not have a builder price on the page checked that day."
       }
     ],
     "offSite": [],
@@ -554,7 +607,53 @@ export const moreBuilderPages: BuilderPageData[] = [
     "sources": [],
     "lastChecked": "Dec 15, 2026",
     "priceMode": "verified",
-    "prices": {}
+    "prices": {
+      "kresston": {
+        "text": "Newmark's Kresston page, checked Dec 15, 2026, shows plans from $523,990.",
+        "sourceLabel": "Newmark Homes at Kresston",
+        "sourceUrl": "https://newmarkhomes.com/new-homes/houston/magnolia/kresston"
+      },
+      "wildtree": {
+        "text": "Newmark's Wildtree page, checked Dec 15, 2026, shows plans from $612,990.",
+        "sourceLabel": "Newmark Homes at Wildtree",
+        "sourceUrl": "https://newmarkhomes.com/new-homes/houston/-montgomery/wildtree"
+      },
+      "bridgeland": {
+        "text": "Newmark's Bridgeland page, checked Dec 15, 2026, shows plans from $395,990.",
+        "sourceLabel": "Newmark Homes at Bridgeland",
+        "sourceUrl": "https://newmarkhomes.com/new-homes/houston/cypress/bridgeland"
+      },
+      "the-highlands": {
+        "text": "Newmark's Highlands page, checked Dec 15, 2026, shows plans from $424,990.",
+        "sourceLabel": "Newmark Homes at The Highlands",
+        "sourceUrl": "https://newmarkhomes.com/new-homes/houston/porter/thehighlands"
+      },
+      "cross-creek-west": {
+        "text": "Newmark's Cross Creek West page, checked Dec 15, 2026, shows plans from $418,990.",
+        "sourceLabel": "Newmark Homes at Cross Creek West",
+        "sourceUrl": "https://newmarkhomes.com/new-homes/houston/fulshear/crosscreekwest"
+      },
+      "sienna": {
+        "text": "Newmark's Sienna page, checked Dec 15, 2026, shows plans from $416,990.",
+        "sourceLabel": "Newmark Homes at Sienna",
+        "sourceUrl": "https://newmarkhomes.com/new-homes/houston/missouri-city/sienna"
+      },
+      "meridiana": {
+        "text": "Newmark's Meridiana page, checked Dec 15, 2026, shows plans from $327,990.",
+        "sourceLabel": "Newmark Homes at Meridiana",
+        "sourceUrl": "https://newmarkhomes.com/new-homes/houston/manvel/meridiana"
+      },
+      "austin-point": {
+        "text": "Newmark's Austin Point page, checked Dec 15, 2026, shows plans from $360,990.",
+        "sourceLabel": "Newmark Homes at Austin Point",
+        "sourceUrl": "https://newmarkhomes.com/new-homes/houston/richmond/austinpoint"
+      },
+      "the-george": {
+        "text": "Newmark's George page, checked Dec 15, 2026, shows plans from $347,990 and is labeled coming soon.",
+        "sourceLabel": "Newmark Homes at The George",
+        "sourceUrl": "https://newmarkhomes.com/new-homes/houston/richmond/thegeorge"
+      }
+    }
   },
   {
     "slug": "village-builders",
@@ -932,8 +1031,15 @@ export const moreBuilderPages: BuilderPageData[] = [
     "styles": [
       "Ask Natalie which collections and homesite widths are still for sale in each community below."
     ],
-    "promoHeading": "Current incentives",
-    "promos": [],
+    "promoHeading": "Houston closing costs and flex cash",
+    "promos": [
+      {
+        "title": "Up to $10,000 in closing costs",
+        "text": "Brohn Homes' Houston page prints up to $10,000 in closing costs, 4 to 6 percent flex cash, and more. The Fulshear Lakes page says incentives apply when financing with Brohn's preferred lender. The retrieved pages do not print an APR. Natalie is a REALTOR, not a lender.",
+        "sourceLabel": "Brohn Homes Houston",
+        "sourceUrl": "https://brohnhomes.com/find-your-home-houston/"
+      }
+    ],
     "disclosure": "Natalie is a REALTOR, not a lender, and she works with whatever lender the buyer chooses.",
     "faqs": [
       {
@@ -942,7 +1048,7 @@ export const moreBuilderPages: BuilderPageData[] = [
       },
       {
         "question": "What incentive can I get on a Brohn Homes home?",
-        "answer": "Ask Natalie about current incentives. No current offer was found on the builder's site when this page was checked on Dec 15, 2026."
+        "answer": "The incentive section quotes only what the builder site printed on Dec 15, 2026. It can change. Natalie is a REALTOR, not a lender."
       },
       {
         "question": "Does Natalie charge buyers at Brohn Homes?",
@@ -951,6 +1057,10 @@ export const moreBuilderPages: BuilderPageData[] = [
       {
         "question": "Is Natalie a lender?",
         "answer": "No. Natalie is a REALTOR, not a lender. She works with whatever lender the buyer chooses."
+      },
+      {
+        "question": "Where do the Brohn Homes prices on this page come from?",
+        "answer": "Each price is copied from the builder's own site on Dec 15, 2026, and the line links to that page. A community that says Ask Natalie did not have a builder price on the page checked that day."
       }
     ],
     "offSite": [],
@@ -958,7 +1068,18 @@ export const moreBuilderPages: BuilderPageData[] = [
     "sources": [],
     "lastChecked": "Dec 15, 2026",
     "priceMode": "verified",
-    "prices": {}
+    "prices": {
+      "fulshear-lakes": {
+        "text": "Brohn's Fulshear Lakes page, checked Dec 15, 2026, says homes start in the $290s. The lowest base price printed is $299,990.",
+        "sourceLabel": "Brohn Homes at Fulshear Lakes",
+        "sourceUrl": "https://brohnhomes.com/communities/texas/houston/fulshear/fulshear-lakes/"
+      },
+      "cielo": {
+        "text": "Brohn's Cielo page, checked Dec 15, 2026, says homes start in the $240s. The lowest base price printed is $244,990.",
+        "sourceLabel": "Brohn Homes at Cielo",
+        "sourceUrl": "https://brohnhomes.com/communities/texas/houston/conroe/cielo/"
+      }
+    }
   },
   {
     "slug": "century-communities",
@@ -973,8 +1094,15 @@ export const moreBuilderPages: BuilderPageData[] = [
     "styles": [
       "Ask Natalie which collections and homesite widths are still for sale in each community below."
     ],
-    "promoHeading": "Current incentives",
-    "promos": [],
+    "promoHeading": "Hometown Heroes Houston",
+    "promos": [
+      {
+        "title": "Up to $1,000 off for named professions",
+        "text": "Century Communities' Hometown Heroes Houston page says eligible firefighters, doctors, nurses, police officers, teachers, and military buyers can receive up to $1,000 off the sales price. The contract must be signed on or before December 31, 2026, with proof of current or former employment in one of the listed fields. Natalie is a REALTOR, not a lender.",
+        "sourceLabel": "Century Communities Hometown Heroes Houston",
+        "sourceUrl": "https://www.centurycommunities.com/promos/century-communities/texas/houston-metro/hometown-heroes-houston/"
+      }
+    ],
     "disclosure": "Natalie is a REALTOR, not a lender, and she works with whatever lender the buyer chooses.",
     "faqs": [
       {
@@ -983,7 +1111,7 @@ export const moreBuilderPages: BuilderPageData[] = [
       },
       {
         "question": "What incentive can I get on a Century Communities home?",
-        "answer": "Ask Natalie about current incentives. No current offer was found on the builder's site when this page was checked on Dec 15, 2026."
+        "answer": "The incentive section quotes only what the builder site printed on Dec 15, 2026. It can change. Natalie is a REALTOR, not a lender."
       },
       {
         "question": "Does Natalie charge buyers at Century Communities?",
@@ -992,6 +1120,10 @@ export const moreBuilderPages: BuilderPageData[] = [
       {
         "question": "Is Natalie a lender?",
         "answer": "No. Natalie is a REALTOR, not a lender. She works with whatever lender the buyer chooses."
+      },
+      {
+        "question": "Where do the Century Communities prices on this page come from?",
+        "answer": "Each price is copied from the builder's own site on Dec 15, 2026, and the line links to that page. A community that says Ask Natalie did not have a builder price on the page checked that day."
       }
     ],
     "offSite": [],
@@ -999,7 +1131,33 @@ export const moreBuilderPages: BuilderPageData[] = [
     "sources": [],
     "lastChecked": "Dec 15, 2026",
     "priceMode": "verified",
-    "prices": {}
+    "prices": {
+      "fulshear-lakes": {
+        "text": "Century's Fulshear Lakes page, checked Dec 15, 2026, lists from the mid $300s and also says from the high $200s.",
+        "sourceLabel": "Century Communities at Fulshear Lakes",
+        "sourceUrl": "https://www.centurycommunities.com/find-your-new-home/texas/houston-metro/fulshear/fulshear-lakes/"
+      },
+      "the-woodlands-hills": {
+        "text": "Century's Woodlands Hills page, checked Dec 15, 2026, lists from the mid $300s.",
+        "sourceLabel": "Century Communities at The Woodlands Hills",
+        "sourceUrl": "https://www.centurycommunities.com/find-your-new-home/texas/houston-metro/conroe/the-woodlands-hills/"
+      },
+      "bridgeland": {
+        "text": "Century's Bridgeland page, checked Dec 15, 2026, lists from the low $300s.",
+        "sourceLabel": "Century Communities at Bridgeland",
+        "sourceUrl": "https://www.centurycommunities.com/find-your-new-home/texas/houston-metro/cypress/bridgeland/"
+      },
+      "sunterra-lakes": {
+        "text": "Century's Sunterra Lakes page, checked Dec 15, 2026, lists from the mid $200s.",
+        "sourceLabel": "Century Communities at Sunterra Lakes",
+        "sourceUrl": "https://www.centurycommunities.com/find-your-new-home/texas/houston-metro/brookshire/sunterra-lakes/"
+      },
+      "grand-oaks": {
+        "text": "Century's Grand Oaks page, checked Dec 15, 2026, lists from the mid $400s.",
+        "sourceLabel": "Century Communities at Grand Oaks",
+        "sourceUrl": "https://www.centurycommunities.com/find-your-new-home/texas/houston-metro/mont-belvieu/grand-oaks/"
+      }
+    }
   },
   {
     "slug": "drees-homes",
@@ -1052,14 +1210,21 @@ export const moreBuilderPages: BuilderPageData[] = [
     "title": "Empire Communities communities around Houston | Natalie",
     "description": "See Empire Communities on this site. Prices and incentives checked Dec 15, 2026. Natalie is a REALTOR. Call (832) 981-5271. Ask Natalie which home fits.",
     "overview": [
-      "Empire Communities is named on community pages on this site. Ask Natalie for the company background, the current price, and any incentive.",
-      "This page does not add a price, a rate, or an incentive that was not printed on the builder's own site on Dec 15, 2026."
+      "Empire Communities and Empire Homes are the same company. A July 14, 2025 release says Empire Communities rebranded to Empire Homes, and the old site redirects there.",
+      "Harper's Preserve was not on the builder site on Dec 15, 2026. The Smart Move page does not print a dollar amount or a rate."
     ],
     "styles": [
       "Ask Natalie which collections and homesite widths are still for sale in each community below."
     ],
-    "promoHeading": "Current incentives",
-    "promos": [],
+    "promoHeading": "Smart Move Sales Event",
+    "promos": [
+      {
+        "title": "Smart Move Sales Event, no dollar amount printed",
+        "text": "Empire Homes' Houston Smart Move page says the sales event is available through the end of the year. The text checked Dec 15, 2026 does not print a dollar amount or an interest rate. Ask Natalie for the written amount. A July 14, 2025 release says Empire Communities rebranded to Empire Homes, and empirecommunities.com redirects there.",
+        "sourceLabel": "Empire Homes Smart Move, Houston",
+        "sourceUrl": "https://empirehomes.com/us/texas/houston/smart-move-campaign/"
+      }
+    ],
     "disclosure": "Natalie is a REALTOR, not a lender, and she works with whatever lender the buyer chooses.",
     "faqs": [
       {
@@ -1068,7 +1233,7 @@ export const moreBuilderPages: BuilderPageData[] = [
       },
       {
         "question": "What incentive can I get on a Empire Communities home?",
-        "answer": "Ask Natalie about current incentives. No current offer was found on the builder's site when this page was checked on Dec 15, 2026."
+        "answer": "The incentive section quotes only what the builder site printed on Dec 15, 2026. It can change. Natalie is a REALTOR, not a lender."
       },
       {
         "question": "Does Natalie charge buyers at Empire Communities?",
@@ -1077,6 +1242,10 @@ export const moreBuilderPages: BuilderPageData[] = [
       {
         "question": "Is Natalie a lender?",
         "answer": "No. Natalie is a REALTOR, not a lender. She works with whatever lender the buyer chooses."
+      },
+      {
+        "question": "Where do the Empire Communities prices on this page come from?",
+        "answer": "Each price is copied from the builder's own site on Dec 15, 2026, and the line links to that page. A community that says Ask Natalie did not have a builder price on the page checked that day."
       }
     ],
     "offSite": [],
@@ -1084,7 +1253,13 @@ export const moreBuilderPages: BuilderPageData[] = [
     "sources": [],
     "lastChecked": "Dec 15, 2026",
     "priceMode": "verified",
-    "prices": {}
+    "prices": {
+      "fulshear-lakes": {
+        "text": "Empire Homes' Fulshear page, checked Dec 15, 2026, shows Fulshear Lakes starting from $320,000. The Smart Move page prints $325,990. Harper's Preserve was not on the site.",
+        "sourceLabel": "Empire Homes Houston",
+        "sourceUrl": "https://empirehomes.com/us/texas/houston/fulshear/"
+      }
+    }
   },
   {
     "slug": "sitterle-homes",
@@ -1099,8 +1274,15 @@ export const moreBuilderPages: BuilderPageData[] = [
     "styles": [
       "Ask Natalie which collections and homesite widths are still for sale in each community below."
     ],
-    "promoHeading": "Current incentives",
-    "promos": [],
+    "promoHeading": "Design center credit through December 31, 2026",
+    "promos": [
+      {
+        "title": "Up to $10,000 at Fulshear Lakes Gardens",
+        "text": "A Sitterle PDF on the builder's site says a to-be-built home at Fulshear Lakes 60-foot Gardens can receive up to $10,000 in design center credit. Contracts must be written through December 31, 2026. A separate inventory offer with a November 15 purchase date has passed. Natalie is a REALTOR, not a lender.",
+        "sourceLabel": "Sitterle Homes September 2026 incentives",
+        "sourceUrl": "https://sitterlehomes.com/wp-content/uploads/2026/09/Sept-2026-Incentives.pdf"
+      }
+    ],
     "disclosure": "Natalie is a REALTOR, not a lender, and she works with whatever lender the buyer chooses.",
     "faqs": [
       {
@@ -1109,7 +1291,7 @@ export const moreBuilderPages: BuilderPageData[] = [
       },
       {
         "question": "What incentive can I get on a Sitterle Homes home?",
-        "answer": "Ask Natalie about current incentives. No current offer was found on the builder's site when this page was checked on Dec 15, 2026."
+        "answer": "The incentive section quotes only what the builder site printed on Dec 15, 2026. It can change. Natalie is a REALTOR, not a lender."
       },
       {
         "question": "Does Natalie charge buyers at Sitterle Homes?",
@@ -1118,6 +1300,10 @@ export const moreBuilderPages: BuilderPageData[] = [
       {
         "question": "Is Natalie a lender?",
         "answer": "No. Natalie is a REALTOR, not a lender. She works with whatever lender the buyer chooses."
+      },
+      {
+        "question": "Where do the Sitterle Homes prices on this page come from?",
+        "answer": "Each price is copied from the builder's own site on Dec 15, 2026, and the line links to that page. A community that says Ask Natalie did not have a builder price on the page checked that day."
       }
     ],
     "offSite": [],
@@ -1125,7 +1311,18 @@ export const moreBuilderPages: BuilderPageData[] = [
     "sources": [],
     "lastChecked": "Dec 15, 2026",
     "priceMode": "verified",
-    "prices": {}
+    "prices": {
+      "fulshear-lakes": {
+        "text": "Sitterle's Houston page, checked Dec 15, 2026, shows Fulshear Lakes 70-foot homes from the low $600s and Gardens from the high $400s.",
+        "sourceLabel": "Sitterle Homes Houston",
+        "sourceUrl": "https://www.sitterlehomes.com/houstontx/"
+      },
+      "audubon": {
+        "text": "Sitterle's Houston page, checked Dec 15, 2026, shows Audubon 60-foot homes from the mid $400s and 80-foot homes from the high $600s.",
+        "sourceLabel": "Sitterle Homes Houston",
+        "sourceUrl": "https://www.sitterlehomes.com/houstontx/"
+      }
+    }
   },
   {
     "slug": "smith-douglas-homes",
@@ -1140,8 +1337,15 @@ export const moreBuilderPages: BuilderPageData[] = [
     "styles": [
       "Ask Natalie which collections and homesite widths are still for sale in each community below."
     ],
-    "promoHeading": "Current incentives",
-    "promos": [],
+    "promoHeading": "Fulshear Lakes flash sale",
+    "promos": [
+      {
+        "title": "4.99% 5/1 ARM at Fulshear Lakes",
+        "text": "Smith Douglas Homes' Fulshear Lakes pages print a flash sale with 4.99% (5/1 ARM) 6.636% APR on select homes, plus closing-cost help and an appliance package on quick move-in cards. A separate 2.99% page required contracts by March 31, 2026, so that window is closed. Natalie is a REALTOR, not a lender.",
+        "sourceLabel": "Smith Douglas Homes at Fulshear Lakes",
+        "sourceUrl": "https://www.smithdouglas.com/communities/houston-tx/fulshear/fulshear-lakes-45s"
+      }
+    ],
     "disclosure": "Natalie is a REALTOR, not a lender, and she works with whatever lender the buyer chooses.",
     "faqs": [
       {
@@ -1150,7 +1354,7 @@ export const moreBuilderPages: BuilderPageData[] = [
       },
       {
         "question": "What incentive can I get on a Smith Douglas Homes home?",
-        "answer": "Ask Natalie about current incentives. No current offer was found on the builder's site when this page was checked on Dec 15, 2026."
+        "answer": "The incentive section quotes only what the builder site printed on Dec 15, 2026. It can change. Natalie is a REALTOR, not a lender."
       },
       {
         "question": "Does Natalie charge buyers at Smith Douglas Homes?",
@@ -1159,6 +1363,10 @@ export const moreBuilderPages: BuilderPageData[] = [
       {
         "question": "Is Natalie a lender?",
         "answer": "No. Natalie is a REALTOR, not a lender. She works with whatever lender the buyer chooses."
+      },
+      {
+        "question": "Where do the Smith Douglas Homes prices on this page come from?",
+        "answer": "Each price is copied from the builder's own site on Dec 15, 2026, and the line links to that page. A community that says Ask Natalie did not have a builder price on the page checked that day."
       }
     ],
     "offSite": [],
@@ -1166,7 +1374,18 @@ export const moreBuilderPages: BuilderPageData[] = [
     "sources": [],
     "lastChecked": "Dec 15, 2026",
     "priceMode": "verified",
-    "prices": {}
+    "prices": {
+      "fulshear-lakes": {
+        "text": "Smith Douglas Homes, checked Dec 15, 2026, shows Fulshear Lakes 45-foot homes from $279,990 and 50-foot homes from $299,990.",
+        "sourceLabel": "Smith Douglas Homes Houston",
+        "sourceUrl": "https://www.smithdouglas.com/communities/houston-tx"
+      },
+      "audubon": {
+        "text": "Smith Douglas Homes' Audubon page, checked Dec 15, 2026, shows homes priced from $249,990. Marvida was not on the Houston list.",
+        "sourceLabel": "Smith Douglas Homes at Audubon",
+        "sourceUrl": "https://www.smithdouglas.com/communities/houston-tx/magnolia/audubon"
+      }
+    }
   },
   {
     "slug": "beazer-homes",
@@ -1275,8 +1494,15 @@ export const moreBuilderPages: BuilderPageData[] = [
     "styles": [
       "Ask Natalie which collections and homesite widths are still for sale in each community below."
     ],
-    "promoHeading": "Current incentives",
-    "promos": [],
+    "promoHeading": "Holiday financing",
+    "promos": [
+      {
+        "title": "4.99% (6.241% APR) on select homes",
+        "text": "Ravenna's incentives page prints 4.99% (6.241% APR) on select homes, plus a 10-foot Christmas tree and a family photo shoot. The footnote says it is a conventional 7/6 ARM, minimum 740 credit score, 25% down, fixed for 7 years, on select inventory. The contract must be written between December 1, 2026 and December 31, 2026 and close within 30 days. Natalie is a REALTOR, not a lender.",
+        "sourceLabel": "Ravenna Homes incentives",
+        "sourceUrl": "https://www.ravennahomes.com/incentives/"
+      }
+    ],
     "disclosure": "Natalie is a REALTOR, not a lender, and she works with whatever lender the buyer chooses.",
     "faqs": [
       {
@@ -1285,7 +1511,7 @@ export const moreBuilderPages: BuilderPageData[] = [
       },
       {
         "question": "What incentive can I get on a Ravenna Homes home?",
-        "answer": "Ask Natalie about current incentives. No current offer was found on the builder's site when this page was checked on Dec 15, 2026."
+        "answer": "The incentive section quotes only what the builder site printed on Dec 15, 2026. It can change. Natalie is a REALTOR, not a lender."
       },
       {
         "question": "Does Natalie charge buyers at Ravenna Homes?",
@@ -1294,6 +1520,10 @@ export const moreBuilderPages: BuilderPageData[] = [
       {
         "question": "Is Natalie a lender?",
         "answer": "No. Natalie is a REALTOR, not a lender. She works with whatever lender the buyer chooses."
+      },
+      {
+        "question": "Where do the Ravenna Homes prices on this page come from?",
+        "answer": "Each price is copied from the builder's own site on Dec 15, 2026, and the line links to that page. A community that says Ask Natalie did not have a builder price on the page checked that day."
       }
     ],
     "offSite": [],
@@ -1301,7 +1531,38 @@ export const moreBuilderPages: BuilderPageData[] = [
     "sources": [],
     "lastChecked": "Dec 15, 2026",
     "priceMode": "verified",
-    "prices": {}
+    "prices": {
+      "artavia": {
+        "text": "Ravenna's communities page, checked Dec 15, 2026, shows ARTAVIA 70-foot homes from the $600s.",
+        "sourceLabel": "Ravenna Homes communities",
+        "sourceUrl": "https://www.ravennahomes.com/communities/"
+      },
+      "the-woodlands-hills": {
+        "text": "Ravenna's communities page, checked Dec 15, 2026, shows The Woodlands Hills 65-foot homes from the $500s.",
+        "sourceLabel": "Ravenna Homes communities",
+        "sourceUrl": "https://www.ravennahomes.com/communities/"
+      },
+      "bridgeland": {
+        "text": "Ravenna's communities page, checked Dec 15, 2026, shows Bridgeland 50-foot homes from the $400s and 60-foot homes from the $500s.",
+        "sourceLabel": "Ravenna Homes communities",
+        "sourceUrl": "https://www.ravennahomes.com/communities/"
+      },
+      "the-highlands": {
+        "text": "Ravenna's communities page, checked Dec 15, 2026, shows The Highlands 55-foot homes from the $500s.",
+        "sourceLabel": "Ravenna Homes communities",
+        "sourceUrl": "https://www.ravennahomes.com/communities/"
+      },
+      "cross-creek-west": {
+        "text": "Ravenna's communities page, checked Dec 15, 2026, shows Cross Creek West 60-foot homes from the $500s. The FAQ still says coming soon.",
+        "sourceLabel": "Ravenna Homes communities",
+        "sourceUrl": "https://www.ravennahomes.com/communities/"
+      },
+      "audubon": {
+        "text": "Ravenna's communities page, checked Dec 15, 2026, shows Audubon 60-foot homes from the $500s.",
+        "sourceLabel": "Ravenna Homes communities",
+        "sourceUrl": "https://www.ravennahomes.com/communities/"
+      }
+    }
   },
   {
     "slug": "meritage-homes",
@@ -1316,8 +1577,15 @@ export const moreBuilderPages: BuilderPageData[] = [
     "styles": [
       "Ask Natalie which collections and homesite widths are still for sale in each community below."
     ],
-    "promoHeading": "Current incentives",
-    "promos": [],
+    "promoHeading": "Year-end savings",
+    "promos": [
+      {
+        "title": "Up to $88,000 plus up to $15,000 in closing costs",
+        "text": "Meritage's Houston banner says now through December 31, save up to $88,000 plus up to $15,000 in closing costs, with a payment as low as $1,823. The terms say the agreement must be accepted between December 16, 2026 and December 31, 2026, and close within 60 days, using MTH Mortgage and Carefree Title. The example is 4.49% (6.266% APR) on an FHA 5/1 ARM. Harper's Preserve was not found on the site. Natalie is a REALTOR, not a lender.",
+        "sourceLabel": "Meritage Homes Houston terms",
+        "sourceUrl": "https://www.meritagehomes.com/promotion/10192432"
+      }
+    ],
     "disclosure": "Natalie is a REALTOR, not a lender, and she works with whatever lender the buyer chooses.",
     "faqs": [
       {
@@ -1326,7 +1594,7 @@ export const moreBuilderPages: BuilderPageData[] = [
       },
       {
         "question": "What incentive can I get on a Meritage Homes home?",
-        "answer": "Ask Natalie about current incentives. No current offer was found on the builder's site when this page was checked on Dec 15, 2026."
+        "answer": "The incentive section quotes only what the builder site printed on Dec 15, 2026. It can change. Natalie is a REALTOR, not a lender."
       },
       {
         "question": "Does Natalie charge buyers at Meritage Homes?",
@@ -1335,6 +1603,10 @@ export const moreBuilderPages: BuilderPageData[] = [
       {
         "question": "Is Natalie a lender?",
         "answer": "No. Natalie is a REALTOR, not a lender. She works with whatever lender the buyer chooses."
+      },
+      {
+        "question": "Where do the Meritage Homes prices on this page come from?",
+        "answer": "Each price is copied from the builder's own site on Dec 15, 2026, and the line links to that page. A community that says Ask Natalie did not have a builder price on the page checked that day."
       }
     ],
     "offSite": [],
@@ -1342,7 +1614,18 @@ export const moreBuilderPages: BuilderPageData[] = [
     "sources": [],
     "lastChecked": "Dec 15, 2026",
     "priceMode": "verified",
-    "prices": {}
+    "prices": {
+      "stewarts-ranch": {
+        "text": "Meritage's Stewart's Ranch page, checked Dec 15, 2026, says priced from $364,090.",
+        "sourceLabel": "Meritage Homes at Stewart's Ranch",
+        "sourceUrl": "https://www.meritagehomes.com/state/tx/houston/stewarts-ranch"
+      },
+      "massey-oaks": {
+        "text": "Meritage, checked Dec 15, 2026, shows Massey Oaks Village from $354,540 and the Estate Series from $558,900.",
+        "sourceLabel": "Meritage Homes at Massey Oaks",
+        "sourceUrl": "https://www.meritagehomes.com/state/tx/houston/massey-oaks-village"
+      }
+    }
   },
   {
     "slug": "m-i-homes",
@@ -1357,8 +1640,15 @@ export const moreBuilderPages: BuilderPageData[] = [
     "styles": [
       "Ask Natalie which collections and homesite widths are still for sale in each community below."
     ],
-    "promoHeading": "Current incentives",
-    "promos": [],
+    "promoHeading": "Holiday of Homes",
+    "promos": [
+      {
+        "title": "Up to $65,000 flex cash, or a quick move-in upgrade",
+        "text": "M/I Homes says to-be-built homes can receive up to $65,000 in flex cash, and quick move-in buyers can choose a listed upgrade. The offers end December 20. Quick move-in agreements must be entered between November 9, 2026 and December 20, 2026. Harper's Preserve and Tavola pages returned gone. Natalie is a REALTOR, not a lender.",
+        "sourceLabel": "M/I Homes Holiday of Homes",
+        "sourceUrl": "https://www.mihomes.com/new-homes/texas/greater-houston/incentives/holiday-of-homes"
+      }
+    ],
     "disclosure": "Natalie is a REALTOR, not a lender, and she works with whatever lender the buyer chooses.",
     "faqs": [
       {
@@ -1367,7 +1657,7 @@ export const moreBuilderPages: BuilderPageData[] = [
       },
       {
         "question": "What incentive can I get on a M/I Homes home?",
-        "answer": "Ask Natalie about current incentives. No current offer was found on the builder's site when this page was checked on Dec 15, 2026."
+        "answer": "The incentive section quotes only what the builder site printed on Dec 15, 2026. It can change. Natalie is a REALTOR, not a lender."
       },
       {
         "question": "Does Natalie charge buyers at M/I Homes?",
@@ -1376,6 +1666,10 @@ export const moreBuilderPages: BuilderPageData[] = [
       {
         "question": "Is Natalie a lender?",
         "answer": "No. Natalie is a REALTOR, not a lender. She works with whatever lender the buyer chooses."
+      },
+      {
+        "question": "Where do the M/I Homes prices on this page come from?",
+        "answer": "Each price is copied from the builder's own site on Dec 15, 2026, and the line links to that page. A community that says Ask Natalie did not have a builder price on the page checked that day."
       }
     ],
     "offSite": [],
@@ -1383,7 +1677,13 @@ export const moreBuilderPages: BuilderPageData[] = [
     "sources": [],
     "lastChecked": "Dec 15, 2026",
     "priceMode": "verified",
-    "prices": {}
+    "prices": {
+      "marvida": {
+        "text": "M/I Homes' Marvida page, checked Dec 15, 2026, shows homes priced from $320,990.",
+        "sourceLabel": "M/I Homes at Marvida",
+        "sourceUrl": "https://www.mihomes.com/new-homes/texas/greater-houston/cypress/marvida"
+      }
+    }
   },
   {
     "slug": "historymaker-homes",
@@ -1398,8 +1698,15 @@ export const moreBuilderPages: BuilderPageData[] = [
     "styles": [
       "Ask Natalie which collections and homesite widths are still for sale in each community below."
     ],
-    "promoHeading": "Current incentives",
-    "promos": [],
+    "promoHeading": "Printed offer is for Dallas, not Houston",
+    "promos": [
+      {
+        "title": "Dallas Metro flex cash, not printed for Harper's Preserve",
+        "text": "HistoryMaker's promotions page prints up to $50,000 in flex cash plus a move-in package valued at $3,800, through December 16, 2026, on new homes in the Dallas Metro. The page does not say this offer applies to Harper's Preserve or to Houston. Ask Natalie about a Houston incentive.",
+        "sourceLabel": "HistoryMaker promotions",
+        "sourceUrl": "https://www.historymaker.com/promotions/homes-worth-moving-for"
+      }
+    ],
     "disclosure": "Natalie is a REALTOR, not a lender, and she works with whatever lender the buyer chooses.",
     "faqs": [
       {
@@ -1408,7 +1715,7 @@ export const moreBuilderPages: BuilderPageData[] = [
       },
       {
         "question": "What incentive can I get on a HistoryMaker Homes home?",
-        "answer": "Ask Natalie about current incentives. No current offer was found on the builder's site when this page was checked on Dec 15, 2026."
+        "answer": "The incentive section quotes only what the builder site printed on Dec 15, 2026. It can change. Natalie is a REALTOR, not a lender."
       },
       {
         "question": "Does Natalie charge buyers at HistoryMaker Homes?",
@@ -1480,8 +1787,15 @@ export const moreBuilderPages: BuilderPageData[] = [
     "styles": [
       "Ask Natalie which collections and homesite widths are still for sale in each community below."
     ],
-    "promoHeading": "Current incentives",
-    "promos": [],
+    "promoHeading": "Houston flex cash",
+    "promos": [
+      {
+        "title": "Up to $30,000 on select quick move-in homes",
+        "text": "DRB's Houston page says up to $30,000 in flex cash on select quick move-in homes. The offer record runs October 1, 2026 through December 31, 2026, toward closing costs on previously constructed inventory, using Brightland Title and Alta Home Lending. It cannot be combined with another offer. Natalie is a REALTOR, not a lender.",
+        "sourceLabel": "DRB Homes Houston promo",
+        "sourceUrl": "https://www.drbhomes.com/promo/texas/houston/houston-joy-of-owning-new-2026"
+      }
+    ],
     "disclosure": "Natalie is a REALTOR, not a lender, and she works with whatever lender the buyer chooses.",
     "faqs": [
       {
@@ -1490,7 +1804,7 @@ export const moreBuilderPages: BuilderPageData[] = [
       },
       {
         "question": "What incentive can I get on a DRB Homes home?",
-        "answer": "Ask Natalie about current incentives. No current offer was found on the builder's site when this page was checked on Dec 15, 2026."
+        "answer": "The incentive section quotes only what the builder site printed on Dec 15, 2026. It can change. Natalie is a REALTOR, not a lender."
       },
       {
         "question": "Does Natalie charge buyers at DRB Homes?",
@@ -1499,6 +1813,10 @@ export const moreBuilderPages: BuilderPageData[] = [
       {
         "question": "Is Natalie a lender?",
         "answer": "No. Natalie is a REALTOR, not a lender. She works with whatever lender the buyer chooses."
+      },
+      {
+        "question": "Where do the DRB Homes prices on this page come from?",
+        "answer": "Each price is copied from the builder's own site on Dec 15, 2026, and the line links to that page. A community that says Ask Natalie did not have a builder price on the page checked that day."
       }
     ],
     "offSite": [],
@@ -1506,7 +1824,33 @@ export const moreBuilderPages: BuilderPageData[] = [
     "sources": [],
     "lastChecked": "Dec 15, 2026",
     "priceMode": "verified",
-    "prices": {}
+    "prices": {
+      "cielo": {
+        "text": "DRB's Cielo page, checked Dec 15, 2026, shows homes starting from $232,990.",
+        "sourceLabel": "DRB Homes at Cielo",
+        "sourceUrl": "https://www.drbhomes.com/drbhomes/find-your-home/communities/texas/houston/cielo/home-plans"
+      },
+      "the-woodlands-hills": {
+        "text": "DRB's Woodlands Hills page, checked Dec 15, 2026, shows homes starting from $289,990.",
+        "sourceLabel": "DRB Homes at The Woodlands Hills",
+        "sourceUrl": "https://www.drbhomes.com/drbhomes/find-your-home/communities/texas/houston/the-woodlands-hills/home-plans"
+      },
+      "bridgeland": {
+        "text": "DRB's Easthaven at Bridgeland Central page, checked Dec 15, 2026, shows homes starting from $369,990.",
+        "sourceLabel": "DRB Homes at Bridgeland",
+        "sourceUrl": "https://www.drbhomes.com/drbhomes/find-your-home/communities/texas/houston/easthaven-at-bridgeland-central/home-plans"
+      },
+      "brookewater": {
+        "text": "DRB's Brookewater page, checked Dec 15, 2026, shows homes starting from $315,990.",
+        "sourceLabel": "DRB Homes at Brookewater",
+        "sourceUrl": "https://www.drbhomes.com/drbhomes/find-your-home/communities/texas/houston/brookewater/home-plans"
+      },
+      "westland-ranch": {
+        "text": "DRB's Westland Ranch page, checked Dec 15, 2026, shows homes starting from $359,990.",
+        "sourceLabel": "DRB Homes at Westland Ranch",
+        "sourceUrl": "https://www.drbhomes.com/drbhomes/find-your-home/communities/texas/houston/westland-ranch/home-plans"
+      }
+    }
   },
   {
     "slug": "first-america-homes",
@@ -1521,8 +1865,15 @@ export const moreBuilderPages: BuilderPageData[] = [
     "styles": [
       "Ask Natalie which collections and homesite widths are still for sale in each community below."
     ],
-    "promoHeading": "Current incentives",
-    "promos": [],
+    "promoHeading": "Houston design center funds",
+    "promos": [
+      {
+        "title": "Up to $75,000 in design center funds",
+        "text": "First America Homes says up to $75,000 in total design center funds is extended through December 24. The footnote says the purchase agreement must be signed between December 1 and December 24, 2026, on dirt-sale and to-be-built homes in Houston. First America contributes up to $37,500 and the buyer contributes an equal amount. It requires Stone Meadow Lending and Platinum Title. Natalie is a REALTOR, not a lender.",
+        "sourceLabel": "First America Homes Houston promotion",
+        "sourceUrl": "https://www.firstamericahomes.com/hou-promotion/"
+      }
+    ],
     "disclosure": "Natalie is a REALTOR, not a lender, and she works with whatever lender the buyer chooses.",
     "faqs": [
       {
@@ -1531,7 +1882,7 @@ export const moreBuilderPages: BuilderPageData[] = [
       },
       {
         "question": "What incentive can I get on a First America Homes home?",
-        "answer": "Ask Natalie about current incentives. No current offer was found on the builder's site when this page was checked on Dec 15, 2026."
+        "answer": "The incentive section quotes only what the builder site printed on Dec 15, 2026. It can change. Natalie is a REALTOR, not a lender."
       },
       {
         "question": "Does Natalie charge buyers at First America Homes?",
@@ -1540,6 +1891,10 @@ export const moreBuilderPages: BuilderPageData[] = [
       {
         "question": "Is Natalie a lender?",
         "answer": "No. Natalie is a REALTOR, not a lender. She works with whatever lender the buyer chooses."
+      },
+      {
+        "question": "Where do the First America Homes prices on this page come from?",
+        "answer": "Each price is copied from the builder's own site on Dec 15, 2026, and the line links to that page. A community that says Ask Natalie did not have a builder price on the page checked that day."
       }
     ],
     "offSite": [],
@@ -1547,7 +1902,18 @@ export const moreBuilderPages: BuilderPageData[] = [
     "sources": [],
     "lastChecked": "Dec 15, 2026",
     "priceMode": "verified",
-    "prices": {}
+    "prices": {
+      "cielo": {
+        "text": "First America Homes' Cielo page, checked Dec 15, 2026, prints homes from $249,427.",
+        "sourceLabel": "First America Homes at Cielo",
+        "sourceUrl": "https://www.firstamericahomes.com/new-homes/tx/houston-metro/conroe/cielo/"
+      },
+      "valley-ranch": {
+        "text": "First America Homes' Valley Ranch page, checked Dec 15, 2026, shows the Heritage Collection from $302k and the Signature Collection from $366k.",
+        "sourceLabel": "First America Homes at Valley Ranch",
+        "sourceUrl": "https://www.firstamericahomes.com/new-homes/tx/houston-metro/porter/valley-ranch/"
+      }
+    }
   },
   {
     "slug": "dr-horton",
@@ -1660,14 +2026,21 @@ export const moreBuilderPages: BuilderPageData[] = [
     "title": "Starlight Homes Houston communities | Natalie Pilkinton",
     "description": "Starlight Homes on this Houston site, with prices checked Dec 15, 2026. Natalie is a REALTOR, not a lender. Call (832) 981-5271. Ask Natalie which home fits.",
     "overview": [
-      "Starlight Homes is named on community pages on this site. Ask Natalie for the company background, the current price, and any incentive.",
-      "This page does not add a price, a rate, or an incentive that was not printed on the builder's own site on Dec 15, 2026."
+      "Starlight Homes says it is an Ashton Woods company. Its down payment page prints a 6.49% (7.223% APR) FHA example with $0 down assistance.",
+      "The Stonebrooke page does not print one community starting price. Ask Natalie for the plan."
     ],
     "styles": [
       "Ask Natalie which collections and homesite widths are still for sale in each community below."
     ],
-    "promoHeading": "Current incentives",
-    "promos": [],
+    "promoHeading": "$0 down and 6.49% FHA",
+    "promos": [
+      {
+        "title": "6.49% (7.223% APR) with down payment assistance",
+        "text": "Starlight says buyers may qualify for $0 down and 6.49% (7.223% APR) on a 30-year FHA loan, with 3.5% down payment assistance as a second lien forgiven after 36 on-time payments. The example price is $249,990. Velocio Mortgage or Trailblazer Mortgage is required for the rate and is not required to buy the home. Contracts must be written from December 1, 2026 through December 31, 2026, and close on or before January 31, 2027. Starlight says it is an Ashton Woods company. Natalie is a REALTOR, not a lender.",
+        "sourceLabel": "Starlight Homes down payment assistance",
+        "sourceUrl": "https://www.starlighthomes.com/lp/down-payment-assistance-program"
+      }
+    ],
     "disclosure": "Natalie is a REALTOR, not a lender, and she works with whatever lender the buyer chooses.",
     "faqs": [
       {
@@ -1676,7 +2049,7 @@ export const moreBuilderPages: BuilderPageData[] = [
       },
       {
         "question": "What incentive can I get on a Starlight Homes home?",
-        "answer": "Ask Natalie about current incentives. No current offer was found on the builder's site when this page was checked on Dec 15, 2026."
+        "answer": "The incentive section quotes only what the builder site printed on Dec 15, 2026. It can change. Natalie is a REALTOR, not a lender."
       },
       {
         "question": "Does Natalie charge buyers at Starlight Homes?",
@@ -1707,8 +2080,15 @@ export const moreBuilderPages: BuilderPageData[] = [
     "styles": [
       "Ask Natalie which collections and homesite widths are still for sale in each community below."
     ],
-    "promoHeading": "Current incentives",
-    "promos": [],
+    "promoHeading": "Westland Ranch financing",
+    "promos": [
+      {
+        "title": "4.99% (7.638% APR) on a listed Westland Ranch home",
+        "text": "K. Hovnanian's Westland Ranch page prints 4.99% (7.638% APR) on a listed home, shown as a conventional 7/6 with 20% down. The disclaimer says a portion of the incentive uses the affiliated lender, and that the seller is not a lender. Pine Rock South and Marvida are labeled coming soon. Natalie is a REALTOR, not a lender.",
+        "sourceLabel": "K. Hovnanian at Westland Ranch",
+        "sourceUrl": "https://www.khov.com/new-construction-homes/texas/league-city/westland-ranch-60-homesites/"
+      }
+    ],
     "disclosure": "Natalie is a REALTOR, not a lender, and she works with whatever lender the buyer chooses.",
     "faqs": [
       {
@@ -1717,7 +2097,7 @@ export const moreBuilderPages: BuilderPageData[] = [
       },
       {
         "question": "What incentive can I get on a K. Hovnanian Homes home?",
-        "answer": "Ask Natalie about current incentives. No current offer was found on the builder's site when this page was checked on Dec 15, 2026."
+        "answer": "The incentive section quotes only what the builder site printed on Dec 15, 2026. It can change. Natalie is a REALTOR, not a lender."
       },
       {
         "question": "Does Natalie charge buyers at K. Hovnanian Homes?",
@@ -1726,6 +2106,10 @@ export const moreBuilderPages: BuilderPageData[] = [
       {
         "question": "Is Natalie a lender?",
         "answer": "No. Natalie is a REALTOR, not a lender. She works with whatever lender the buyer chooses."
+      },
+      {
+        "question": "Where do the K. Hovnanian Homes prices on this page come from?",
+        "answer": "Each price is copied from the builder's own site on Dec 15, 2026, and the line links to that page. A community that says Ask Natalie did not have a builder price on the page checked that day."
       }
     ],
     "offSite": [],
@@ -1733,7 +2117,23 @@ export const moreBuilderPages: BuilderPageData[] = [
     "sources": [],
     "lastChecked": "Dec 15, 2026",
     "priceMode": "verified",
-    "prices": {}
+    "prices": {
+      "pine-rock-south": {
+        "text": "K. Hovnanian's Pine Rock South page, checked Dec 15, 2026, says from the low $500s and coming soon.",
+        "sourceLabel": "K. Hovnanian at Pine Rock South",
+        "sourceUrl": "https://www.khov.com/new-construction-homes/texas/conroe/pine-rock-south/"
+      },
+      "marvida": {
+        "text": "K. Hovnanian's Marvida page, checked Dec 15, 2026, says from $500,000 and coming soon.",
+        "sourceLabel": "K. Hovnanian at Marvida",
+        "sourceUrl": "https://www.khov.com/new-construction-homes/texas/cypress/marvida/"
+      },
+      "westland-ranch": {
+        "text": "K. Hovnanian's Westland Ranch page, checked Dec 15, 2026, says from the mid $400s. The starting price may include a lot premium.",
+        "sourceLabel": "K. Hovnanian at Westland Ranch",
+        "sourceUrl": "https://www.khov.com/new-construction-homes/texas/league-city/westland-ranch-60-homesites/"
+      }
+    }
   },
   {
     "slug": "jeff-paul-custom-homes",
@@ -1830,8 +2230,15 @@ export const moreBuilderPages: BuilderPageData[] = [
     "styles": [
       "Ask Natalie which collections and homesite widths are still for sale in each community below."
     ],
-    "promoHeading": "Current incentives",
-    "promos": [],
+    "promoHeading": "Houston Make Moves",
+    "promos": [
+      {
+        "title": "3.875% (5.218% APR) 7/6 ARM",
+        "text": "Taylor Morrison's Houston page prints a 7/6 ARM starting at 3.875% (5.218% APR) on select quick move-in homes. Contracts must be entered from November 23, 2026 through December 15, 2026, and the home must close on or before January 15, 2027, using Taylor Morrison Home Funding. Woodforest did not show a current starting price. Natalie is a REALTOR, not a lender.",
+        "sourceLabel": "Taylor Morrison Houston",
+        "sourceUrl": "https://www.taylormorrison.com/tx/houston"
+      }
+    ],
     "disclosure": "Natalie is a REALTOR, not a lender, and she works with whatever lender the buyer chooses.",
     "faqs": [
       {
@@ -1840,7 +2247,7 @@ export const moreBuilderPages: BuilderPageData[] = [
       },
       {
         "question": "What incentive can I get on a Taylor Morrison home?",
-        "answer": "Ask Natalie about current incentives. No current offer was found on the builder's site when this page was checked on Dec 15, 2026."
+        "answer": "The incentive section quotes only what the builder site printed on Dec 15, 2026. It can change. Natalie is a REALTOR, not a lender."
       },
       {
         "question": "Does Natalie charge buyers at Taylor Morrison?",
@@ -1849,6 +2256,10 @@ export const moreBuilderPages: BuilderPageData[] = [
       {
         "question": "Is Natalie a lender?",
         "answer": "No. Natalie is a REALTOR, not a lender. She works with whatever lender the buyer chooses."
+      },
+      {
+        "question": "Where do the Taylor Morrison prices on this page come from?",
+        "answer": "Each price is copied from the builder's own site on Dec 15, 2026, and the line links to that page. A community that says Ask Natalie did not have a builder price on the page checked that day."
       }
     ],
     "offSite": [],
@@ -1856,7 +2267,13 @@ export const moreBuilderPages: BuilderPageData[] = [
     "sources": [],
     "lastChecked": "Dec 15, 2026",
     "priceMode": "verified",
-    "prices": {}
+    "prices": {
+      "brookewater": {
+        "text": "Taylor Morrison's Brookewater 45s page, checked Dec 15, 2026, shows a minimum price of $318,990.",
+        "sourceLabel": "Taylor Morrison at Brookewater",
+        "sourceUrl": "https://www.taylormorrison.com/tx/houston/rosenberg/brookewater-45s"
+      }
+    }
   },
   {
     "slug": "autograph-homes",
@@ -1871,8 +2288,15 @@ export const moreBuilderPages: BuilderPageData[] = [
     "styles": [
       "Ask Natalie which collections and homesite widths are still for sale in each community below."
     ],
-    "promoHeading": "Current incentives",
-    "promos": [],
+    "promoHeading": "Flex cash or a fixed rate",
+    "promos": [
+      {
+        "title": "Up to $40,000 or 5.375% on select homes",
+        "text": "Autograph Homes' homepage says get up to $40,000 in flex cash or a fixed rate as low as 5.375% on select homes for a limited time. The page does not print an APR or an end date. Natalie is a REALTOR, not a lender.",
+        "sourceLabel": "Autograph Homes",
+        "sourceUrl": "https://autographhomes.com/"
+      }
+    ],
     "disclosure": "Natalie is a REALTOR, not a lender, and she works with whatever lender the buyer chooses.",
     "faqs": [
       {
@@ -1881,7 +2305,7 @@ export const moreBuilderPages: BuilderPageData[] = [
       },
       {
         "question": "What incentive can I get on a Autograph Homes home?",
-        "answer": "Ask Natalie about current incentives. No current offer was found on the builder's site when this page was checked on Dec 15, 2026."
+        "answer": "The incentive section quotes only what the builder site printed on Dec 15, 2026. It can change. Natalie is a REALTOR, not a lender."
       },
       {
         "question": "Does Natalie charge buyers at Autograph Homes?",
@@ -1890,6 +2314,10 @@ export const moreBuilderPages: BuilderPageData[] = [
       {
         "question": "Is Natalie a lender?",
         "answer": "No. Natalie is a REALTOR, not a lender. She works with whatever lender the buyer chooses."
+      },
+      {
+        "question": "Where do the Autograph Homes prices on this page come from?",
+        "answer": "Each price is copied from the builder's own site on Dec 15, 2026, and the line links to that page. A community that says Ask Natalie did not have a builder price on the page checked that day."
       }
     ],
     "offSite": [],
@@ -1897,7 +2325,18 @@ export const moreBuilderPages: BuilderPageData[] = [
     "sources": [],
     "lastChecked": "Dec 15, 2026",
     "priceMode": "verified",
-    "prices": {}
+    "prices": {
+      "two-step-farm": {
+        "text": "Autograph's communities page, checked Dec 15, 2026, shows Two Step Farm Trio from $330,990 and Symphony from $413,990.",
+        "sourceLabel": "Autograph Homes communities",
+        "sourceUrl": "https://autographhomes.com/communities"
+      },
+      "riceland": {
+        "text": "Autograph's communities page, checked Dec 15, 2026, shows the Hearth Collection at Riceland from $341,990.",
+        "sourceLabel": "Autograph Homes at Riceland",
+        "sourceUrl": "https://autographhomes.com/community/mont-belvieu/riceland"
+      }
+    }
   },
   {
     "slug": "dsld-homes",
@@ -1912,8 +2351,15 @@ export const moreBuilderPages: BuilderPageData[] = [
     "styles": [
       "Ask Natalie which collections and homesite widths are still for sale in each community below."
     ],
-    "promoHeading": "Current incentives",
-    "promos": [],
+    "promoHeading": "Two Step Farm rate or flex cash",
+    "promos": [
+      {
+        "title": "4.99% first year or $25,000 flex cash",
+        "text": "A DSLD Two Step Farm plan page prints 4.99% (7.98% APR) on government loans or $25,000 flex cash for a limited time. An inventory page says a 2/1 buydown as low as 4.99% for the first 12 months or $25,000 flex cash, and that the buyer must use DSLD Mortgage. Natalie is a REALTOR, not a lender.",
+        "sourceLabel": "DSLD Homes at Two Step Farm",
+        "sourceUrl": "https://www.dsldhomes.com/communities/texas/houston/two-step-farm"
+      }
+    ],
     "disclosure": "Natalie is a REALTOR, not a lender, and she works with whatever lender the buyer chooses.",
     "faqs": [
       {
@@ -1922,7 +2368,7 @@ export const moreBuilderPages: BuilderPageData[] = [
       },
       {
         "question": "What incentive can I get on a DSLD Homes home?",
-        "answer": "Ask Natalie about current incentives. No current offer was found on the builder's site when this page was checked on Dec 15, 2026."
+        "answer": "The incentive section quotes only what the builder site printed on Dec 15, 2026. It can change. Natalie is a REALTOR, not a lender."
       },
       {
         "question": "Does Natalie charge buyers at DSLD Homes?",
@@ -1931,6 +2377,10 @@ export const moreBuilderPages: BuilderPageData[] = [
       {
         "question": "Is Natalie a lender?",
         "answer": "No. Natalie is a REALTOR, not a lender. She works with whatever lender the buyer chooses."
+      },
+      {
+        "question": "Where do the DSLD Homes prices on this page come from?",
+        "answer": "Each price is copied from the builder's own site on Dec 15, 2026, and the line links to that page. A community that says Ask Natalie did not have a builder price on the page checked that day."
       }
     ],
     "offSite": [],
@@ -1938,7 +2388,13 @@ export const moreBuilderPages: BuilderPageData[] = [
     "sources": [],
     "lastChecked": "Dec 15, 2026",
     "priceMode": "verified",
-    "prices": {}
+    "prices": {
+      "two-step-farm": {
+        "text": "DSLD's Two Step Farm page, checked Dec 15, 2026, shows a price range of $348,990 to $485,990.",
+        "sourceLabel": "DSLD Homes at Two Step Farm",
+        "sourceUrl": "https://www.dsldhomes.com/communities/texas/houston/two-step-farm"
+      }
+    }
   },
   {
     "slug": "partners-in-building",
@@ -1953,8 +2409,15 @@ export const moreBuilderPages: BuilderPageData[] = [
     "styles": [
       "Ask Natalie which collections and homesite widths are still for sale in each community below."
     ],
-    "promoHeading": "Current incentives",
-    "promos": [],
+    "promoHeading": "Year End Sales Event",
+    "promos": [
+      {
+        "title": "Up to $30,000 design center incentive",
+        "text": "A flyer on partnersinbuilding.com says the Year End Sales Event ends December 31 and offers a $30,000 design center incentive on to-be-built custom homes across Greater Houston. The footnote says it runs from November 1 through December 31, 2026, in Greater Houston only, and cannot be combined with any other offer. Natalie is a REALTOR, not a lender.",
+        "sourceLabel": "Partners in Building Houston flyer",
+        "sourceUrl": "https://partnersinbuilding.com/sites/default/files/PiB_Houston30k_SalesEventFlyer60126.pdf"
+      }
+    ],
     "disclosure": "Natalie is a REALTOR, not a lender, and she works with whatever lender the buyer chooses.",
     "faqs": [
       {
@@ -1963,7 +2426,7 @@ export const moreBuilderPages: BuilderPageData[] = [
       },
       {
         "question": "What incentive can I get on a Partners in Building home?",
-        "answer": "Ask Natalie about current incentives. No current offer was found on the builder's site when this page was checked on Dec 15, 2026."
+        "answer": "The incentive section quotes only what the builder site printed on Dec 15, 2026. It can change. Natalie is a REALTOR, not a lender."
       },
       {
         "question": "Does Natalie charge buyers at Partners in Building?",
@@ -1972,6 +2435,10 @@ export const moreBuilderPages: BuilderPageData[] = [
       {
         "question": "Is Natalie a lender?",
         "answer": "No. Natalie is a REALTOR, not a lender. She works with whatever lender the buyer chooses."
+      },
+      {
+        "question": "Where do the Partners in Building prices on this page come from?",
+        "answer": "Each price is copied from the builder's own site on Dec 15, 2026, and the line links to that page. A community that says Ask Natalie did not have a builder price on the page checked that day."
       }
     ],
     "offSite": [],
@@ -1979,7 +2446,48 @@ export const moreBuilderPages: BuilderPageData[] = [
     "sources": [],
     "lastChecked": "Dec 15, 2026",
     "priceMode": "verified",
-    "prices": {},
+    "prices": {
+      "two-step-farm": {
+        "text": "Partners in Building's Houston page, checked Dec 15, 2026, shows Two Step Farm priced from the $900s.",
+        "sourceLabel": "Partners in Building Greater Houston",
+        "sourceUrl": "https://partnersinbuilding.com/greater-houston"
+      },
+      "bridgeland": {
+        "text": "Partners in Building's Houston page, checked Dec 15, 2026, shows Bridgeland priced from $1.2 million.",
+        "sourceLabel": "Partners in Building Greater Houston",
+        "sourceUrl": "https://partnersinbuilding.com/greater-houston"
+      },
+      "towne-lake": {
+        "text": "Partners in Building's Houston page, checked Dec 15, 2026, shows Towne Lake priced from $1.3 million and labels it final opportunities.",
+        "sourceLabel": "Partners in Building Greater Houston",
+        "sourceUrl": "https://partnersinbuilding.com/greater-houston"
+      },
+      "the-highlands": {
+        "text": "Partners in Building's Houston page, checked Dec 15, 2026, shows The Highlands priced from the $750s.",
+        "sourceLabel": "Partners in Building Greater Houston",
+        "sourceUrl": "https://partnersinbuilding.com/greater-houston"
+      },
+      "colton": {
+        "text": "Partners in Building's Houston page, checked Dec 15, 2026, shows COLTON priced from the $800s.",
+        "sourceLabel": "Partners in Building Greater Houston",
+        "sourceUrl": "https://partnersinbuilding.com/greater-houston"
+      },
+      "sienna": {
+        "text": "Partners in Building's Houston page, checked Dec 15, 2026, shows Sienna priced from $1.1 million.",
+        "sourceLabel": "Partners in Building Greater Houston",
+        "sourceUrl": "https://partnersinbuilding.com/greater-houston"
+      },
+      "legacy": {
+        "text": "Partners in Building's Houston page, checked Dec 15, 2026, shows Legacy priced from $1 million.",
+        "sourceLabel": "Partners in Building Greater Houston",
+        "sourceUrl": "https://partnersinbuilding.com/greater-houston"
+      },
+      "harvest-green": {
+        "text": "Partners in Building's Houston page, checked Dec 15, 2026, shows Harvest Green priced from $1.3 million.",
+        "sourceLabel": "Partners in Building Greater Houston",
+        "sourceUrl": "https://partnersinbuilding.com/greater-houston"
+      }
+    },
     "heroSrc": "/new-homes/colton/builders/partners-barrow.webp",
     "heroAlt": "Front of the Partners in Building home at 1934 Barrow Way, with 1934 on the house.",
     "heroWidth": 1600,
@@ -2000,8 +2508,15 @@ export const moreBuilderPages: BuilderPageData[] = [
     "styles": [
       "Ask Natalie which collections and homesite widths are still for sale in each community below."
     ],
-    "promoHeading": "Current incentives",
-    "promos": [],
+    "promoHeading": "Inventory incentives through December 31, 2026",
+    "promos": [
+      {
+        "title": "Up to $45,000 on select inventory",
+        "text": "McKinley Homes' Houston homepage says select inventory homes that can close on or before December 31, 2026 may receive up to $45,000 toward closing costs, a rate buydown, or other approved options. Two Step Farm was not on the builder site. Natalie is a REALTOR, not a lender.",
+        "sourceLabel": "McKinley Homes Houston",
+        "sourceUrl": "https://www.mckinleyhomeshouston.com/"
+      }
+    ],
     "disclosure": "Natalie is a REALTOR, not a lender, and she works with whatever lender the buyer chooses.",
     "faqs": [
       {
@@ -2010,7 +2525,7 @@ export const moreBuilderPages: BuilderPageData[] = [
       },
       {
         "question": "What incentive can I get on a McKinley Homes home?",
-        "answer": "Ask Natalie about current incentives. No current offer was found on the builder's site when this page was checked on Dec 15, 2026."
+        "answer": "The incentive section quotes only what the builder site printed on Dec 15, 2026. It can change. Natalie is a REALTOR, not a lender."
       },
       {
         "question": "Does Natalie charge buyers at McKinley Homes?",
@@ -2271,8 +2786,15 @@ export const moreBuilderPages: BuilderPageData[] = [
     "styles": [
       "Ask Natalie which collections and homesite widths are still for sale in each community below."
     ],
-    "promoHeading": "Current incentives",
-    "promos": [],
+    "promoHeading": "Rates printed on Houston community pages",
+    "promos": [
+      {
+        "title": "Community rate lines, with no shared end date",
+        "text": "Tri Pointe's community pages print rate lines and do not print one end date next to them. Woodson's Reserve prints an FHA 30-year fixed at 4.875% (5.950% APR). Bridgeland prints a 4.250% (6.789% APR) first-year rate on a conventional jumbo with a 2/1 buydown. Ask Natalie which line applies to the homesite. Natalie is a REALTOR, not a lender.",
+        "sourceLabel": "Tri Pointe Homes at Woodson's Reserve",
+        "sourceUrl": "https://www.tripointehomes.com/tx/houston/woodsons-reserve"
+      }
+    ],
     "disclosure": "Natalie is a REALTOR, not a lender, and she works with whatever lender the buyer chooses.",
     "faqs": [
       {
@@ -2281,7 +2803,7 @@ export const moreBuilderPages: BuilderPageData[] = [
       },
       {
         "question": "What incentive can I get on a Tri Pointe Homes home?",
-        "answer": "Ask Natalie about current incentives. No current offer was found on the builder's site when this page was checked on Dec 15, 2026."
+        "answer": "The incentive section quotes only what the builder site printed on Dec 15, 2026. It can change. Natalie is a REALTOR, not a lender."
       },
       {
         "question": "Does Natalie charge buyers at Tri Pointe Homes?",
@@ -2290,6 +2812,10 @@ export const moreBuilderPages: BuilderPageData[] = [
       {
         "question": "Is Natalie a lender?",
         "answer": "No. Natalie is a REALTOR, not a lender. She works with whatever lender the buyer chooses."
+      },
+      {
+        "question": "Where do the Tri Pointe Homes prices on this page come from?",
+        "answer": "Each price is copied from the builder's own site on Dec 15, 2026, and the line links to that page. A community that says Ask Natalie did not have a builder price on the page checked that day."
       }
     ],
     "offSite": [],
@@ -2297,7 +2823,33 @@ export const moreBuilderPages: BuilderPageData[] = [
     "sources": [],
     "lastChecked": "Dec 15, 2026",
     "priceMode": "verified",
-    "prices": {}
+    "prices": {
+      "woodsons-reserve": {
+        "text": "Tri Pointe's Woodson's Reserve page, checked Dec 15, 2026, says priced from the low $400s.",
+        "sourceLabel": "Tri Pointe Homes at Woodson's Reserve",
+        "sourceUrl": "https://www.tripointehomes.com/tx/houston/woodsons-reserve"
+      },
+      "bridgeland": {
+        "text": "Tri Pointe's Bridgeland page, checked Dec 15, 2026, says priced from the low $800s.",
+        "sourceLabel": "Tri Pointe Homes at Bridgeland",
+        "sourceUrl": "https://www.tripointehomes.com/tx/houston/bridgeland"
+      },
+      "oakhill-reserve": {
+        "text": "Tri Pointe's Oakhill Reserve page, checked Dec 15, 2026, says priced from the high $300s.",
+        "sourceLabel": "Tri Pointe Homes at Oakhill Reserve",
+        "sourceUrl": "https://www.tripointehomes.com/tx/houston/oakhill-reserve"
+      },
+      "sienna": {
+        "text": "Tri Pointe, checked Dec 15, 2026, shows Sienna 60-foot homes from the low $500s and 80-foot homes from the low $800s.",
+        "sourceLabel": "Tri Pointe Homes at Sienna",
+        "sourceUrl": "https://www.tripointehomes.com/tx/houston/sienna-60"
+      },
+      "harvest-green": {
+        "text": "Tri Pointe's Harvest Green page, checked Dec 15, 2026, says priced from the mid $900s.",
+        "sourceLabel": "Tri Pointe Homes at Harvest Green",
+        "sourceUrl": "https://www.tripointehomes.com/tx/houston/harvest-green"
+      }
+    }
   },
   {
     "slug": "brookfield-residential",
@@ -2312,8 +2864,15 @@ export const moreBuilderPages: BuilderPageData[] = [
     "styles": [
       "Ask Natalie which collections and homesite widths are still for sale in each community below."
     ],
-    "promoHeading": "Current incentives",
-    "promos": [],
+    "promoHeading": "The Way Home Sales Event",
+    "promos": [
+      {
+        "title": "3.49% in year one of a 5.49% buydown",
+        "text": "Brookfield's Houston pages print The Way Home Sales Event and rates as low as 3.49%. Contracts must be written from August 27, 2026 to December 31, 2026, on select quick move-in homes, using BRP Home Mortgage. The terms describe 3.49% as year one of a 5.49% fixed rate with a 2/1 buydown (5.521% APR). Gardenlight City Place was not on the Houston list. Natalie is a REALTOR, not a lender.",
+        "sourceLabel": "Brookfield Residential terms",
+        "sourceUrl": "https://stories.brookfieldresidential.com/national-campaign-terms-conditions"
+      }
+    ],
     "disclosure": "Natalie is a REALTOR, not a lender, and she works with whatever lender the buyer chooses.",
     "faqs": [
       {
@@ -2322,7 +2881,7 @@ export const moreBuilderPages: BuilderPageData[] = [
       },
       {
         "question": "What incentive can I get on a Brookfield Residential home?",
-        "answer": "Ask Natalie about current incentives. No current offer was found on the builder's site when this page was checked on Dec 15, 2026."
+        "answer": "The incentive section quotes only what the builder site printed on Dec 15, 2026. It can change. Natalie is a REALTOR, not a lender."
       },
       {
         "question": "Does Natalie charge buyers at Brookfield Residential?",
@@ -2331,6 +2890,10 @@ export const moreBuilderPages: BuilderPageData[] = [
       {
         "question": "Is Natalie a lender?",
         "answer": "No. Natalie is a REALTOR, not a lender. She works with whatever lender the buyer chooses."
+      },
+      {
+        "question": "Where do the Brookfield Residential prices on this page come from?",
+        "answer": "Each price is copied from the builder's own site on Dec 15, 2026, and the line links to that page. A community that says Ask Natalie did not have a builder price on the page checked that day."
       }
     ],
     "offSite": [],
@@ -2338,7 +2901,18 @@ export const moreBuilderPages: BuilderPageData[] = [
     "sources": [],
     "lastChecked": "Dec 15, 2026",
     "priceMode": "verified",
-    "prices": {}
+    "prices": {
+      "elyson": {
+        "text": "Brookfield's Elyson page, checked Dec 15, 2026, shows the lowest collection from $328,740.",
+        "sourceLabel": "Brookfield Residential at Elyson",
+        "sourceUrl": "https://www.brookfieldresidential.com/new-homes/texas/houston-area/katy/elyson"
+      },
+      "midline": {
+        "text": "Brookfield's Midline page, checked Dec 15, 2026, shows 40-foot homes from $417,990, 50-foot from $477,990, and 60-foot from $560,990.",
+        "sourceLabel": "Brookfield Residential at Midline",
+        "sourceUrl": "https://www.brookfieldresidential.com/new-homes/texas/houston-area/webster/midline"
+      }
+    }
   },
   {
     "slug": "del-webb",
@@ -2353,8 +2927,15 @@ export const moreBuilderPages: BuilderPageData[] = [
     "styles": [
       "Ask Natalie which collections and homesite widths are still for sale in each community below."
     ],
-    "promoHeading": "Current incentives",
-    "promos": [],
+    "promoHeading": "Bridgeland closing credit",
+    "promos": [
+      {
+        "title": "Up to $50,000 at Del Webb Bridgeland",
+        "text": "Del Webb Bridgeland says purchase agreements accepted between December 1, 2026 and December 31, 2026 can receive up to $50,000 at closing toward closing costs, prepaids, or selected options, excluding lot premiums. It cannot be combined or redeemed for cash. The about page returned a 404. The form authorizes PulteGroup and its affiliates. Natalie is a REALTOR, not a lender.",
+        "sourceLabel": "Del Webb Bridgeland",
+        "sourceUrl": "https://www.delwebb.com/homes/texas/houston/cypress/del-webb-bridgeland-211710"
+      }
+    ],
     "disclosure": "Natalie is a REALTOR, not a lender, and she works with whatever lender the buyer chooses.",
     "faqs": [
       {
@@ -2363,7 +2944,7 @@ export const moreBuilderPages: BuilderPageData[] = [
       },
       {
         "question": "What incentive can I get on a Del Webb home?",
-        "answer": "Ask Natalie about current incentives. No current offer was found on the builder's site when this page was checked on Dec 15, 2026."
+        "answer": "The incentive section quotes only what the builder site printed on Dec 15, 2026. It can change. Natalie is a REALTOR, not a lender."
       },
       {
         "question": "Does Natalie charge buyers at Del Webb?",
@@ -2372,6 +2953,10 @@ export const moreBuilderPages: BuilderPageData[] = [
       {
         "question": "Is Natalie a lender?",
         "answer": "No. Natalie is a REALTOR, not a lender. She works with whatever lender the buyer chooses."
+      },
+      {
+        "question": "Where do the Del Webb prices on this page come from?",
+        "answer": "Each price is copied from the builder's own site on Dec 15, 2026, and the line links to that page. A community that says Ask Natalie did not have a builder price on the page checked that day."
       }
     ],
     "offSite": [],
@@ -2379,7 +2964,13 @@ export const moreBuilderPages: BuilderPageData[] = [
     "sources": [],
     "lastChecked": "Dec 15, 2026",
     "priceMode": "verified",
-    "prices": {}
+    "prices": {
+      "bridgeland": {
+        "text": "Del Webb Bridgeland, checked Dec 15, 2026, shows homes at $414,990 and up.",
+        "sourceLabel": "Del Webb at Bridgeland",
+        "sourceUrl": "https://www.delwebb.com/homes/texas/houston/cypress/del-webb-bridgeland-211710"
+      }
+    }
   },
   {
     "slug": "fedrick-harris-estate-homes",
@@ -2388,14 +2979,21 @@ export const moreBuilderPages: BuilderPageData[] = [
     "title": "Fedrick Harris Estate Homes Houston | Natalie Pilkinton",
     "description": "Fedrick Harris Estate Homes on this site. Prices checked Dec 15, 2026. Natalie is a REALTOR, not a lender. Call (832) 981-5271. Ask Natalie which home fits.",
     "overview": [
-      "Fedrick Harris Estate Homes is named on community pages on this site. Ask Natalie for the company background, the current price, and any incentive.",
-      "This page does not add a price, a rate, or an incentive that was not printed on the builder's own site on Dec 15, 2026."
+      "Fedrick Harris Estate Homes is listed on Newmark Homes' website, including Bridgeland and COLTON. The prices below are the ones Newmark printed for those sections on Dec 15, 2026.",
+      "Ask Natalie how the visit is registered if the sales office uses the Newmark name."
     ],
     "styles": [
       "Ask Natalie which collections and homesite widths are still for sale in each community below."
     ],
-    "promoHeading": "Current incentives",
-    "promos": [],
+    "promoHeading": "Flex spending on Newmark's Fedrick Harris pages",
+    "promos": [
+      {
+        "title": "Up to $100,000 flex spending at COLTON",
+        "text": "Newmark's COLTON Fedrick Harris page prints up to $100,000 in flex spending. The Bridgeland page says to ask about up to $100,000. Newmark's Hometown Heroes page says $5,000 in 2026 for military, first responders, and educators. Natalie is a REALTOR, not a lender.",
+        "sourceLabel": "Newmark Homes at Fedrick Harris, COLTON",
+        "sourceUrl": "https://newmarkhomes.com/new-homes/houston/montgomery/fedrick-harris-estate-homes-colton"
+      }
+    ],
     "disclosure": "Natalie is a REALTOR, not a lender, and she works with whatever lender the buyer chooses.",
     "faqs": [
       {
@@ -2404,7 +3002,7 @@ export const moreBuilderPages: BuilderPageData[] = [
       },
       {
         "question": "What incentive can I get on a Fedrick Harris Estate Homes home?",
-        "answer": "Ask Natalie about current incentives. No current offer was found on the builder's site when this page was checked on Dec 15, 2026."
+        "answer": "The incentive section quotes only what the builder site printed on Dec 15, 2026. It can change. Natalie is a REALTOR, not a lender."
       },
       {
         "question": "Does Natalie charge buyers at Fedrick Harris Estate Homes?",
@@ -2413,6 +3011,10 @@ export const moreBuilderPages: BuilderPageData[] = [
       {
         "question": "Is Natalie a lender?",
         "answer": "No. Natalie is a REALTOR, not a lender. She works with whatever lender the buyer chooses."
+      },
+      {
+        "question": "Where do the Fedrick Harris Estate Homes prices on this page come from?",
+        "answer": "Each price is copied from the builder's own site on Dec 15, 2026, and the line links to that page. A community that says Ask Natalie did not have a builder price on the page checked that day."
       }
     ],
     "offSite": [],
@@ -2420,7 +3022,18 @@ export const moreBuilderPages: BuilderPageData[] = [
     "sources": [],
     "lastChecked": "Dec 15, 2026",
     "priceMode": "verified",
-    "prices": {}
+    "prices": {
+      "bridgeland": {
+        "text": "Newmark's Fedrick Harris at Bridgeland page, checked Dec 15, 2026, shows plans from $1,318,990.",
+        "sourceLabel": "Fedrick Harris at Bridgeland",
+        "sourceUrl": "https://newmarkhomes.com/new-homes/houston/cypress/fedrick-harris-estate-homes-bridgeland"
+      },
+      "colton": {
+        "text": "Newmark's Fedrick Harris at COLTON page, checked Dec 15, 2026, shows plans from $814,990.",
+        "sourceLabel": "Fedrick Harris at COLTON",
+        "sourceUrl": "https://newmarkhomes.com/new-homes/houston/montgomery/fedrick-harris-estate-homes-colton"
+      }
+    }
   },
   {
     "slug": "caldwell-homes",
@@ -2435,8 +3048,15 @@ export const moreBuilderPages: BuilderPageData[] = [
     "styles": [
       "Ask Natalie which collections and homesite widths are still for sale in each community below."
     ],
-    "promoHeading": "Current incentives",
-    "promos": [],
+    "promoHeading": "Season offer through December 31, 2026",
+    "promos": [
+      {
+        "title": "Up to 12% off at 55+ communities",
+        "text": "Caldwell Homes' homepage says up to 12% off the purchase price of a 55+ home, plus a 1% lower interest rate during the first year on qualifying to-be-built homes. The offer ends December 31, 2026. The page does not print an APR. Natalie is a REALTOR, not a lender.",
+        "sourceLabel": "Caldwell Homes",
+        "sourceUrl": "https://www.caldwellhomes.com/"
+      }
+    ],
     "disclosure": "Natalie is a REALTOR, not a lender, and she works with whatever lender the buyer chooses.",
     "faqs": [
       {
@@ -2445,7 +3065,7 @@ export const moreBuilderPages: BuilderPageData[] = [
       },
       {
         "question": "What incentive can I get on a Caldwell Homes home?",
-        "answer": "Ask Natalie about current incentives. No current offer was found on the builder's site when this page was checked on Dec 15, 2026."
+        "answer": "The incentive section quotes only what the builder site printed on Dec 15, 2026. It can change. Natalie is a REALTOR, not a lender."
       },
       {
         "question": "Does Natalie charge buyers at Caldwell Homes?",
@@ -2454,6 +3074,10 @@ export const moreBuilderPages: BuilderPageData[] = [
       {
         "question": "Is Natalie a lender?",
         "answer": "No. Natalie is a REALTOR, not a lender. She works with whatever lender the buyer chooses."
+      },
+      {
+        "question": "Where do the Caldwell Homes prices on this page come from?",
+        "answer": "Each price is copied from the builder's own site on Dec 15, 2026, and the line links to that page. A community that says Ask Natalie did not have a builder price on the page checked that day."
       }
     ],
     "offSite": [],
@@ -2461,7 +3085,18 @@ export const moreBuilderPages: BuilderPageData[] = [
     "sources": [],
     "lastChecked": "Dec 15, 2026",
     "priceMode": "verified",
-    "prices": {}
+    "prices": {
+      "towne-lake": {
+        "text": "Caldwell's Towne Lake page, checked Dec 15, 2026, shows the Cardinal plan from $448,600.",
+        "sourceLabel": "Caldwell Homes at Towne Lake",
+        "sourceUrl": "https://www.caldwellhomes.com/communities/towne-lake"
+      },
+      "the-highlands": {
+        "text": "Caldwell's Fairway Pines 55+ page, checked Dec 15, 2026, shows the Sunflower plan from $471,000. Another Highlands collection is labeled coming soon and has no starting price.",
+        "sourceLabel": "Caldwell Homes at The Highlands",
+        "sourceUrl": "https://www.caldwellhomes.com/communities/55-plus-the-highlands"
+      }
+    }
   },
   {
     "slug": "bavaria-builders",
@@ -2707,8 +3342,15 @@ export const moreBuilderPages: BuilderPageData[] = [
     "styles": [
       "Ask Natalie which collections and homesite widths are still for sale in each community below."
     ],
-    "promoHeading": "Current incentives",
-    "promos": [],
+    "promoHeading": "December incentives",
+    "promos": [
+      {
+        "title": "Offers through December 31, 2026",
+        "text": "Tricoast's December page says to-be-built homes include $7,500 toward closing costs, 50% off eligible structural and design center selections, and an extra $5,000 design center bonus for the first five qualifying buyers. Contract by December 31, 2026. Move-in ready homes are printed as 4.49% in year 1 and 5.99% in years 2 through 30, plus $5,000 toward closing costs. The retrieved text does not print an APR. Natalie is a REALTOR, not a lender.",
+        "sourceLabel": "Tricoast Homes December offers",
+        "sourceUrl": "https://www.tricoasthomes.com/special-offers/build-a-season-of-traditions"
+      }
+    ],
     "disclosure": "Natalie is a REALTOR, not a lender, and she works with whatever lender the buyer chooses.",
     "faqs": [
       {
@@ -2717,7 +3359,7 @@ export const moreBuilderPages: BuilderPageData[] = [
       },
       {
         "question": "What incentive can I get on a Tricoast Homes home?",
-        "answer": "Ask Natalie about current incentives. No current offer was found on the builder's site when this page was checked on Dec 15, 2026."
+        "answer": "The incentive section quotes only what the builder site printed on Dec 15, 2026. It can change. Natalie is a REALTOR, not a lender."
       },
       {
         "question": "Does Natalie charge buyers at Tricoast Homes?",
@@ -2726,6 +3368,10 @@ export const moreBuilderPages: BuilderPageData[] = [
       {
         "question": "Is Natalie a lender?",
         "answer": "No. Natalie is a REALTOR, not a lender. She works with whatever lender the buyer chooses."
+      },
+      {
+        "question": "Where do the Tricoast Homes prices on this page come from?",
+        "answer": "Each price is copied from the builder's own site on Dec 15, 2026, and the line links to that page. A community that says Ask Natalie did not have a builder price on the page checked that day."
       }
     ],
     "offSite": [],
@@ -2733,7 +3379,13 @@ export const moreBuilderPages: BuilderPageData[] = [
     "sources": [],
     "lastChecked": "Dec 15, 2026",
     "priceMode": "verified",
-    "prices": {}
+    "prices": {
+      "brookewater": {
+        "text": "Tricoast's Brookewater page, checked Dec 15, 2026, says homes are from the mid $300s. Marvida is named and has no starting price on that check.",
+        "sourceLabel": "Tricoast Homes at Brookewater",
+        "sourceUrl": "https://www.tricoasthomes.com/communities/rosenberg-tx/brookewater"
+      }
+    }
   },
   {
     "slug": "hamilton-thomas-homes",
@@ -2789,8 +3441,15 @@ export const moreBuilderPages: BuilderPageData[] = [
     "styles": [
       "Ask Natalie which collections and homesite widths are still for sale in each community below."
     ],
-    "promoHeading": "Current incentives",
-    "promos": [],
+    "promoHeading": "12 days of Christmas discounts",
+    "promos": [
+      {
+        "title": "Extra discount through December 25, 2026",
+        "text": "Long Lake's promotions page prints up to $25,000 additional discount on inventory homes and up to $30,000 additional discount on dirt and build jobs, through December 25, 2026. Not all communities qualify. Marvida was not on the community list checked that day. Natalie is a REALTOR, not a lender.",
+        "sourceLabel": "Long Lake promotions",
+        "sourceUrl": "https://www.longlakeltd.com/promotions/"
+      }
+    ],
     "disclosure": "Natalie is a REALTOR, not a lender, and she works with whatever lender the buyer chooses.",
     "faqs": [
       {
@@ -2799,7 +3458,7 @@ export const moreBuilderPages: BuilderPageData[] = [
       },
       {
         "question": "What incentive can I get on a Long Lake home?",
-        "answer": "Ask Natalie about current incentives. No current offer was found on the builder's site when this page was checked on Dec 15, 2026."
+        "answer": "The incentive section quotes only what the builder site printed on Dec 15, 2026. It can change. Natalie is a REALTOR, not a lender."
       },
       {
         "question": "Does Natalie charge buyers at Long Lake?",
@@ -2865,14 +3524,21 @@ export const moreBuilderPages: BuilderPageData[] = [
     "title": "Empire Homes new homes near Houston | Natalie Pilkinton",
     "description": "Empire Homes on this Houston site, with prices checked Dec 15, 2026. Natalie is a REALTOR, not a lender. Call (832) 981-5271. Ask Natalie which home fits.",
     "overview": [
-      "Empire Homes is named on community pages on this site. Ask Natalie for the company background, the current price, and any incentive.",
-      "This page does not add a price, a rate, or an incentive that was not printed on the builder's own site on Dec 15, 2026."
+      "A July 14, 2025 release on empirehomes.com says Empire Communities rebranded to Empire Homes. It says the company has built over 38,000 homes since 1993.",
+      "The Houston Smart Move page announces a sales event through the end of the year and does not print a dollar amount or a rate."
     ],
     "styles": [
       "Ask Natalie which collections and homesite widths are still for sale in each community below."
     ],
-    "promoHeading": "Current incentives",
-    "promos": [],
+    "promoHeading": "Smart Move Sales Event",
+    "promos": [
+      {
+        "title": "Smart Move Sales Event, no dollar amount printed",
+        "text": "Empire Homes' Houston Smart Move page says the sales event is available through the end of the year. The text checked Dec 15, 2026 does not print a dollar amount or an interest rate. Ask Natalie for the written amount. A July 14, 2025 release says Empire Communities rebranded to Empire Homes, and empirecommunities.com redirects there.",
+        "sourceLabel": "Empire Homes Smart Move, Houston",
+        "sourceUrl": "https://empirehomes.com/us/texas/houston/smart-move-campaign/"
+      }
+    ],
     "disclosure": "Natalie is a REALTOR, not a lender, and she works with whatever lender the buyer chooses.",
     "faqs": [
       {
@@ -2881,7 +3547,7 @@ export const moreBuilderPages: BuilderPageData[] = [
       },
       {
         "question": "What incentive can I get on a Empire Homes home?",
-        "answer": "Ask Natalie about current incentives. No current offer was found on the builder's site when this page was checked on Dec 15, 2026."
+        "answer": "The incentive section quotes only what the builder site printed on Dec 15, 2026. It can change. Natalie is a REALTOR, not a lender."
       },
       {
         "question": "Does Natalie charge buyers at Empire Homes?",
@@ -2890,6 +3556,10 @@ export const moreBuilderPages: BuilderPageData[] = [
       {
         "question": "Is Natalie a lender?",
         "answer": "No. Natalie is a REALTOR, not a lender. She works with whatever lender the buyer chooses."
+      },
+      {
+        "question": "Where do the Empire Homes prices on this page come from?",
+        "answer": "Each price is copied from the builder's own site on Dec 15, 2026, and the line links to that page. A community that says Ask Natalie did not have a builder price on the page checked that day."
       }
     ],
     "offSite": [],
@@ -2897,7 +3567,13 @@ export const moreBuilderPages: BuilderPageData[] = [
     "sources": [],
     "lastChecked": "Dec 15, 2026",
     "priceMode": "verified",
-    "prices": {}
+    "prices": {
+      "the-george": {
+        "text": "Empire Homes' Richmond page, checked Dec 15, 2026, shows The George starting from $400,000. The Dellrose page did not print a starting price.",
+        "sourceLabel": "Empire Homes Houston",
+        "sourceUrl": "https://empirehomes.com/us/texas/houston/richmond/"
+      }
+    }
   },
   {
     "slug": "legend-homes",
@@ -3106,8 +3782,15 @@ export const moreBuilderPages: BuilderPageData[] = [
     "styles": [
       "Ask Natalie which collections and homesite widths are still for sale in each community below."
     ],
-    "promoHeading": "Current incentives",
-    "promos": [],
+    "promoHeading": "Homepage rate banner",
+    "promos": [
+      {
+        "title": "Banner rates, with no APR printed",
+        "text": "Colina Homes' homepage banner prints rates starting at 5.25%, no interest for 6 months, homes starting at $190,990, and a $500 earnest money deposit. It does not print an APR, a lender, or an end date. Natalie is a REALTOR, not a lender.",
+        "sourceLabel": "Colina Homes",
+        "sourceUrl": "https://www.colinahomes.com/"
+      }
+    ],
     "disclosure": "Natalie is a REALTOR, not a lender, and she works with whatever lender the buyer chooses.",
     "faqs": [
       {
@@ -3116,7 +3799,7 @@ export const moreBuilderPages: BuilderPageData[] = [
       },
       {
         "question": "What incentive can I get on a Colina Homes home?",
-        "answer": "Ask Natalie about current incentives. No current offer was found on the builder's site when this page was checked on Dec 15, 2026."
+        "answer": "The incentive section quotes only what the builder site printed on Dec 15, 2026. It can change. Natalie is a REALTOR, not a lender."
       },
       {
         "question": "Does Natalie charge buyers at Colina Homes?",
@@ -3125,6 +3808,10 @@ export const moreBuilderPages: BuilderPageData[] = [
       {
         "question": "Is Natalie a lender?",
         "answer": "No. Natalie is a REALTOR, not a lender. She works with whatever lender the buyer chooses."
+      },
+      {
+        "question": "Where do the Colina Homes prices on this page come from?",
+        "answer": "Each price is copied from the builder's own site on Dec 15, 2026, and the line links to that page. A community that says Ask Natalie did not have a builder price on the page checked that day."
       }
     ],
     "offSite": [],
@@ -3132,7 +3819,13 @@ export const moreBuilderPages: BuilderPageData[] = [
     "sources": [],
     "lastChecked": "Dec 15, 2026",
     "priceMode": "verified",
-    "prices": {}
+    "prices": {
+      "balmoral": {
+        "text": "Colina's Balmoral East floor plans page, checked Dec 15, 2026, shows plan 1412 starting at $282,990. The homepage $190,990 line is not labeled as the Balmoral price.",
+        "sourceLabel": "Colina Homes at Balmoral East",
+        "sourceUrl": "https://www.colinahomes.com/balmoral-east-floor-plans"
+      }
+    }
   },
   {
     "slug": "new-home-co",
