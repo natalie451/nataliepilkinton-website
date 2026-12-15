@@ -254,7 +254,7 @@ export const moreBuilderPages: BuilderPageData[] = [
     "description": "Highland Homes on this Houston site, with prices checked Dec 15, 2026. Natalie is a REALTOR, not a lender. Call (832) 981-5271. Ask Natalie which home fits.",
     "overview": [
       "Highland Homes publishes a Houston community list at highlandhomes.com/houston. On Dec 15, 2026 that list showed price ranges for the neighborhoods linked below that were on the list. Sienna is named on this site and was not on that Highland list, so that price says Ask Natalie.",
-      "The Houston page also prints Up to $75K in Savings and links a details file. That file did not open on Dec 15, 2026."
+      "The Houston page prints Up to $75K in Savings. The details graphic says Season of Traditions, October 19 through December 31, 2026, with $25,000 toward home features, $25,000 toward design studio options, and $25,000 toward closing costs. That graphic does not include a readable footnote, rate, APR, or lender name."
     ],
     "styles": [
       "Each Highland price on this page is the low and high figure Highland printed for that community. It is a range, not a quote for one homesite.",
@@ -264,7 +264,7 @@ export const moreBuilderPages: BuilderPageData[] = [
     "promos": [
       {
         "title": "Up to $75K in Savings",
-        "text": "Highland Homes' Houston page prints Up to $75K in Savings and links a details file. The file did not open on Dec 15, 2026, so this page does not repeat a dollar split that was not readable that day. Ask Natalie for the written terms before you sign. Natalie is a REALTOR, not a lender.",
+        "text": "Highland Homes' Houston page prints Up to $75K in Savings. The details graphic says Season of Traditions, October 19 through December 31, 2026: up to $75,000, split as $25,000 toward home features, $25,000 toward design studio options, and $25,000 toward closing costs. The graphic does not include a readable footnote, rate, APR, or lender name. Ask Natalie for the written terms before you sign. Natalie is a REALTOR, not a lender.",
         "sourceLabel": "Highland Homes Houston",
         "sourceUrl": "https://www.highlandhomes.com/houston"
       }
@@ -672,7 +672,7 @@ export const moreBuilderPages: BuilderPageData[] = [
     "promos": [
       {
         "title": "The offer on the page Village Builders redirects to",
-        "text": "Lennar's Houston End of Year Savings page prints a promotional FHA 5/1 ARM rate of 4.25% (7.466% APR). It says the rate stays fixed for five years and can adjust once a year after that. The purchase agreement must be signed between December 14, 2026 and December 20, 2026, and the home must close and fully fund on or before January 29, 2027. The interest rate offer requires Lennar Mortgage. Lennar says use of Lennar Mortgage is not required to purchase a home. Natalie is a REALTOR, not a lender.",
+        "text": "Lennar's Houston End of Year Savings page, which villagebuilders.com redirected to on Dec 15, 2026, prints a promotional FHA 5/1 ARM rate of 4.25% (7.466% APR), up to 50% off the earnest money deposit (not to exceed $7,500), up to a $40,000 price reduction, and a move-in ready appliance package valued at no more than $915. The agreement must be signed between December 14, 2026 and December 20, 2026, and the home must close and fully fund on or before January 29, 2027. The interest rate offer requires Lennar Mortgage. Use of Lennar Mortgage is not required to purchase a home. Natalie is a REALTOR, not a lender.",
         "sourceLabel": "Lennar End of Year Savings, Houston",
         "sourceUrl": "https://www.lennar.com/new-homes/texas/houston/promo/houlen_endofyear26"
       }
@@ -777,7 +777,7 @@ export const moreBuilderPages: BuilderPageData[] = [
     "promos": [
       {
         "title": "Rates and savings on the Houston event page",
-        "text": "Coventry's Houston sales event page says low rates starting at 3.99% (5.899% APR) on select homes, monthly payments starting as low as $708, and save up to $275,000 on select homes. It says terms and conditions apply and to contact Coventry for details. The Houston communities banner on the same site says interest rates starting at 2.99% (5.959% APR) when financing through Jet HomeLoans, and it points readers to the sales event page for full details. Natalie is a REALTOR, not a lender.",
+        "text": "Coventry's Houston sales event page says low rates starting at 3.99% (5.899% APR) on select homes, monthly payments starting as low as $708, and save up to $275,000 on select homes. The Jet footnote describes the 3.99% example as an FHA 5-year adjustable rate on a $400,000 price, fixed for 5 years and then adjusting once a year. It says the buyer is not required to use Jet HomeLoans to buy the home, but must use Jet to receive the incentives. It is for select inventory, and the contract must be written and closed by December 31, 2026. The Houston banner also prints 2.99% (5.959% APR) when financing through Jet. Natalie is a REALTOR, not a lender.",
         "sourceLabel": "Coventry Homes Houston sales event",
         "sourceUrl": "https://www.coventryhomes.com/houston/sales-event-listing/"
       }
@@ -971,8 +971,8 @@ export const moreBuilderPages: BuilderPageData[] = [
     "title": "Lennar new home communities around Houston | Natalie",
     "description": "Lennar communities on this site. Prices and offers were checked on the builder site on Dec 15, 2026. Natalie is a REALTOR, not a lender. Call (832) 981-5271.",
     "overview": [
-      "Lennar's Houston End of Year Savings page is the offer checked for this guide on Dec 15, 2026. The page lists select move-in ready homes with their own prices. Those house prices are not repeated here as a community starting price.",
-      "Ask Natalie for the plan and the current price in a specific community. Natalie is a REALTOR, not a lender."
+      "Lennar's Houston End of Year Savings page is the offer checked for this guide on Dec 15, 2026. Community ranges below are the ones Lennar printed for neighborhoods this site also names. Tavola, Pomona, and Jordan Ranch were not on Lennar's Houston list that day.",
+      "Lennar prints The Grand Prairie in Hockley. This site files that community under Waller. Ask Natalie which address matches the homesite."
     ],
     "styles": [
       "The savings page is for select homes in greater Houston. A price on one inventory home is not the starting price for every Lennar section.",
@@ -982,7 +982,7 @@ export const moreBuilderPages: BuilderPageData[] = [
     "promos": [
       {
         "title": "FHA 5/1 ARM on select Houston homes",
-        "text": "Lennar's Houston End of Year Savings page prints a promotional FHA 5/1 ARM rate of 4.25% (7.466% APR). It says the rate stays fixed for five years and can adjust once a year after that, and that the APR is achieved by Lennar-paid discount points. The buyer must sign and deliver the purchase agreement between December 14, 2026 and December 20, 2026, and the home must close and fully fund on or before January 29, 2027. The offer is on select homes in greater Houston, it may not be combined with other promotions, and the interest rate offer requires financing through Lennar Mortgage, LLC. The page also says use of Lennar Mortgage is not required to purchase a home. Natalie is a REALTOR, not a lender.",
+        "text": "Lennar's Houston End of Year Savings page prints a promotional FHA 5/1 ARM rate of 4.25% (7.466% APR), up to 50% off the earnest money deposit (not to exceed $7,500), up to a $40,000 price reduction, and a move-in ready appliance package with an approximate retail value not to exceed $915. The rate stays fixed for five years and can adjust once a year after that. The APR is achieved by Lennar-paid discount points. The buyer must sign and deliver the purchase agreement between December 14, 2026 and December 20, 2026, and the home must close and fully fund on or before January 29, 2027. The rate example uses a $200,990 price, at least 3.50% down, and a minimum credit score of 680. The interest rate offer requires Lennar Mortgage. Use of Lennar Mortgage is not required to purchase a home. Natalie is a REALTOR, not a lender.",
         "sourceLabel": "Lennar End of Year Savings, Houston",
         "sourceUrl": "https://www.lennar.com/new-homes/texas/houston/promo/houlen_endofyear26"
       }
@@ -1004,6 +1004,10 @@ export const moreBuilderPages: BuilderPageData[] = [
       {
         "question": "Is Natalie a lender?",
         "answer": "No. Natalie is a REALTOR, not a lender. She works with whatever lender the buyer chooses."
+      },
+      {
+        "question": "Where do the Lennar prices on this page come from?",
+        "answer": "Each price is copied from the builder's own site on Dec 15, 2026, and the line links to that page. A community that says Ask Natalie did not have a builder price on the page checked that day."
       }
     ],
     "offSite": [],
@@ -1016,7 +1020,38 @@ export const moreBuilderPages: BuilderPageData[] = [
     ],
     "lastChecked": "Dec 15, 2026",
     "priceMode": "verified",
-    "prices": {}
+    "prices": {
+      "the-grand-prairie": {
+        "text": "Lennar's Grand Prairie page, checked Dec 15, 2026, shows $206,990 to $386,990 and prints the city as Hockley.",
+        "sourceLabel": "Lennar at The Grand Prairie",
+        "sourceUrl": "https://www.lennar.com/new-homes/texas/houston/hockley/the-grand-prairie"
+      },
+      "artavia": {
+        "text": "Lennar's ARTAVIA page, checked Dec 15, 2026, shows $336,990 to $422,990.",
+        "sourceLabel": "Lennar at ARTAVIA",
+        "sourceUrl": "https://www.lennar.com/new-homes/texas/houston/conroe/artavia"
+      },
+      "bridgeland": {
+        "text": "Lennar's Bridgeland page, checked Dec 15, 2026, shows $282,990 to $815,990.",
+        "sourceLabel": "Lennar at Bridgeland",
+        "sourceUrl": "https://www.lennar.com/new-homes/texas/houston/cypress/bridgeland"
+      },
+      "the-highlands": {
+        "text": "Lennar's Highlands page, checked Dec 15, 2026, shows $447,990 to $520,990.",
+        "sourceLabel": "Lennar at The Highlands",
+        "sourceUrl": "https://www.lennar.com/new-homes/texas/houston/porter/the-highlands"
+      },
+      "reserve-at-huntsville": {
+        "text": "Lennar's Reserve at Huntsville page, checked Dec 15, 2026, shows $186,990 to $232,990.",
+        "sourceLabel": "Lennar at The Reserve at Huntsville",
+        "sourceUrl": "https://www.lennar.com/new-homes/texas/houston/huntsville/the-reserve-at-huntsville"
+      },
+      "sila": {
+        "text": "Lennar's Sila page, checked Dec 15, 2026, shows $144,990 to $304,990.",
+        "sourceLabel": "Lennar at Sila",
+        "sourceUrl": "https://www.lennar.com/new-homes/texas/houston/huffman/sila"
+      }
+    }
   },
   {
     "slug": "brohn-homes",
@@ -1394,15 +1429,22 @@ export const moreBuilderPages: BuilderPageData[] = [
     "title": "Beazer Homes new homes near Houston | Natalie Pilkinton",
     "description": "Beazer Homes on this Houston site, with prices checked Dec 15, 2026. Natalie is a REALTOR, not a lender. Call (832) 981-5271. Ask Natalie which home fits.",
     "overview": [
-      "On Dec 15, 2026, the Beazer Houston address at beazer.com/houston-TX redirected to Coventry Homes' Houston community page. This site still names Beazer on the community pages linked below.",
-      "Ask Natalie which of those sections are still selling under the Beazer name, and for the current price. This page does not copy Coventry prices onto Beazer."
+      "On Dec 15, 2026, beazer.com redirected to Dream Finders Homes. Dream Finders says Beazer Homes is now part of the Dream Finders Homes family. Coventry's about page says Beazer Homes in Texas is now Coventry Homes, a Dream Finders Homes company.",
+      "This site still names Beazer on the community pages below. Coventry prices are not copied here. Ask Natalie which sections are still selling under the Beazer name."
     ],
     "styles": [
       "Ask Natalie which Beazer collection, if any, is still open in each community below.",
-      "A Beazer incentive was not readable on a Beazer page on Dec 15, 2026 because that Houston address redirected away from Beazer."
+      "Beazer.com no longer prints Houston community prices. The Houston address opens Coventry's Houston list."
     ],
-    "promoHeading": "Current incentives",
-    "promos": [],
+    "promoHeading": "Dream Finders sales event",
+    "promos": [
+      {
+        "title": "2.99% (5.959% APR) with Jet HomeLoans",
+        "text": "The Dream Finders sales event page, which beazer.com/SalesEvent opened on Dec 15, 2026, prints interest rates starting at 2.99% (5.959% APR) when financing through Jet HomeLoans. The page does not print a longer rate example, a closing deadline, or a dollar incentive under that line. Its market list includes Houston (Coventry Homes). Natalie is a REALTOR, not a lender.",
+        "sourceLabel": "Dream Finders Homes sales event",
+        "sourceUrl": "https://dreamfindershomes.com/sales-event/"
+      }
+    ],
     "disclosure": "Natalie is a REALTOR, not a lender, and she works with whatever lender the buyer chooses.",
     "faqs": [
       {
@@ -1411,7 +1453,7 @@ export const moreBuilderPages: BuilderPageData[] = [
       },
       {
         "question": "What incentive can I get on a Beazer Homes home?",
-        "answer": "Ask Natalie about current incentives. No current offer was found on the builder's site when this page was checked on Dec 15, 2026."
+        "answer": "The incentive section quotes only what the builder site printed on Dec 15, 2026. It can change. Natalie is a REALTOR, not a lender."
       },
       {
         "question": "Does Natalie charge buyers at Beazer Homes?",
