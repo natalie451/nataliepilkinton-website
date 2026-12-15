@@ -6,6 +6,7 @@ import { marketUpdates } from "@/lib/content/market-updates";
 import { getListingSlugs } from "@/lib/listings";
 import { getPodcastEpisodeIndex } from "@/lib/content/podcastEpisodes";
 import { isPlaceholderPath } from "@/lib/seo/placeholders";
+import { builderPages } from "@/lib/data/builderPages";
 import { newHomeLastModified, newHomePaths } from "@/lib/data/newHomes";
 import { joinTeamContentDate } from "@/lib/content/joinTeam";
 import { relocationPublicPaths } from "@/lib/content/relocation";
@@ -108,6 +109,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const entries: Entry[] = [
     ...staticPaths.map((path) => ({ path, lastModified: parseDate(staticContentDates[path]) })),
     ...newHomePaths().map((path) => ({ path, lastModified: parseDate(newHomeLastModified(path)) })),
+    ...builderPages.map((builder) => ({
+      path: `/new-homes/builders/${builder.slug}`,
+      lastModified: parseDate(builder.lastChecked === "Dec 15, 2026" ? "2026-12-15" : newHomeLastModified(`/new-homes/builders/${builder.slug}`)),
+    })),
     ...blogCategories.map((category) => ({ path: `/blog/${category}` })),
     ...getAllBlogFilePosts().map((post) => ({
       path: `/blog/${post.category}/${post.slug}`,

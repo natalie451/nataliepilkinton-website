@@ -1,10 +1,11 @@
+import type { ReactNode } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { PhotoCredit } from "@/components/new-homes/PhotoCredit";
 import { Button } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 import { builderHomePhoto } from "@/lib/data/builderHomePhotos";
-import { builderPagePath } from "@/lib/data/builderPages";
+import { builderLinkNames, builderPagePath } from "@/lib/data/builderPages";
 import { siteConfig } from "@/lib/data/navigation";
 import type { NewHomeCommunity } from "@/lib/data/newHomes";
 import {
@@ -15,6 +16,41 @@ import {
   unmatchedPromos,
   type BuilderPromo,
 } from "@/lib/data/builderPromotions";
+
+function linkBuilderDetail(detail: string) {
+  const names = builderLinkNames().filter((name) => detail.includes(name));
+  if (names.length === 0) return detail;
+  const pattern = new RegExp(names.map(escapeRegExp).join("|"), "g");
+  const parts: ReactNode[] = [];
+  let cursor = 0;
+  for (const match of detail.matchAll(pattern)) {
+    const name = match[0];
+    const index = match.index ?? 0;
+    const before = detail[index - 1];
+    const after = detail[index + name.length];
+    if (isNameChar(before) || isNameChar(after)) continue;
+    const href = builderPagePath(name);
+    if (!href) continue;
+    if (index > cursor) parts.push(detail.slice(cursor, index));
+    parts.push(
+      <Link key={`${name}-${index}`} href={href} className="font-semibold text-blue">
+        {name}
+      </Link>,
+    );
+    cursor = index + name.length;
+  }
+  if (cursor === 0) return detail;
+  if (cursor < detail.length) parts.push(detail.slice(cursor));
+  return parts;
+}
+
+function escapeRegExp(value: string) {
+  return value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+}
+
+function isNameChar(value: string | undefined) {
+  return Boolean(value && /[A-Za-z0-9]/.test(value));
+}
 
 export function incentivesAvailable(slug: string) {
   return promosForCommunity(slug).length > 0;
@@ -87,7 +123,7 @@ export function BuildersInCommunity({ community }: { community: NewHomeCommunity
                       builder.name
                     )}
                   </h3>
-                  <p className="mb-0 text-gray-dark">{builder.detail}</p>
+                  <p className="mb-0 text-gray-dark">{linkBuilderDetail(builder.detail)}</p>
                   {promos.map((promo) => (
                     <IncentiveBlock key={promo.text.slice(0, 40)} promo={promo} />
                   ))}

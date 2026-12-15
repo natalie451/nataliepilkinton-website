@@ -1,6 +1,7 @@
 import { formatCityList, serviceAreas, serviceRegion, siteConfig } from "@/lib/data/navigation";
 import { joinTeamLlmsLine } from "@/lib/content/joinTeam";
 import { podcastShow } from "@/lib/data/podcast";
+import { builderPages } from "@/lib/data/builderPages";
 import { newHomeCities, newHomeCommunities } from "@/lib/data/newHomes";
 import { relocationLlmsPages } from "@/lib/content/relocation";
 
@@ -183,11 +184,11 @@ function newHomesLines() {
     `${siteConfig.siteUrl}/new-homes`,
     "Hub for new construction across Greater Houston. Cities are grouped by region.",
     `${siteConfig.siteUrl}/new-homes/builders`,
-    "Toll Brothers and Perry Homes guides, with links to community pages on this site.",
-    `${siteConfig.siteUrl}/new-homes/builders/toll-brothers`,
-    "Toll Brothers around Houston. Year-End Savings Event checked December 10, 2026. Natalie is a REALTOR, not a lender.",
-    `${siteConfig.siteUrl}/new-homes/builders/perry-homes`,
-    "Perry Homes around Houston. Year End Sales Event checked December 10, 2026. Natalie is a REALTOR, not a lender.",
+    "Builder guides for Greater Houston, with links to community pages on this site. Natalie is a REALTOR, not a lender.",
+    ...builderPages.map(
+      (builder) =>
+        `${siteConfig.siteUrl}/new-homes/builders/${builder.slug}\n${builder.name} around Houston. Last checked ${builder.lastChecked ?? "December 10, 2026"}. Natalie is a REALTOR, not a lender.`,
+    ),
     ...newHomeCities.map(
       (city) =>
         `${siteConfig.siteUrl}/new-homes/${city.slug}\nNew homes in ${city.name}, TX. ${city.headline}`,
