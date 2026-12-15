@@ -15,6 +15,8 @@ import {
   builderPages,
   getBuilderPage,
   onSiteBuilderCommunities,
+  type BuilderPageData,
+  type OnSiteBuilderCommunity,
 } from "@/lib/data/builderPages";
 import { siteConfig } from "@/lib/data/navigation";
 import { buildMetadata } from "@/lib/seo/metadata";
@@ -44,6 +46,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
     path: `/new-homes/builders/${builder.slug}`,
     image: builder.heroSrc,
     imageAlt: builder.heroAlt,
+    absoluteTitle: true,
   });
 }
 
@@ -56,6 +59,8 @@ export default async function BuilderPage({ params }: { params: Promise<Params> 
   const listed = onSiteBuilderCommunities(builder.name);
   const active = listed.filter((item) => !item.stale);
   const stale = listed.filter((item) => item.stale);
+  const lastChecked = builder.lastChecked ?? "December 10, 2026";
+  const verifiedPrices = builder.priceMode === "verified";
 
   const pageSchema = {
     "@context": "https://schema.org",
@@ -76,14 +81,16 @@ export default async function BuilderPage({ params }: { params: Promise<Params> 
         ]}
       />
       <section className="relative isolate flex min-h-[70vh] items-end overflow-hidden bg-blue text-cream">
-        <Image
-          src={builder.heroSrc}
-          alt={builder.heroAlt}
-          fill
-          priority
-          sizes="100vw"
-          className="object-cover"
-        />
+        {builder.heroSrc && builder.heroAlt ? (
+          <Image
+            src={builder.heroSrc}
+            alt={builder.heroAlt}
+            fill
+            priority
+            sizes="100vw"
+            className="object-cover"
+          />
+        ) : null}
         <div className="absolute inset-0 bg-gradient-to-t from-[#0a1a33] via-[#0a1a33]/80 to-[#0a1a33]/30" />
         <Container className="relative z-10 py-3xl">
           <p className="mb-sm text-xs font-semibold uppercase tracking-[0.16em] text-cream">{builder.eyebrow}</p>
@@ -99,18 +106,24 @@ export default async function BuilderPage({ params }: { params: Promise<Params> 
               Tour with Natalie
             </Button>
           </div>
-          <p className="mb-0 text-xs text-cream/85">
-            Image:{" "}
-            <a
-              href={builder.heroCreditUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="underline underline-offset-2"
-              style={{ color: "#faf6ec" }}
-            >
-              {builder.heroCredit}
-            </a>
-          </p>
+          {builder.heroSrc && builder.heroCredit && builder.heroCreditUrl ? (
+            <p className="mb-0 text-xs text-cream/85">
+              Image:{" "}
+              <a
+                href={builder.heroCreditUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline underline-offset-2"
+                style={{ color: "#faf6ec" }}
+              >
+                {builder.heroCredit}
+              </a>
+            </p>
+          ) : (
+            <p className="mb-0 text-xs text-cream/85">
+              No home photo is shown here. Ask Natalie if you want pictures before you tour.
+            </p>
+          )}
         </Container>
       </section>
 
@@ -123,7 +136,7 @@ export default async function BuilderPage({ params }: { params: Promise<Params> 
             </p>
           ))}
           <p className="text-sm text-gray-dark">
-            Checked December 10, 2026. Prices and offers change. Confirm them on the builder&apos;s page before you sign a contract.
+            Last checked {lastChecked}. Prices and offers change. Confirm them on the builder&apos;s page before you sign a contract.
           </p>
         </Container>
       </Section>
@@ -142,18 +155,24 @@ export default async function BuilderPage({ params }: { params: Promise<Params> 
       <Section>
         <Container className="max-w-[48rem]">
           <h2>{builder.promoHeading}</h2>
-          <p className="text-sm font-semibold text-navy">Last checked: December 10, 2026</p>
-          <div className="flex flex-col gap-md">
-            {builder.promos.map((promo) => (
-              <article key={promo.title} className="rounded-xs border border-gray-light bg-cream p-lg">
-                <h3 className="mt-0 text-navy">{promo.title}</h3>
-                <p className="text-gray-dark">{promo.text}</p>
-                <a href={promo.sourceUrl} target="_blank" rel="noopener noreferrer" className="font-semibold text-blue">
-                  {promo.sourceLabel}
-                </a>
-              </article>
-            ))}
-          </div>
+          <p className="text-sm font-semibold text-navy">Last checked {lastChecked}</p>
+          {builder.promos.length > 0 ? (
+            <div className="flex flex-col gap-md">
+              {builder.promos.map((promo) => (
+                <article key={promo.title} className="rounded-xs border border-gray-light bg-cream p-lg">
+                  <h3 className="mt-0 text-navy">{promo.title}</h3>
+                  <p className="text-gray-dark">{promo.text}</p>
+                  {promo.sourceUrl && promo.sourceLabel ? (
+                    <a href={promo.sourceUrl} target="_blank" rel="noopener noreferrer" className="font-semibold text-blue">
+                      {promo.sourceLabel}
+                    </a>
+                  ) : null}
+                </article>
+              ))}
+            </div>
+          ) : (
+            <p className="text-navy">Ask Natalie about current incentives</p>
+          )}
           <div className="mt-lg rounded-xs border border-blue bg-white p-lg">
             <p className="mb-0 text-navy">{builder.disclosure}</p>
           </div>
@@ -164,7 +183,9 @@ export default async function BuilderPage({ params }: { params: Promise<Params> 
         <Container>
           <h2>{builder.name} communities on this site</h2>
           <p className="max-w-[46rem] text-gray-dark">
-            These are the communities that name {builder.name} on a page here. Open the community page for homesite widths, schools, and the incentive printed for that neighborhood.
+            {verifiedPrices
+              ? `These are the communities that name ${builder.name} on a page here. A price is included only when that builder's own site printed it on ${lastChecked}. Otherwise the line says Ask Natalie.`
+              : `These are the communities that name ${builder.name} on a page here. Open the community page for homesite widths, schools, and the incentive printed for that neighborhood.`}
           </p>
           <ul className="grid list-none grid-cols-2 gap-md p-0 max-md:grid-cols-1">
             {active.map((item) => (
@@ -175,7 +196,7 @@ export default async function BuilderPage({ params }: { params: Promise<Params> 
                   </Link>
                 </h3>
                 <p className="mb-sm text-sm font-semibold uppercase tracking-[0.12em] text-blue">{item.cityName}, TX</p>
-                <p className="mb-0 text-gray-dark">{item.detail}</p>
+                <CommunityPrice item={item} builder={builder} verifiedPrices={verifiedPrices} />
               </li>
             ))}
           </ul>
@@ -194,7 +215,7 @@ export default async function BuilderPage({ params }: { params: Promise<Params> 
                       </Link>
                     </h3>
                     <p className="mb-sm text-sm font-semibold uppercase tracking-[0.12em] text-blue">{item.cityName}, TX</p>
-                    <p className="mb-0 text-gray-dark">{item.detail}</p>
+                    <CommunityPrice item={item} builder={builder} verifiedPrices={verifiedPrices} />
                   </li>
                 ))}
               </ul>
@@ -261,6 +282,9 @@ export default async function BuilderPage({ params }: { params: Promise<Params> 
                 Builders ask you to name your agent the first time you walk into a model. Bring Natalie with you, or tell the sales office she is your agent before you sign in.
               </p>
               <p>
+                In most new-home purchases she represents buyers at no cost to them. The builder pays the buyer&apos;s agent compensation. She will confirm that builder&apos;s policy before you visit.
+              </p>
+              <p>
                 She is a REALTOR, not a lender. She works with whatever lender you choose, compares the communities on this page, and keeps incentives in writing.
               </p>
               <div className="flex flex-wrap gap-sm">
@@ -283,4 +307,30 @@ export default async function BuilderPage({ params }: { params: Promise<Params> 
       <TourWithNatalieBar label={`Tour ${builder.name} with Natalie`} />
     </>
   );
+}
+
+function CommunityPrice({
+  item,
+  builder,
+  verifiedPrices,
+}: {
+  item: OnSiteBuilderCommunity;
+  builder: BuilderPageData;
+  verifiedPrices: boolean;
+}) {
+  const price = builder.prices?.[item.community.slug];
+  if (verifiedPrices && price) {
+    return (
+      <>
+        <p className="text-gray-dark">{price.text}</p>
+        <a href={price.sourceUrl} target="_blank" rel="noopener noreferrer" className="text-sm font-semibold text-blue">
+          {price.sourceLabel}
+        </a>
+      </>
+    );
+  }
+  if (verifiedPrices) {
+    return <p className="mb-0 text-gray-dark">Ask Natalie</p>;
+  }
+  return <p className="mb-0 text-gray-dark">{item.detail}</p>;
 }

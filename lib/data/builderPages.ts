@@ -1,3 +1,4 @@
+import { moreBuilderPages } from "@/lib/data/moreBuilderPages";
 import { getNewHomeCity, newHomeCommunities, type NewHomeCommunity } from "@/lib/data/newHomes";
 
 export type BuilderFaq = { question: string; answer: string };
@@ -10,27 +11,43 @@ export type OffSiteCommunity = {
   sourceLabel: string;
 };
 
+export type BuilderPrice = {
+  text: string;
+  sourceLabel: string;
+  sourceUrl: string;
+};
+
 export type BuilderPageData = {
-  slug: "toll-brothers" | "perry-homes";
+  slug: string;
   name: string;
+  /** Other card names on community pages that should open this same builder page. */
+  aliases?: string[];
   eyebrow: string;
   title: string;
   description: string;
-  heroSrc: string;
-  heroAlt: string;
-  heroWidth: number;
-  heroHeight: number;
-  heroCredit: string;
-  heroCreditUrl: string;
+  heroSrc?: string;
+  heroAlt?: string;
+  heroWidth?: number;
+  heroHeight?: number;
+  heroCredit?: string;
+  heroCreditUrl?: string;
   overview: string[];
   styles: string[];
   promoHeading: string;
-  promos: { title: string; text: string; sourceLabel: string; sourceUrl: string }[];
+  promos: { title: string; text: string; sourceLabel?: string; sourceUrl?: string }[];
   disclosure: string;
   faqs: BuilderFaq[];
   offSite: OffSiteCommunity[];
   offSiteIntro: string;
   sources: { label: string; url: string }[];
+  /** Shown as the last-checked line. Existing Toll and Perry pages keep December 10, 2026. */
+  lastChecked?: string;
+  /**
+   * card: show the community card detail, as the Toll Brothers and Perry Homes pages do.
+   * verified: show a price from the builder's own site, or Ask Natalie.
+   */
+  priceMode?: "card" | "verified";
+  prices?: Record<string, BuilderPrice>;
 };
 
 const tollLender =
@@ -53,6 +70,8 @@ export const builderPages: BuilderPageData[] = [
     heroHeight: 1080,
     heroCredit: "Toll Brothers rendering",
     heroCreditUrl: "https://www.tollbrothers.com/luxury-homes-for-sale/Texas/Toll-Brothers-at-Kresston",
+    lastChecked: "December 10, 2026",
+    priceMode: "card",
     overview: [
       "Toll Brothers was founded in 1967 by brothers Bob and Bruce Toll. The company has been public (NYSE: TOL) since 1986. It is a Fortune 500 builder and builds in over 60 markets. Toll says it was named the number 1 Most Admired Home Builder in Fortune's 2026 World's Most Admired Companies, its ninth year, and that it is a Builder magazine Builder of the Year and the first two-time Builder of the Year from Professional Builder magazine.",
       "Toll says it serves first-time, move-up, active-adult, and second-home buyers, with personalization through the Toll Brothers Design Studio. The company also describes its own architectural, engineering, mortgage, title, land, smart-home, landscape, and building-components businesses.",
@@ -195,17 +214,33 @@ export const builderPages: BuilderPageData[] = [
       { label: "Warranty", url: "https://www.perryhomes.com/warranty" },
       { label: "Year End Sales Event, Houston", url: "https://www.perryhomes.com/promotion/year-end-sales-event-2026/houston" },
     ],
+    lastChecked: "December 10, 2026",
+    priceMode: "card",
   },
+  ...moreBuilderPages,
 ];
 
 export function getBuilderPage(slug: string) {
   return builderPages.find((builder) => builder.slug === slug);
 }
 
+export function builderNamesFor(builder: BuilderPageData) {
+  return [builder.name, ...(builder.aliases ?? [])];
+}
+
+export function getBuilderPageByName(builderName: string) {
+  return builderPages.find((builder) => builderNamesFor(builder).includes(builderName));
+}
+
 export function builderPagePath(builderName: string) {
-  if (builderName === "Toll Brothers") return "/new-homes/builders/toll-brothers";
-  if (builderName === "Perry Homes") return "/new-homes/builders/perry-homes";
-  return undefined;
+  const builder = getBuilderPageByName(builderName);
+  return builder ? `/new-homes/builders/${builder.slug}` : undefined;
+}
+
+/** Longest name first, so "Pulte Homes" is linked before a shorter alias. */
+export function builderLinkNames() {
+  const names = builderPages.flatMap((builder) => builderNamesFor(builder));
+  return [...new Set(names)].sort((a, b) => b.length - a.length);
 }
 
 export type OnSiteBuilderCommunity = {
@@ -216,14 +251,22 @@ export type OnSiteBuilderCommunity = {
   stale: boolean;
 };
 
-const stalePatterns = [/sold out/i, /not on Toll's current/i, /current availability rather than/i, /returned a 404/i];
+const stalePatterns = [
+  /sold out/i,
+  /not on Toll's current/i,
+  /current availability rather than/i,
+  /returned a 404/i,
+  /not confirmed as a current sale/i,
+];
 
 export function onSiteBuilderCommunities(builderName: string): OnSiteBuilderCommunity[] {
+  const page = getBuilderPageByName(builderName);
+  const names = new Set(page ? builderNamesFor(page) : [builderName]);
   return newHomeCommunities
-    .filter((community) => community.builders.some((builder) => builder.name === builderName))
+    .filter((community) => community.builders.some((builder) => names.has(builder.name)))
     .map((community) => {
       const city = getNewHomeCity(community.citySlug);
-      const card = community.builders.find((builder) => builder.name === builderName);
+      const card = community.builders.find((builder) => names.has(builder.name));
       const detail = card?.detail ?? "";
       return {
         community,

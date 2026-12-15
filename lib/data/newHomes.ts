@@ -1122,8 +1122,12 @@ const communities: NewHomeCommunity[] = [
     builders: [
       { name: "Forestar Communities", detail: "Named on the Forestar community page" },
       {
-        name: "D.R. Horton and CastleRock Communities",
-        detail: "Both have marketed Montgomery addresses in Fairwater. Confirm whether either section still has new homes.",
+        name: "D.R. Horton",
+        detail: "Has marketed a Montgomery address in Fairwater. Not confirmed as a current sale. Ask Natalie whether this section still has new homes.",
+      },
+      {
+        name: "CastleRock Communities",
+        detail: "Has marketed a Montgomery address in Fairwater. Not confirmed as a current sale. Ask Natalie whether this section still has new homes.",
       },
     ],
     amenities: ["Splash pad", "Firepit", "Pavilion", "Playground", "Pickleball"],
@@ -1205,6 +1209,21 @@ const communities: NewHomeCommunity[] = [
         name: "Perry Homes",
         detail:
           "On the Perry site, the 50-foot section is from the $440s, about 2,100 to 3,600 square feet, and the 60-foot section is from the $570s, about 2,700 to 4,100 square feet. Models at 8211 and 8207 Folks Street.",
+      },
+      {
+        name: "McKinley Homes",
+        detail:
+          "Named in the July 20, 2026 phase 2 release. The release says homesites go to builders beginning in December 2026. Ask Natalie what is for sale.",
+      },
+      {
+        name: "Shea Homes",
+        detail:
+          "Named in the July 20, 2026 phase 2 release as Trilogy by Shea Homes. The release says homesites go to builders beginning in December 2026. Ask Natalie what is for sale.",
+      },
+      {
+        name: "William David Homes",
+        detail:
+          "Named in the July 20, 2026 phase 2 release. The release says homesites go to builders beginning in December 2026. Ask Natalie what is for sale.",
       },
       {
         name: "Pulte Homes",
@@ -1413,11 +1432,12 @@ const communities: NewHomeCommunity[] = [
     homes:
       "1,000 acres near the Spring Creek Greenway. Johnson Development said in 2012 that the community would hold about 2,600 homes when complete. That announcement is old. It is useful for size, not for today's lot map.",
     builders: [
-      {
-        name: "Earlier announced builders",
-        detail:
-          "The 2012 Johnson Development announcement named Ashton Woods, Darling Homes, Highland Homes, Perry Homes, Village Builders, and Westin Homes. Later resale listings name additional builders. Confirm who, if anyone, still has a model open.",
-      },
+      { name: "Ashton Woods", detail: "Named in the 2012 Johnson Development announcement. Not confirmed as a current sale. Ask Natalie who, if anyone, still has a model open." },
+      { name: "Darling Homes", detail: "Named in the 2012 Johnson Development announcement. Not confirmed as a current sale. Ask Natalie who, if anyone, still has a model open." },
+      { name: "Highland Homes", detail: "Named in the 2012 Johnson Development announcement. Not confirmed as a current sale. Ask Natalie who, if anyone, still has a model open." },
+      { name: "Perry Homes", detail: "Named in the 2012 Johnson Development announcement. Not confirmed as a current sale. Ask Natalie who, if anyone, still has a model open." },
+      { name: "Village Builders", detail: "Named in the 2012 Johnson Development announcement. Not confirmed as a current sale. Ask Natalie who, if anyone, still has a model open." },
+      { name: "Westin Homes", detail: "Named in the 2012 Johnson Development announcement. Not confirmed as a current sale. Ask Natalie who, if anyone, still has a model open." },
     ],
     amenities: [
       "The Thicket recreation complex, with a beach-entry pool, lap lanes, a splash pad, a playground, an event lawn, an exercise room, and a clubhouse",
@@ -1804,8 +1824,16 @@ const communities: NewHomeCommunity[] = [
       { name: "Empire Homes", detail: "From the low $300s, about 1,527 to 2,649 square feet. Highlighted on the current builder page" },
       { name: "Ashton Woods", detail: "From the $300s, about 1,747 to 2,896 square feet. Model area at 17312 Springfield Meadow Drive" },
       {
-        name: "Chesmar Homes, Coventry Homes, and Lennar",
-        detail: "Named with Empire and Ashton Woods in a Dellrose builder article. Confirm who still has homesites.",
+        name: "Chesmar Homes",
+        detail: "Named with Coventry Homes and Lennar in a Dellrose builder article. Not confirmed as a current sale. Ask Natalie who still has homesites.",
+      },
+      {
+        name: "Coventry Homes",
+        detail: "Named with Chesmar Homes and Lennar in a Dellrose builder article. Not confirmed as a current sale. Ask Natalie who still has homesites.",
+      },
+      {
+        name: "Lennar",
+        detail: "Named with Chesmar Homes and Coventry Homes in a Dellrose builder article. Not confirmed as a current sale. Ask Natalie who still has homesites.",
       },
     ],
     amenities: [
@@ -1934,11 +1962,10 @@ const communities: NewHomeCommunity[] = [
     homes:
       "The brochure describes lake-view homes, a gated section, on-site school sites, and the Shops at Sunterra. It does not replace a lot-level survey for county, MUD, or school zone.",
     builders: [
-      {
-        name: "Builder directory",
-        detail:
-          "The Sunterra builder page names Brohn Homes, CastleRock Communities, Chesmar, and D.R. Horton, and says additional builders are selling. Prices on that page run from the high $200s to the $800s. Confirm the builder for the section.",
-      },
+      { name: "Brohn Homes", detail: "Named on the Sunterra builder page. That page says additional builders are selling and that prices run from the high $200s to the $800s for the community, not for one builder. Ask Natalie for this builder's price." },
+      { name: "CastleRock Communities", detail: "Named on the Sunterra builder page. That page says additional builders are selling and that prices run from the high $200s to the $800s for the community, not for one builder. Ask Natalie for this builder's price." },
+      { name: "Chesmar Homes", detail: "Named on the Sunterra builder page as Chesmar. That page says additional builders are selling and that prices run from the high $200s to the $800s for the community, not for one builder. Ask Natalie for this builder's price." },
+      { name: "D.R. Horton", detail: "Named on the Sunterra builder page. That page says additional builders are selling and that prices run from the high $200s to the $800s for the community, not for one builder. Ask Natalie for this builder's price." },
     ],
     amenities: [
       "The Sol Club, with a Crystal Lagoon, white-sand beach, kayaking, and paddleboarding",
@@ -2613,6 +2640,14 @@ const communities: NewHomeCommunity[] = [
         detail:
           "Checked December 10, 2026. 80-foot lots from $719,995. Toll's Audubon community page lists about 3,623 to over 6,145 square feet. The Houston list card shows 4,033 to 5,989 square feet. Ask Natalie which range matches the plan. Sales address 38549 Dancing Pair Way, Magnolia, TX 77354. Magnolia ISD.",
       },
+      { name: "Anglia Homes", detail: "Named on the Audubon FAQ for Creekside North, on 40-foot and 50-foot homesites. Ask Natalie for the current price and whether this builder is still selling here." },
+      { name: "Smith Douglas Homes", detail: "Named on the Audubon FAQ for Creekside North, on 40-foot and 50-foot homesites. Ask Natalie for the current price and whether this builder is still selling here." },
+      { name: "Century Communities", detail: "Named on the Audubon districts page for the Creekside districts. Ask Natalie for the current price and whether this builder is still selling here." },
+      { name: "David Weekley Homes", detail: "Named on the Audubon districts page for the Creekside districts, and on the FAQ for Creekside South. Ask Natalie for the current price." },
+      { name: "Drees Custom Homes", detail: "Named on the Audubon FAQ for Audubon Park and Creekside South. The districts page also says Drees. Ask Natalie for the current price." },
+      { name: "Newmark Homes", detail: "Named on the Audubon FAQ for Creekside South. The districts page also says Newmark. Ask Natalie for the current price." },
+      { name: "Sitterle Homes", detail: "Named on the Audubon FAQ for Creekside South. The districts page also says Sitterle. Ask Natalie for the current price." },
+      { name: "Ravenna Homes", detail: "Named on the Audubon FAQ for Audubon Park, on 60-foot and 70-foot homesites. Ask Natalie for the current price." },
     ],
     amenities: [
       "Screech Park in Heron Heights, with a play structure, swings, lawns, and trails",
@@ -2783,7 +2818,13 @@ const communities: NewHomeCommunity[] = [
       "Chesmar describes a courtyard collection and two-story plans. The 2023 brochure listed Brightland Homes, CastleRock Communities, Chesmar Homes, Colina Homes, New Home Co., Lennar, Long Lake, and WB Homes. Treat that roster as the brochure's list, and confirm who still has homes.",
     builders: [
       { name: "Chesmar Homes", detail: "From $302,990. About 1,474 to 2,054 square feet. Model area at 15815 Invergelder Drive. The builder page says final opportunity." },
-      { name: "2023 brochure roster", detail: "Brightland, CastleRock, Colina, New Home Co., Lennar, Long Lake, and WB Homes were named with Chesmar in the October 2023 brochure. Confirm who is still selling." },
+      { name: "Brightland Homes", detail: "Named in the October 2023 Balmoral brochure. Not confirmed as a current sale. Ask Natalie who is still selling." },
+      { name: "CastleRock Communities", detail: "Named in the October 2023 Balmoral brochure. Not confirmed as a current sale. Ask Natalie who is still selling." },
+      { name: "Colina Homes", detail: "Named in the October 2023 Balmoral brochure as Colina. Not confirmed as a current sale. Ask Natalie who is still selling." },
+      { name: "New Home Co.", detail: "Named in the October 2023 Balmoral brochure. Not confirmed as a current sale. Ask Natalie who is still selling." },
+      { name: "Lennar", detail: "Named in the October 2023 Balmoral brochure. Not confirmed as a current sale. Ask Natalie who is still selling." },
+      { name: "Long Lake", detail: "Named in the October 2023 Balmoral brochure. Not confirmed as a current sale. Ask Natalie who is still selling." },
+      { name: "WB Homes", detail: "Named in the October 2023 Balmoral brochure. Not confirmed as a current sale. Ask Natalie who is still selling." },
     ],
     amenities: [
       "The 2023 brochure describes a Crystal Lagoon, sand beach, a 7,500-square-foot clubhouse, fitness center, splash pad, playground, and an infinity-edge pool",
@@ -3294,8 +3335,6 @@ export function newHomePaths() {
   return [
     "/new-homes",
     "/new-homes/builders",
-    "/new-homes/builders/toll-brothers",
-    "/new-homes/builders/perry-homes",
     ...newHomeCities.map((city) => `/new-homes/${city.slug}`),
     ...newHomeCommunities.map((community) => `/new-homes/${community.citySlug}/${community.slug}`),
   ];

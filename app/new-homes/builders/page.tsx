@@ -9,10 +9,11 @@ import { siteConfig } from "@/lib/data/navigation";
 import { buildMetadata } from "@/lib/seo/metadata";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Houston new home builders",
+  title: "Houston area new home builders | Natalie Pilkinton",
   description:
-    "Toll Brothers and Perry Homes pages for Greater Houston, with communities Natalie can tour with you. She is a REALTOR, not a lender. Call (832) 981-5271.",
+    "Builder pages for Greater Houston, with the communities on this site and offers checked on each builder site. Natalie is a REALTOR. Call (832) 981-5271.",
   path: "/new-homes/builders",
+  absoluteTitle: true,
 });
 
 export default function BuildersIndexPage() {
@@ -29,14 +30,16 @@ export default function BuildersIndexPage() {
           <p className="mb-sm text-xs font-semibold uppercase tracking-[0.16em] text-blue">New construction</p>
           <h1>Builders Natalie can tour with you</h1>
           <p className="text-gray-dark">
-            These pages collect one builder&apos;s Houston-area communities, the offer that builder published, and the neighborhood pages already on this site. Natalie is a REALTOR, not a lender. Call or text {siteConfig.phone}.
+            Each page collects one builder&apos;s communities on this site, the price and offer that builder published, and how to tour with Natalie. She is a REALTOR, not a lender. Call or text {siteConfig.phone}.
           </p>
         </Container>
       </Section>
       <Section tone="light">
         <Container>
           <div className="grid grid-cols-2 gap-lg max-md:grid-cols-1">
-            {builderPages.map((builder) => {
+            {[...builderPages]
+              .sort((a, b) => a.name.localeCompare(b.name))
+              .map((builder) => {
               const count = onSiteBuilderCommunities(builder.name).filter((item) => !item.stale).length;
               return (
                 <article key={builder.slug} className="rounded-xs border border-gray-light bg-cream p-lg">
@@ -46,7 +49,9 @@ export default function BuildersIndexPage() {
                     </Link>
                   </h2>
                   <p className="text-gray-dark">
-                    {count} communities on this site link to a {builder.name} section, not counting older listings that are no longer an active sale.
+                    {count === 1
+                      ? `1 community on this site links to a ${builder.name} section, not counting older listings that are no longer an active sale.`
+                      : `${count} communities on this site link to a ${builder.name} section, not counting older listings that are no longer an active sale.`}
                   </p>
                   <Button href={`/new-homes/builders/${builder.slug}`}>Open the {builder.name} page</Button>
                 </article>
