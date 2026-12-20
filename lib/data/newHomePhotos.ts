@@ -516,6 +516,18 @@ export const communityGalleries: Record<string, CommunityGallery> = {
       { src: "/images/new-homes/legacy/arch.jpg", alt: "Legacy entry arch with the community name", width: 1600, height: 900 },
     ],
   },
+  "blue-creek-trails": {
+    creditName: "Taylor Morrison",
+    creditUrl: "https://www.taylormorrison.com/tx/houston/richmond/blue-creek-trails-50s",
+    photos: [
+      { src: "/images/new-homes/blue-creek-trails/hero.jpg", alt: "Dining room and kitchen in a Taylor Morrison model at Blue Creek Trails, Richmond", width: 2048, height: 1365 },
+      { src: "/images/new-homes/blue-creek-trails/great-room.jpg", alt: "Great room and dining area in a Taylor Morrison model at Blue Creek Trails, Richmond", width: 2048, height: 1365 },
+      { src: "/images/new-homes/blue-creek-trails/kitchen.jpg", alt: "Kitchen island in a Taylor Morrison model at Blue Creek Trails, Richmond", width: 2048, height: 1365 },
+      { src: "/images/new-homes/blue-creek-trails/study.jpg", alt: "Study in a Taylor Morrison model at Blue Creek Trails, Richmond", width: 2048, height: 1365 },
+      { src: "/images/new-homes/blue-creek-trails/living.jpg", alt: "Living room in a Taylor Morrison model at Blue Creek Trails, Richmond", width: 3072, height: 2048 },
+      { src: "/images/new-homes/blue-creek-trails/foyer.jpg", alt: "Entry hall in a Taylor Morrison model at Blue Creek Trails, Richmond", width: 2048, height: 1365 },
+    ],
+  },
 };
 
 function imageSize(file: string) {

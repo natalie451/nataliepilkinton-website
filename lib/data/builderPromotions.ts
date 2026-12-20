@@ -41,6 +41,7 @@ const promoLastCheckedByCommunity: Record<string, string> = {
   kresston: "December 14, 2026",
   "the-george": "December 14, 2026",
   "enclave-at-newport": "December 14, 2026",
+  "blue-creek-trails": "December 16, 2026",
 };
 
 /** Perry Year End Sales Event terms checked December 10, 2026. Same banner on these communities. */
@@ -891,6 +892,15 @@ export const builderPromotions: Record<string, BuilderPromo[]> = {
       text: "Westin Homes 50-foot: up to $75,000 in incentives on select inventory homes at The George. The incentives page does not print an end date.",
       sourceLabel: "The George builder incentives",
       sourceUrl: "https://lifeatthegeorge.com/builder-incentives",
+    },
+  ],
+  "blue-creek-trails": [
+    {
+      builder: "Pulte Homes",
+      text: "Up to $70,000 credit on agreements accepted 12/1/26 to 12/31/26. Last checked December 16, 2026.",
+      expires: "12/31/26",
+      sourceLabel: "Pulte Homes Blue Creek Trails",
+      sourceUrl: "https://www.pulte.com/homes/texas/houston/richmond/blue-creek-trails-211528",
     },
   ],
   midline: [
