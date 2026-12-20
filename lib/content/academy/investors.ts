@@ -439,7 +439,7 @@ export const dscrGuide: AcademyGuide = {
   recommended: {
     heading: "Where Natalie sends investors for DSCR loans",
     intro:
-      "Natalie works with Brian Lupton at HomeRock Mortgage on investor financing. That is a working relationship, not a ranking of DSCR lenders. Compare his terms with any lender you are considering, and browse the [investor vendor list](/investors/vendors). Paid placements are labeled Sponsored.",
+      "Natalie works with Brian Lupton, NMLS #2035744, at HomeRock Mortgage on investor financing. That is a working relationship, not a ranking of DSCR lenders. Compare his terms with any lender you are considering, and browse the [investor vendor list](/investors/vendors). Paid placements are labeled Sponsored.",
     providers: [homeRockMortgage],
     disclosure: lenderDisclosure,
   },

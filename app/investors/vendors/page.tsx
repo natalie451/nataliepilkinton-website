@@ -44,7 +44,7 @@ export default function VendorDirectoryPage() {
     {
       category: "🏦 Mortgage",
       vendor: "HomeRock Mortgage",
-      contact: "Brian Lupton",
+      contact: "Brian Lupton, NMLS #2035744",
       website: "www.homerockmortgage.com",
       color: "from-red-500 to-red-600",
     },

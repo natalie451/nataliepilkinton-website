@@ -20,7 +20,7 @@ const buyerBooking = {
 const recommendedLender = {
   heading: "Who Natalie works with on financing",
   intro:
-    "Natalie's buyers often start with Brian Lupton at HomeRock Mortgage, who co-presents her Home Buyer Masterclass. Compare his terms with any lender you're considering.",
+    "Natalie's buyers often start with Brian Lupton, NMLS #2035744, at HomeRock Mortgage, who co-presents her Home Buyer Masterclass. Compare his terms with any lender you're considering.",
   providers: [homeRockMortgageForBuyers],
   disclosure: lenderDisclosure,
 };
