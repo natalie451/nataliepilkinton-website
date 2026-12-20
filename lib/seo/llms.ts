@@ -1,6 +1,7 @@
 import { formatCityList, serviceAreas, serviceRegion, siteConfig } from "@/lib/data/navigation";
 import { joinTeamLlmsLine } from "@/lib/content/joinTeam";
 import { podcastShow } from "@/lib/data/podcast";
+import { episodeLabel, getPodcastEpisodeIndex } from "@/lib/content/podcastEpisodes";
 import { newHomeCities, newHomeCommunities } from "@/lib/data/newHomes";
 import { relocationLlmsPages } from "@/lib/content/relocation";
 
@@ -156,6 +157,14 @@ const pages: { path: string; title: string; summary: string }[] = [
   },
 ];
 
+function latestEpisodeLlmsLine() {
+  const latest = getPodcastEpisodeIndex()[0];
+  if (!latest) return `- Podcast episodes: ${siteConfig.siteUrl}/podcast`;
+  const label = episodeLabel(latest.episodeNumber);
+  const date = latest.publishedLabel ? ` Published ${latest.publishedLabel}.` : "";
+  return `- Latest podcast episode: ${label ? `${label}, ` : ""}${latest.title}.${date} ${siteConfig.siteUrl}/podcast/${latest.slug}`;
+}
+
 function contactBlock() {
   return [
     `Phone and text: ${siteConfig.phone}`,
@@ -218,6 +227,7 @@ export function llmsTxt() {
     "- Referral partner for agents whose clients are buying, selling, or investing in her service area.",
     `- Team for agents who want to join HomeRock Realty. ${joinTeamLlmsLine}`,
     `- Podcast: ${podcastShow.name}, with Mindy Price and Kelly Williams. YouTube: ${podcastShow.channelUrl}`,
+    latestEpisodeLlmsLine(),
     "",
     "## Key pages",
     ...pages.map((page) => `- [${page.title}](${siteConfig.siteUrl}${page.path}): ${page.summary}`),

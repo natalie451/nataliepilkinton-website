@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { BreadcrumbBar } from "@/components/layout/BreadcrumbBar";
+import { FAQ } from "@/components/sections/FAQ";
 import { Button } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 import { Section } from "@/components/ui/Section";
@@ -35,11 +36,12 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   }
   const label = episodeLabel(episode.episodeNumber);
   return buildMetadata({
-    title: label ? `${label}: ${episode.title}` : episode.title,
+    title: episode.seoTitle ?? (label ? `${label}: ${episode.title}` : episode.title),
     description: episode.metaDescription ?? episode.summary,
     path: `/podcast/${episode.slug}`,
     image: episode.youtubeId ? `https://i.ytimg.com/vi/${episode.youtubeId}/hqdefault.jpg` : undefined,
     imageAlt: `${episode.title}, Sugar Spice and Spirits`,
+    absoluteTitle: Boolean(episode.seoTitle),
   });
 }
 
@@ -142,6 +144,35 @@ export default async function PodcastEpisodePage({ params }: { params: Promise<P
         <Container className="max-w-[48rem]">
           <h2>Summary</h2>
           <p className="text-base leading-relaxed text-gray-dark">{episode.summary}</p>
+
+          {episode.showNotes?.length ? (
+            <>
+              <h2 className="mt-2xl">Show notes</h2>
+              {episode.showNotes.map((note) => (
+                <p key={note} className="text-base leading-relaxed text-gray-dark">
+                  {note}
+                </p>
+              ))}
+            </>
+          ) : null}
+
+          {episode.takeaways?.length ? (
+            <>
+              <h2 className="mt-2xl">Key takeaways</h2>
+              <ul className="mt-md list-disc space-y-sm pl-lg text-base leading-relaxed text-gray-dark">
+                {episode.takeaways.map((item) => (
+                  <li key={item}>{item}</li>
+                ))}
+              </ul>
+            </>
+          ) : null}
+
+          {episode.faqs?.length ? (
+            <>
+              <h2 className="mt-2xl">FAQ</h2>
+              <FAQ items={episode.faqs} />
+            </>
+          ) : null}
 
           <h2 className="mt-2xl">Transcript</h2>
           <div className="mt-md">

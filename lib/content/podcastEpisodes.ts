@@ -8,12 +8,19 @@ import path from "path";
  * with confidence. Dates are that video's publish date.
  */
 
+export type PodcastEpisodeFaq = {
+  question: string;
+  answer: string;
+};
+
 export type PodcastEpisodeMeta = {
   slug: string;
   /** Null when the source file does not state an episode number. */
   episodeNumber: number | null;
   title: string;
   summary: string;
+  /** Search title when the on-page title would fall outside 50 to 60 characters. */
+  seoTitle?: string;
   /** Search description when the on-page summary would fall outside 150 to 158 characters. */
   metaDescription?: string;
   youtubeId: string | null;
@@ -23,6 +30,9 @@ export type PodcastEpisodeMeta = {
   /** ISO 8601 duration, such as PT45M33S, when YouTube reports a length. */
   duration?: string | null;
   sortKey: number;
+  showNotes?: string[];
+  takeaways?: string[];
+  faqs?: PodcastEpisodeFaq[];
 };
 
 export type TranscriptBlock = {
