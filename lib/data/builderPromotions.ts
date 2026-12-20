@@ -41,6 +41,7 @@ const promoLastCheckedByCommunity: Record<string, string> = {
   kresston: "December 14, 2026",
   "the-george": "December 14, 2026",
   "enclave-at-newport": "December 14, 2026",
+  wildrye: "December 16, 2026",
 };
 
 /** Perry Year End Sales Event terms checked December 10, 2026. Same banner on these communities. */

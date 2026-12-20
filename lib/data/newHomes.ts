@@ -128,7 +128,7 @@ export const newHomeCities: NewHomeCity[] = [
     name: "Waller",
     headline: "Waller ISD and Waller County, including Hockley and Brookshire",
     summary:
-      "The City of Waller is small. The new-home searches that use the Waller name usually mean Waller ISD in Hockley, or Waller County communities sold from Brookshire and the west Katy edge. Dellrose, Everly, Jubilee, and The Grand Prairie use Hockley addresses and Waller ISD. Sunterra and Sunterra Lakes are the Waller County communities.",
+      "The City of Waller is small. Wildrye is a 528-acre community in Waller County, north of Highway 290 off Stokes Road, near Stokesbury. Other new-home searches that use the Waller name usually mean Waller ISD in Hockley, or Waller County communities sold from Brookshire and the west Katy edge. Dellrose, Everly, Jubilee, and The Grand Prairie use Hockley addresses and Waller ISD. Sunterra and Sunterra Lakes are the Waller County communities near Katy.",
   },
   {
     slug: "porter",
@@ -2036,6 +2036,104 @@ const communities: NewHomeCommunity[] = [
     ],
   },
   {
+    slug: "wildrye",
+    citySlug: "waller",
+    name: "Wildrye",
+    developer: "Developed by a Starwood Land affiliate",
+    address: "22407 Sawyer Mountain Dr, Waller, TX 77484",
+    location:
+      "Wildrye is a 528-acre community in Waller County, north of Highway 290 off Stokes Road, near Stokesbury. The community publishes the information center at 22407 Sawyer Mountain Dr, Waller, TX 77484. Directions on the community site use Stokes Road.",
+    summary:
+      "Wildrye is a 528-acre master-planned community in Waller, TX, developed by a Starwood Land affiliate. The official site lists new homes from the high $200s to the $600s and names seven builders. HOA dues, the tax rate, and school ratings were not verified for this page. Ask Natalie.",
+    priceNote:
+      "The official Wildrye site says new homes run from the high $200s to the $600s. Last checked December 16, 2026. Prices change.",
+    homes:
+      "528 acres in Waller County. HOA dues and the tax rate were not verified. Ask Natalie.",
+    builders: [
+      {
+        name: "Ashton Woods",
+        detail: "Listed on livewildrye.com as of December 16, 2026. Ask Natalie about current incentives.",
+      },
+      {
+        name: "Castlerock Communities",
+        detail: "Listed on livewildrye.com as of December 16, 2026. Ask Natalie about current incentives.",
+      },
+      {
+        name: "Chesmar Homes",
+        detail: "Listed on livewildrye.com as of December 16, 2026. Ask Natalie about current incentives.",
+      },
+      {
+        name: "DRB Homes",
+        detail: "Listed on livewildrye.com as of December 16, 2026. Ask Natalie about current incentives.",
+      },
+      {
+        name: "Drees Custom Homes",
+        detail: "Listed on livewildrye.com as of December 16, 2026. Ask Natalie about current incentives.",
+      },
+      {
+        name: "Highland Homes",
+        detail: "Listed on livewildrye.com as of December 16, 2026. Ask Natalie about current incentives.",
+      },
+      {
+        name: "David Weekley Homes",
+        detail: "Listed on livewildrye.com as of December 16, 2026. Ask Natalie about current incentives.",
+      },
+    ],
+    amenities: [
+      "Resort-style pool",
+      "Fitness center",
+      "Playground",
+      "Clubhouse",
+      "Scenic trails",
+      "Amenity Village plan: swimming pool, splash pad, playground, pickleball courts, amenity building with fitness and meeting room, and dog park. The community labels that map an artist rendering and says features can change.",
+    ],
+    schoolDistrict: "Waller ISD",
+    schools:
+      "The Wildrye schools page names Waller ISD and lists Cure Elementary School, W.C. Shultz Junior High, and Waller High School. School ratings were not verified. Ask Natalie. Confirm the campus for the lot.",
+    sources: [
+      { label: "Wildrye homepage", url: "https://livewildrye.com/" },
+      { label: "Wildrye master plan", url: "https://livewildrye.com/masterplan/" },
+      { label: "Wildrye location", url: "https://livewildrye.com/location/" },
+      { label: "Wildrye amenities", url: "https://livewildrye.com/amenities/" },
+      { label: "Wildrye schools", url: "https://livewildrye.com/schools/" },
+      { label: "Wildrye information center", url: "https://livewildrye.com/information-center/" },
+      { label: "Wildrye developer", url: "https://livewildrye.com/developer/" },
+    ],
+    seoTitle: "Wildrye New Homes in Waller, TX | Natalie Pilkinton",
+    metaDescription:
+      "Wildrye new homes in Waller, TX, from the high $200s to the $600s. Developed by a Starwood Land affiliate off Stokes Road. Call Natalie at (832) 981-5271.",
+    faqs: [
+      {
+        question: "Where is Wildrye?",
+        answer:
+          "Wildrye is in Waller, TX, in Waller County, north of Highway 290 off Stokes Road, near Stokesbury. The information center address on the community site is 22407 Sawyer Mountain Dr, Waller, TX 77484.",
+      },
+      {
+        question: "What do new homes in Wildrye cost?",
+        answer:
+          "The official Wildrye site says new homes run from the high $200s to the $600s. That range was last checked December 16, 2026. Ask Natalie for the plan and homesite you want.",
+      },
+      {
+        question: "Who builds at Wildrye?",
+        answer:
+          "As of December 16, 2026, livewildrye.com lists Ashton Woods, Castlerock Communities, Chesmar Homes, DRB Homes, Drees Custom Homes, Highland Homes, and David Weekley Homes. Ask Natalie about current incentives.",
+      },
+      {
+        question: "What are the HOA dues and the tax rate at Wildrye?",
+        answer: "HOA dues and the tax rate were not verified for this page. Ask Natalie.",
+      },
+      {
+        question: "What schools does Wildrye name?",
+        answer:
+          "The community schools page names Waller ISD and lists Cure Elementary School, W.C. Shultz Junior High, and Waller High School. School ratings were not verified. Ask Natalie.",
+      },
+      {
+        question: "Who develops Wildrye?",
+        answer: "The official site says Wildrye is developed by a Starwood Land affiliate. The master plan page describes a 528-acre community in Waller County.",
+      },
+    ],
+  },
+  {
     slug: "the-highlands",
     citySlug: "porter",
     name: "The Highlands",
@@ -3282,10 +3380,14 @@ const newHomesBatchPaths = new Set([
 ]);
 
 const gardenlightChecked = "2026-12-13";
+const wildryeChecked = "2026-12-16";
 
 export function newHomeLastModified(path: string) {
   if (path === "/new-homes/spring/gardenlight-city-place" || path === "/new-homes/spring") {
     return gardenlightChecked;
+  }
+  if (path === "/new-homes/waller/wildrye" || path === "/new-homes/waller") {
+    return wildryeChecked;
   }
   return newHomesBatchPaths.has(path) ? newHomesBatchDate : newHomesContentDate;
 }
