@@ -4,6 +4,7 @@
  * Prices and school zones change. Pages tell buyers to confirm both.
  */
 
+import { blueCreekCommunities } from "@/lib/data/newHomesBlueCreek";
 import { pass2Communities } from "@/lib/data/newHomesPass2";
 import { perryOuterCommunities } from "@/lib/data/newHomesPerryOuter";
 import { tollPerryCommunities } from "@/lib/data/newHomesTollPerry";
@@ -232,7 +233,7 @@ export const newHomeCities: NewHomeCity[] = [
     metaDescription:
       "New construction in Richmond, TX. Fort Bend County, along the Grand Parkway and US 59. Tour with Natalie Pilkinton before you register at a builder model.",
     summary:
-      "Harvest Green, Veranda, and Briscoe Falls have official pages that name a builder, a from-price, and a school district. Candela, Candela South, Austin Point, The George, Evergrove, Revera, and StoneCreek Estates are also in Richmond. Harvest Green names Fort Bend ISD. Veranda, Briscoe Falls, Candela, Candela South, Austin Point, and The George name Lamar CISD. Evergrove, Revera, and StoneCreek Estates include Toll Brothers, and Perry Homes builds at Revera and StoneCreek Estates.",
+      "Harvest Green, Veranda, and Briscoe Falls have official pages that name a builder, a from-price, and a school district. Candela, Candela South, Austin Point, The George, Blue Creek Trails, Evergrove, Revera, and StoneCreek Estates are also in Richmond. Harvest Green names Fort Bend ISD. Veranda, Briscoe Falls, Candela, Candela South, Austin Point, The George, and Blue Creek Trails name Lamar CISD. Evergrove, Revera, and StoneCreek Estates include Toll Brothers, and Perry Homes builds at Revera and StoneCreek Estates.",
   },
   {
     slug: "pearland",
@@ -3237,6 +3238,7 @@ const communities: NewHomeCommunity[] = [
   ...pass2Communities,
   ...tollPerryCommunities,
   ...perryOuterCommunities,
+  ...blueCreekCommunities,
 ];
 
 export const newHomeCommunities: NewHomeCommunity[] = communities.map((community) => ({
@@ -3283,9 +3285,15 @@ const newHomesBatchPaths = new Set([
 
 const gardenlightChecked = "2026-12-13";
 
+/** Blue Creek Trails, checked December 16, 2026. */
+const blueCreekChecked = "2026-12-16";
+
 export function newHomeLastModified(path: string) {
   if (path === "/new-homes/spring/gardenlight-city-place" || path === "/new-homes/spring") {
     return gardenlightChecked;
+  }
+  if (path === "/new-homes/richmond/blue-creek-trails" || path === "/new-homes/richmond") {
+    return blueCreekChecked;
   }
   return newHomesBatchPaths.has(path) ? newHomesBatchDate : newHomesContentDate;
 }
