@@ -6,7 +6,7 @@
 
 export const homeRockMortgage = {
   company: "HomeRock Mortgage",
-  person: "Brian Lupton, Mortgage Loan Originator",
+  person: "Brian Lupton, NMLS #2035744, Mortgage Loan Originator",
   role: "Mortgage broker",
   description:
     "Long-term financing for investors and homebuyers, including DSCR loans for rentals and refinances out of short-term debt. Brian co-presents Natalie's Home Buyer Masterclass.",

@@ -70,9 +70,9 @@ export default function BuyersPage() {
           <h2>Start Here</h2>
           <p className="max-w-[48rem] text-gray-dark mb-xl">
             Step-by-step guides for buying a home in Spring, TX and Greater Houston, built from Natalie&rsquo;s
-            Home Buyer Masterclass with lender Brian Lupton.{" "}
+            Home Buyer Masterclass with lender Brian Lupton, NMLS #2035744.{" "}
             <Link href="/lenders/brian-lupton" className="font-semibold underline underline-offset-2">
-              Talk to Brian Lupton, HomeRock Mortgage
+              Talk to Brian Lupton, NMLS #2035744, HomeRock Mortgage
             </Link>
             . Natalie is a REALTOR, not a lender, and you can choose any lender.
           </p>
