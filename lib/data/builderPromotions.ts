@@ -68,6 +68,7 @@ const promoLastCheckedByCommunity: Record<string, string> = {
   "woodsons-reserve": "December 21, 2026",
   "oakhill-reserve": "December 21, 2026",
   briarley: "December 21, 2026",
+  wildrye: "December 16, 2026",
 };
 
 /** Perry Year End Sales Event terms checked December 10, 2026. Same banner on these communities. */

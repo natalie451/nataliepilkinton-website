@@ -175,6 +175,20 @@ export const communityGalleries: Record<string, CommunityGallery> = {
       {"src":"/new-homes/dellrose/model.webp","alt":"Coventry model home in Dellrose","width":1200,"height":703},
     ],
   },
+  wildrye: {
+    creditName: "Wildrye",
+    creditUrl: "https://livewildrye.com/",
+    photos: [
+      {"src":"/new-homes/wildrye/hero.webp","alt":"Aerial of the playground at Wildrye in Waller, TX","width":960,"height":638},
+      {"src":"/new-homes/wildrye/pool.webp","alt":"Family in the community pool published on the Wildrye site","width":960,"height":638},
+      {"src":"/new-homes/wildrye/trails.webp","alt":"Pavilion and path published on the Wildrye amenities page","width":960,"height":638},
+      {"src":"/new-homes/wildrye/playground.webp","alt":"Playground published on the Wildrye homepage","width":960,"height":1102},
+      {"src":"/new-homes/wildrye/castlerock.webp","alt":"Castlerock Communities model home at Wildrye","width":1600,"height":1063},
+      {"src":"/new-homes/wildrye/ashton.webp","alt":"Ashton Woods home published for Wildrye","width":960,"height":542},
+      {"src":"/new-homes/wildrye/weekley.webp","alt":"David Weekley Homes model home at Wildrye","width":1600,"height":1066},
+      {"src":"/new-homes/wildrye/kitchen.webp","alt":"Kitchen published on the Wildrye homepage","width":960,"height":1102},
+    ],
+  },
   "sunterra": {
     creditName: "Sunterra",
     creditUrl: "https://sunterratx.com/",

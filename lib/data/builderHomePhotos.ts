@@ -293,6 +293,40 @@ const tollPerryBuilderPhotos: Record<string, Record<string, BuilderHomePhoto>> =
       creditUrl: "https://www.perryhomes.com/new-homes/texas/houston/grange",
     },
   },
+  wildrye: {
+    "Ashton Woods": {
+      src: "/new-homes/wildrye/builders/ashton-woods.webp",
+      alt: "Ashton Woods home published for Wildrye in Waller, TX",
+      width: 960,
+      height: 542,
+      creditName: "Wildrye",
+      creditUrl: "https://livewildrye.com/",
+    },
+    "Castlerock Communities": {
+      src: "/new-homes/wildrye/builders/castlerock.webp",
+      alt: "Castlerock Communities model home at Wildrye in Waller, TX",
+      width: 1600,
+      height: 1063,
+      creditName: "Wildrye",
+      creditUrl: "https://livewildrye.com/",
+    },
+    "Drees Custom Homes": {
+      src: "/new-homes/wildrye/builders/drees.webp",
+      alt: "Drees Custom Homes model published for Wildrye in Waller, TX",
+      width: 960,
+      height: 640,
+      creditName: "Wildrye",
+      creditUrl: "https://livewildrye.com/",
+    },
+    "David Weekley Homes": {
+      src: "/new-homes/wildrye/builders/david-weekley.webp",
+      alt: "David Weekley Homes model home at Wildrye in Waller, TX",
+      width: 1600,
+      height: 1066,
+      creditName: "Wildrye",
+      creditUrl: "https://livewildrye.com/",
+    },
+  },
   "legacy-prairie-at-katy-court": {
     "Perry Homes": {
       src: "/new-homes/legacy-prairie-at-katy-court/perry.webp",
