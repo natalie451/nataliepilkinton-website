@@ -4,7 +4,7 @@ import { dec10LastChecked, dec10PromoAdditions } from "@/lib/data/builderPromoti
  * Current builder promotions, keyed by community slug.
  * Update this file weekly. Pages read it and do not hard-code offers.
  * Only include language printed on that community's or builder's official page.
- * Last checked: December 14, 2026.
+ * Last checked: December 21, 2026.
  * Toll Brothers and Perry Homes additions: December 10, 2026.
  */
 
@@ -18,16 +18,10 @@ export type BuilderPromo = {
   sourceUrl: string;
 };
 
-export const promoLastChecked = "December 14, 2026";
+export const promoLastChecked = "December 21, 2026";
 
 /** Communities checked on a later date than promoLastChecked. */
 const promoLastCheckedByCommunity: Record<string, string> = {
-  cielo: "December 9, 2026",
-  "madeley-creek-preserve": "December 9, 2026",
-  "hills-of-westlake": "December 9, 2026",
-  silverthorne: "December 9, 2026",
-  "pine-rock-south": "December 9, 2026",
-  briarley: "December 9, 2026",
   candela: "December 10, 2026",
   "candela-south": "December 10, 2026",
   "austin-point": "December 10, 2026",
@@ -36,12 +30,44 @@ const promoLastCheckedByCommunity: Record<string, string> = {
   midline: "December 10, 2026",
   legacy: "December 10, 2026",
   ...dec10LastChecked,
-  "gardenlight-city-place": "December 14, 2026",
-  stonebrooke: "December 14, 2026",
-  kresston: "December 14, 2026",
-  "the-george": "December 14, 2026",
-  "enclave-at-newport": "December 14, 2026",
-  "blue-creek-trails": "December 16, 2026",
+  "harpers-preserve": "December 14, 2026",
+  fairwater: "December 14, 2026",
+  "two-step-farm": "December 14, 2026",
+  "the-woodlands-hills": "December 14, 2026",
+  harmony: "December 14, 2026",
+  "towne-lake": "December 14, 2026",
+  marvida: "December 14, 2026",
+  sunterra: "December 14, 2026",
+  "sunterra-lakes": "December 14, 2026",
+  "valley-ranch": "December 14, 2026",
+  "the-canopies": "December 14, 2026",
+  tavola: "December 14, 2026",
+  amira: "December 14, 2026",
+  elyson: "December 14, 2026",
+  "cane-island": "December 14, 2026",
+  audubon: "December 14, 2026",
+  meridiana: "December 14, 2026",
+  pomona: "December 14, 2026",
+  riverstone: "December 14, 2026",
+  veranda: "December 14, 2026",
+  "westland-ranch": "December 14, 2026",
+  "lago-mar": "December 14, 2026",
+  "reserve-at-huntsville": "December 14, 2026",
+  sila: "December 14, 2026",
+  "hills-of-westlake": "December 9, 2026",
+  silverthorne: "December 9, 2026",
+  "pine-rock-south": "December 9, 2026",
+  "gardenlight-city-place": "December 21, 2026",
+  stonebrooke: "December 21, 2026",
+  kresston: "December 21, 2026",
+  "the-george": "December 21, 2026",
+  "enclave-at-newport": "December 21, 2026",
+  "blue-creek-trails": "December 21, 2026",
+  cielo: "December 21, 2026",
+  "madeley-creek-preserve": "December 21, 2026",
+  "woodsons-reserve": "December 21, 2026",
+  "oakhill-reserve": "December 21, 2026",
+  briarley: "December 21, 2026",
 };
 
 /** Perry Year End Sales Event terms checked December 10, 2026. Same banner on these communities. */
@@ -286,7 +312,7 @@ export const builderPromotions: Record<string, BuilderPromo[]> = {
     },
     {
       builder: "Ravenna Homes",
-      text: "A Magical Christmas, On Us. A special 4.75% financing rate (5.977% APR), plus a 10-foot Christmas tree and family photo shoot on select inventory homes through 12/31/26.",
+      text: "A Magical Christmas, On Us. A special 4.99% financing rate (6.241% APR, 7/6 ARM), plus a 10-foot Christmas tree and family photo shoot on select inventory homes through 12/31/26.",
       expires: "12/31/26",
       sourceLabel: "Bridgeland builder incentives",
       sourceUrl: "https://www.bridgeland.com/homes/builder-incentives/",
@@ -429,6 +455,13 @@ export const builderPromotions: Record<string, BuilderPromo[]> = {
       sourceLabel: "The Highlands builder incentives",
       sourceUrl: "https://thehighlands.com/home-builder-incentives/",
     },
+    {
+      builder: "Ravenna Homes",
+      text: "Purchase a Ravenna home between December 1 and December 31, 2026 and close within 30 days to receive a financing rate of 4.99% (6.241% APR) on a 7/6 ARM, plus a 10-foot Christmas tree and a family photo shoot.",
+      expires: "Contract by December 31, 2026. Close within 30 days.",
+      sourceLabel: "The Highlands builder incentives",
+      sourceUrl: "https://thehighlands.com/home-builder-incentives/",
+    },
   ],
   "valley-ranch": [],
   "harrington-trails": [
@@ -459,8 +492,8 @@ export const builderPromotions: Record<string, BuilderPromo[]> = {
   "massey-oaks": [
     {
       builder: "Meritage Homes",
-      text: "Unwrap Big Holiday Savings. Now through December 15, savings up to $88,000, a monthly payment as low as $1,823, plus up to $15,000 in closing costs on eligible homes. The community page does not print the year on December 15. The Meritage national disclaimer page still prints the November 2 to November 15, 2026 rate event and does not print these December terms.",
-      expires: "December 15",
+      text: "Unwrap Your Year-End Savings. Now through December 31, savings up to $88,000, a monthly payment as low as $1,823, plus up to $15,000 in closing costs on eligible homes. The community page does not print the year on December 31.",
+      expires: "December 31",
       sourceLabel: "Meritage, Massey Oaks Village",
       sourceUrl: "https://www.meritagehomes.com/state/tx/houston/massey-oaks-village",
     },
@@ -571,6 +604,12 @@ export const builderPromotions: Record<string, BuilderPromo[]> = {
       sourceLabel: "Cross Creek West builder incentives",
       sourceUrl: "https://www.crosscreekwesttx.com/builder-incentives",
     },
+    {
+      builder: "Ravenna Homes",
+      text: "Ravenna Homes 60. Seeing is Believing. Special 4.99% financing rate for a limited time. The Cross Creek West incentives page does not print an APR or an end date.",
+      sourceLabel: "Cross Creek West builder incentives",
+      sourceUrl: "https://www.crosscreekwesttx.com/builder-incentives",
+    },
   ],
   everly: [
     {
@@ -590,8 +629,8 @@ export const builderPromotions: Record<string, BuilderPromo[]> = {
   evergreen: [
     {
       builder: "Chesmar Homes",
-      text: "The Chesmar incentives page, linked from the Evergreen pages, offers 30-year fixed rates on select homes that close by 12/31/26: 4.999% (5.737% APR) FHA, 5.375% (5.508% APR) conventional, and 4.999% (5.287% APR) VA. Purchase agreements must be signed between October 19, 2026 and December 15, 2026, with financing from HomeAmerican Mortgage. The page says Chesmar and HomeAmerican are affiliated, and that a buyer is not required to use HomeAmerican. The FHA example uses a $555,000 sales price.",
-      expires: "Sign by December 15, 2026. Close by December 31, 2026.",
+      text: "The Chesmar incentives page offers 30-year fixed rates on select homes that close by 6/30/27: 5.500% (6.244% APR) FHA, 5.999% (6.140% APR) conventional, and 5.500% (5.796% APR) VA. Purchase agreements must be signed between December 16, 2026 and December 27, 2026, with financing from HomeAmerican Mortgage. The page says Chesmar and HomeAmerican are affiliated, and that a buyer is not required to use HomeAmerican.",
+      expires: "Sign by December 27, 2026. Close by June 30, 2027.",
       sourceLabel: "Chesmar Homes incentives",
       sourceUrl: "https://www.chesmar.com/incentives/",
     },
@@ -633,8 +672,8 @@ export const builderPromotions: Record<string, BuilderPromo[]> = {
   "stewarts-ranch": [
     {
       builder: "Meritage Homes",
-      text: "Unwrap Big Holiday Savings. Now through December 15, savings up to $88,000, a monthly payment as low as $1,823, plus up to $15,000 in closing costs on eligible homes. The community page does not print the year on December 15. The Meritage national disclaimer page still prints the November 2 to November 15, 2026 rate event and does not print these December terms.",
-      expires: "December 15",
+      text: "Unwrap Your Year-End Savings. Now through December 31, savings up to $88,000, a monthly payment as low as $1,823, plus up to $15,000 in closing costs on eligible homes. The community page does not print the year on December 31.",
+      expires: "December 31",
       sourceLabel: "Meritage Homes, Stewart's Ranch",
       sourceUrl: "https://www.meritagehomes.com/state/tx/houston/stewarts-ranch",
     },
@@ -651,8 +690,8 @@ export const builderPromotions: Record<string, BuilderPromo[]> = {
   balmoral: [
     {
       builder: "Chesmar Homes",
-      text: "The Chesmar Balmoral page shows a banner for 4.999% (5.737% APR) FHA 30-year fixed-rate special financing on select homes. The Chesmar incentives page also prints 5.375% (5.508% APR) conventional and 4.999% (5.287% APR) VA, on select homes that close by 12/31/26. Purchase agreements must be signed between October 19, 2026 and December 15, 2026, with financing from HomeAmerican Mortgage. Chesmar and HomeAmerican are affiliated, and a buyer is not required to use HomeAmerican.",
-      expires: "Sign by December 15, 2026. Close by December 31, 2026.",
+      text: "The Chesmar incentives page offers 30-year fixed rates on select homes that close by 6/30/27: 5.500% (6.244% APR) FHA, 5.999% (6.140% APR) conventional, and 5.500% (5.796% APR) VA. Purchase agreements must be signed between December 16, 2026 and December 27, 2026, with financing from HomeAmerican Mortgage. Chesmar and HomeAmerican are affiliated, and a buyer is not required to use HomeAmerican.",
+      expires: "Sign by December 27, 2026. Close by June 30, 2027.",
       sourceLabel: "Chesmar Homes incentives",
       sourceUrl: "https://www.chesmar.com/incentives/",
     },
@@ -737,7 +776,7 @@ export const builderPromotions: Record<string, BuilderPromo[]> = {
   "briscoe-falls": [
     {
       builder: "KB Home",
-      text: "The Briscoe Falls page links to a special rate of 4.99% (5.781% APR) on a 5/1 FHA ARM through KBHS Home Loans. The page says qualified buyers lock the rate when they sign a purchase agreement by 12/31/2026. A later paragraph says the rate buydown contribution is valid only for buyers who sign a purchase agreement by 11/30/26 and finance with KBHS. The example uses a $471,797 loan amount. That example is not a Briscoe Falls price. A buyer is not required to use KBHS Home Loans.",
+      text: "The Briscoe Falls page links to a special rate of 4.99% (5.781% APR) on a 5/1 FHA ARM through KBHS Home Loans. The page says qualified buyers lock the rate when they sign a purchase agreement by 12/31/2026. The page says advertised rates and APR are effective as of November 30, 2026. A later paragraph says the rate buydown contribution is valid only for buyers who sign a purchase agreement by 11/30/26 and finance with KBHS. The example uses a $471,797 loan amount. That example is not a Briscoe Falls price. A buyer is not required to use KBHS Home Loans.",
       expires: "12/31/2026",
       sourceLabel: "KB Home special low rate",
       sourceUrl: "https://www.kbhome.com/special-low-rate",
@@ -772,8 +811,8 @@ export const builderPromotions: Record<string, BuilderPromo[]> = {
   cielo: [
     {
       builder: "Brohn Homes",
-      text: "On select homes, an interest rate of 4.99% with a rate buydown, or the seller may contribute up to 6% in flex cash, and up to $10,000 in closing costs, for contracts closed and funded by December 15, 2026. The offer says the buyer must use the preferred lender and title company. Brohn also says a free pre-selected washer, dryer, and refrigerator on select move-in ready homes closed and funded by December 15, 2026. The offers are printed for select Houston division homes.",
-      expires: "December 15, 2026",
+      text: "On select homes, an interest rate of 4.99% with a rate buydown, or the seller may contribute up to 6% in flex cash, and up to $10,000 in closing costs, for contracts closed and funded by December 31, 2026. The offer says the buyer must use the preferred lender and title company. The example uses a $250,000 purchase price and prints 4.99% (6.643% APR) for the first 60 payments. Brohn also says a free pre-selected washer, dryer, and refrigerator on select move-in ready homes closed and funded by December 31, 2026. The offers are printed for select Houston division homes.",
+      expires: "December 31, 2026",
       sourceLabel: "Brohn Homes Houston incentive",
       sourceUrl: "https://brohnhomes.com/houston-incentive/",
     },
@@ -859,12 +898,6 @@ export const builderPromotions: Record<string, BuilderPromo[]> = {
     },
     {
       builder: "Highland Homes",
-      text: "Highland Homes 60-foot: 5.99% fixed 30-year rate on select homes. The George builder incentives page lists this offer. A rate offer can require that builder's lender. Confirm terms with the builder. Natalie is a REALTOR, not a lender, and works with whatever lender the buyer chooses.",
-      sourceLabel: "The George builder incentives",
-      sourceUrl: "https://lifeatthegeorge.com/builder-incentives",
-    },
-    {
-      builder: "Highland Homes",
       text: "Highland Homes 60-foot to-be-built offer: $50,000 toward design options, plus up to $25,000 toward upgrades and $10,000 toward closing costs. The George builder incentives page lists this offer. Confirm terms with the builder.",
       sourceLabel: "The George builder incentives",
       sourceUrl: "https://lifeatthegeorge.com/builder-incentives",
@@ -872,12 +905,6 @@ export const builderPromotions: Record<string, BuilderPromo[]> = {
     {
       builder: "J. Patrick Homes",
       text: "J. Patrick Homes 60-foot: $60,000 in Design Center options on a to-be-built home, and up to $20,000 financing incentive with a J. Patrick Homes preferred lender. The George builder incentives page lists this offer. Confirm terms with the builder. Natalie is a REALTOR, not a lender, and works with whatever lender the buyer chooses.",
-      sourceLabel: "The George builder incentives",
-      sourceUrl: "https://lifeatthegeorge.com/builder-incentives",
-    },
-    {
-      builder: "Empire Homes",
-      text: "Empire Homes 45-foot Smart Move Sales Event: save up to $40,000 or a 3.99% starting rate. The George builder incentives page lists this offer. A rate offer can require that builder's lender. Confirm terms with the builder. Natalie is a REALTOR, not a lender, and works with whatever lender the buyer chooses.",
       sourceLabel: "The George builder incentives",
       sourceUrl: "https://lifeatthegeorge.com/builder-incentives",
     },
@@ -893,14 +920,33 @@ export const builderPromotions: Record<string, BuilderPromo[]> = {
       sourceLabel: "The George builder incentives",
       sourceUrl: "https://lifeatthegeorge.com/builder-incentives",
     },
+    {
+      builder: "Newmark Homes",
+      text: "Newmark Homes 40. Purchase a to-be-built Wildflower Series home in December and receive a 4.59% fixed rate and up to $25,000 in flex spending. The page prints an asterisk and does not print an APR or the year.",
+      sourceLabel: "The George builder incentives",
+      sourceUrl: "https://lifeatthegeorge.com/builder-incentives",
+    },
+    {
+      builder: "Newmark Homes",
+      text: "Newmark Homes 40. Hometown Heroes. Receive $5,000 toward the purchase of a Newmark home. The page does not print an end date.",
+      sourceLabel: "The George builder incentives",
+      sourceUrl: "https://lifeatthegeorge.com/builder-incentives",
+    },
   ],
   "blue-creek-trails": [
     {
       builder: "Pulte Homes",
-      text: "Up to $70,000 credit on agreements accepted 12/1/26 to 12/31/26. Last checked December 16, 2026.",
+      text: "Up to $70,000 credit on agreements accepted 12/1/26 to 12/31/26. The credit may be applied toward closing costs and prepaids or the standard cost of selected options, excluding lot premiums. It is not valid with other promotions.",
       expires: "12/31/26",
       sourceLabel: "Pulte Homes Blue Creek Trails",
       sourceUrl: "https://www.pulte.com/homes/texas/houston/richmond/blue-creek-trails-211528",
+    },
+    {
+      builder: "Taylor Morrison",
+      text: "Lower your rate for the first 7 years. A conventional 7/6 ARM starting at 3.875% (5.218% APR) when using Taylor Morrison Home Funding. The disclaimer says the rate is valid on new home contracts entered from 11/23/2026 through 12/31/2026 on select Houston area quick move-in homes that close on or before 01/15/2027. The example uses a $500,000 purchase price, a $400,000 loan, 20% down, and a 780 credit score. The banner is on the Blue Creek Trails pages and is written for select Houston area homes, not as a Blue Creek only offer.",
+      expires: "Contract by 12/31/2026. Close by 01/15/2027.",
+      sourceLabel: "Taylor Morrison Blue Creek Trails 50s",
+      sourceUrl: "https://www.taylormorrison.com/tx/houston/richmond/blue-creek-trails-50s",
     },
   ],
   midline: [

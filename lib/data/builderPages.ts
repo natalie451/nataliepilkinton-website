@@ -74,7 +74,7 @@ export const builderPages: BuilderPageData[] = [
       },
       {
         title: "Rate offers on the event page",
-        text: "Extended rate lock: 5.99% (6.28% APR), described as a no-cost lock with as little as 10% down. 4.99% (5.76% APR) FHA 30-year fixed with 3.5% down on select quick move-in homes closing by January 29, 2027. 5.49% (5.76% APR) 30-year fixed on select quick move-in homes.",
+        text: "The Year-End Savings page checked December 21, 2026 does not print a rate, an APR, or a rate-lock offer. Ask Natalie about current incentives for a specific home.",
         sourceLabel: "Toll Brothers Year-End Savings",
         sourceUrl: "https://www.tollbrothers.com/year-end-savings",
       },
