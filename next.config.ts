@@ -20,6 +20,7 @@ const nextConfig: NextConfig = {
     "/podcast/**": ["./content/podcast/**/*"],
   },
   images: {
+unoptimized: true,
     // AVIF when the browser accepts it, WebP otherwise. The hero photo is
     // the usual LCP image, so the smaller format matters on first paint.
     formats: ["image/avif", "image/webp"],
