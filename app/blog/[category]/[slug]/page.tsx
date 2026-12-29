@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import { Container } from "@/components/ui/Container";
 import { Section } from "@/components/ui/Section";
 import { BreadcrumbBar } from "@/components/layout/BreadcrumbBar";
+import { EndCta } from "@/components/cta/EndCta";
 import { MarkdownBody } from "@/components/blog/MarkdownBody";
 import { categoryLabels } from "@/lib/content/blog";
 import { getAllBlogFilePosts, getBlogFilePost, bodyToMarkdown } from "@/lib/content/blogFiles";
@@ -170,6 +171,8 @@ export default async function ArticlePage({ params }: { params: Params }) {
           </div>
         </Container>
       </Section>
+
+      <EndCta audience="general" label="Book a Call" />
     </>
   );
 }
