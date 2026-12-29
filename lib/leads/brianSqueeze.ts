@@ -70,7 +70,7 @@ export function readBrianSqueeze(input: {
     `Goal: ${goal.label}`,
     `Loan interest: ${loan.label}`,
     `Timeline: ${timeline.label}`,
-    "Consent: yes, share with Brian Lupton at HomeRock Mortgage",
+    "Consent: yes, share with Brian Lupton, NMLS #2035744, at HomeRock Mortgage",
     "Not a loan application or an approval.",
   ].join("\n");
 

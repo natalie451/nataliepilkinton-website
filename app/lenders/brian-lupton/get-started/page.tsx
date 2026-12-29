@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { BreadcrumbBar } from "@/components/layout/BreadcrumbBar";
 import { Container } from "@/components/ui/Container";
 import { BrianLoanFitForm } from "@/components/lenders/BrianLoanFitForm";
+import { brianLupton } from "@/lib/content/academy/providers";
 import { siteConfig } from "@/lib/data/navigation";
 import { buildMetadata } from "@/lib/seo/metadata";
 
@@ -31,8 +32,13 @@ export default function BrianGetStartedPage() {
           <div>
             <p className="text-xs font-semibold uppercase tracking-[0.14em] text-cream/80 mt-0">Loan fit quiz</p>
             <h1 className="text-cream text-4xl sm:text-5xl">Find the loan that fits your situation</h1>
+            <p className="mt-md mb-md">
+              <span className="inline-flex max-w-full items-center rounded-xs bg-cream px-sm py-xs text-lg font-semibold leading-snug text-blue">
+                {brianLupton.name}, NMLS #{brianLupton.nmls}, {brianLupton.company}, Company NMLS #{brianLupton.companyNmls}
+              </span>
+            </p>
             <p className="text-cream/90 text-lg">
-              Answer a few questions. Brian Lupton at HomeRock Mortgage follows up. This is not a rate quote and not an approval.
+              Answer a few questions. Brian Lupton, NMLS #{brianLupton.nmls}, at HomeRock Mortgage follows up. This is not a rate quote and not an approval.
             </p>
             <p className="text-sm text-cream/80">
               Natalie is a REALTOR, not a lender. You can choose any lender. Natalie&apos;s phone is {siteConfig.phone}, labeled Natalie.

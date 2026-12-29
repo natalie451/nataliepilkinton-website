@@ -46,6 +46,11 @@ export function BrianLoanFitForm() {
       <div className="bg-cream text-navy rounded-xs p-lg">
         <h2 className="mt-0 text-2xl">Thanks. Brian can take the next step.</h2>
         <p>This is not a loan application and not an approval. You can choose any lender. Natalie is a REALTOR, not a lender.</p>
+        <p>
+          <span className="inline-flex max-w-full items-center rounded-xs bg-blue px-sm py-xs text-lg font-semibold leading-snug text-cream">
+            {brianLupton.name}, NMLS #{brianLupton.nmls}, {brianLupton.company}, Company NMLS #{brianLupton.companyNmls}
+          </span>
+        </p>
         <div className="flex flex-wrap items-center gap-sm">
           <Button href={brianLupton.applyUrl} external>
             Apply with Brian
@@ -60,6 +65,11 @@ export function BrianLoanFitForm() {
 
   return (
     <form onSubmit={handleSubmit} className="bg-white text-navy rounded-xs p-lg shadow-brand-md flex flex-col gap-lg">
+      <p className="m-0">
+        <span className="inline-flex max-w-full items-center rounded-xs bg-blue px-sm py-xs text-lg font-semibold leading-snug text-cream">
+          {brianLupton.name}, NMLS #{brianLupton.nmls}, {brianLupton.company}, Company NMLS #{brianLupton.companyNmls}
+        </span>
+      </p>
       <fieldset className="m-0 border-0 p-0">
         <legend className="font-semibold mb-sm">What do you want to do?</legend>
         <div className="flex flex-col gap-xs">
@@ -114,13 +124,20 @@ export function BrianLoanFitForm() {
       <label className="flex items-start gap-sm text-sm">
         <input type="checkbox" name="consent" value="yes" required className="mt-1" />
         <span>
-          I agree Natalie may share this with Brian Lupton at HomeRock Mortgage so he can follow up. This is not a loan application or an approval. I can choose any lender.
+          I agree Natalie may share this with Brian Lupton, NMLS #{brianLupton.nmls}, at HomeRock Mortgage so he can follow up. This is not a loan application or an approval. I can choose any lender.
         </span>
       </label>
       <input type="text" name="fax" tabIndex={-1} autoComplete="off" aria-hidden="true" className="absolute left-[-9999px] w-px h-px opacity-0" />
-      <Button type="submit" disabled={status === "submitting"}>
-        {status === "submitting" ? "Sending..." : "Find my loan fit"}
-      </Button>
+      <div>
+        <p className="m-0 mb-md">
+          <span className="inline-flex max-w-full items-center rounded-xs bg-blue px-sm py-xs text-lg font-semibold leading-snug text-cream">
+            {brianLupton.name}, NMLS #{brianLupton.nmls}, {brianLupton.company}, Company NMLS #{brianLupton.companyNmls}
+          </span>
+        </p>
+        <Button type="submit" disabled={status === "submitting"}>
+          {status === "submitting" ? "Sending..." : "Find my loan fit"}
+        </Button>
+      </div>
       {status === "error" && (
         <p className="text-sm mb-0" role="alert">
           {message}

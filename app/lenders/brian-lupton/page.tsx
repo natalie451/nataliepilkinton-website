@@ -157,28 +157,52 @@ export default function BrianLuptonPage() {
       <BreadcrumbBar items={crumbs} />
       <Hero
         align="left"
-        title="Brian Lupton, HomeRock Mortgage"
-        subheading="Mortgage loan originator for Texas buyers and landlords. NMLS #2035744. Natalie is a REALTOR, not a lender, and you can choose any lender."
+        title="Brian Lupton"
+        subheading={
+          <>
+            <span className="mb-md flex flex-wrap gap-xs">
+              <span className="inline-flex items-center rounded-xs bg-cream px-sm py-xs text-xl font-semibold leading-snug text-blue">
+                NMLS #{brianLupton.nmls}
+              </span>
+              <span className="inline-flex items-center rounded-xs bg-cream px-sm py-xs text-lg font-semibold leading-snug text-blue">
+                {brianLupton.company}, Company NMLS #{brianLupton.companyNmls}
+              </span>
+            </span>
+            <span className="block font-normal">
+              Mortgage loan originator for Texas buyers and landlords. Natalie is a REALTOR, not a lender, and you can choose any lender.
+            </span>
+          </>
+        }
       >
-        <div className="flex flex-wrap gap-sm">
-          <Button href="/lenders/brian-lupton/get-started" variant="on-blue">
-            Find my loan fit
-          </Button>
-          <Button href={brianLupton.applyUrl} external variant="on-blue">
-            Apply with Brian
-          </Button>
-          <Button href={brianLupton.pageUrl} external variant="on-blue">
-            {"View Brian's page"}
-          </Button>
-          <a href={brianLupton.cellHref} className="inline-flex min-h-12 items-center text-sm font-semibold text-cream underline underline-offset-2">
-            Brian (cell) {brianLupton.cellDisplay}
-          </a>
+        <div className="flex w-full max-w-[42rem] flex-col gap-md rounded-xs border border-cream/40 bg-blue p-lg">
+          <div className="flex flex-wrap gap-xs">
+            <span className="inline-flex items-center rounded-xs bg-cream px-sm py-xs text-lg font-semibold leading-snug text-blue">
+              NMLS #{brianLupton.nmls}
+            </span>
+            <span className="inline-flex items-center rounded-xs bg-cream px-sm py-xs text-lg font-semibold leading-snug text-blue">
+              {brianLupton.company}, Company NMLS #{brianLupton.companyNmls}
+            </span>
+          </div>
+          <div className="flex w-full flex-wrap gap-sm">
+            <Button href="/lenders/brian-lupton/get-started" variant="on-blue">
+              Find my loan fit
+            </Button>
+            <Button href={brianLupton.applyUrl} external variant="on-blue">
+              Apply with Brian
+            </Button>
+            <Button href={brianLupton.pageUrl} external variant="on-blue">
+              {"View Brian's page"}
+            </Button>
+            <a href={brianLupton.cellHref} className="inline-flex min-h-12 items-center text-sm font-semibold text-cream underline underline-offset-2">
+              Brian (cell) {brianLupton.cellDisplay}
+            </a>
+          </div>
         </div>
       </Hero>
       <Section>
         <Container className="max-w-[52rem]">
           <p>
-            Brian Lupton is a mortgage loan originator at HomeRock Mortgage. Company NMLS #{brianLupton.companyNmls}. HomeRock Mortgage is part of the HomeRock Group, the same group of companies as HomeRock Realty, Natalie&apos;s brokerage.
+            Brian Lupton, NMLS #{brianLupton.nmls}, is a mortgage loan originator at HomeRock Mortgage. Company NMLS #{brianLupton.companyNmls}. HomeRock Mortgage is part of the HomeRock Group, the same group of companies as HomeRock Realty, Natalie&apos;s brokerage.
           </p>
           <p>
             This page does not quote rates, points, or program limits, and it does not promise an approval. If a number or a rule matters, ask Brian. Natalie coordinates the property side. The lender sets the terms.
@@ -215,6 +239,9 @@ export default function BrianLuptonPage() {
           </div>
           <div className="mt-2xl rounded-xs bg-blue p-lg text-cream [&_h2]:text-cream [&_p]:text-cream">
             <h2 className="text-cream mt-0">Find the loan that fits your situation</h2>
+            <p className="text-lg font-semibold text-cream">
+              {brianLupton.name}, NMLS #{brianLupton.nmls}, {brianLupton.company}, Company NMLS #{brianLupton.companyNmls}
+            </p>
             <p className="text-cream/90">A short quiz. No rate quote and no approval promise. You can still choose any lender.</p>
             <Button href="/lenders/brian-lupton/get-started" variant="on-blue">
               Find my loan fit
