@@ -33,7 +33,7 @@ export function Footer() {
             <div className="flex flex-wrap items-center gap-sm mb-md">
               <CallOrTextChoice variant="on-blue" size="small" />
               <Button href="/booking" variant="on-blue" size="small">
-                Book a time
+                Book a Call
               </Button>
             </div>
             <ul className="list-none space-y-xs mb-lg text-sm">
