@@ -4,7 +4,7 @@ import { dec10LastChecked, dec10PromoAdditions } from "@/lib/data/builderPromoti
  * Current builder promotions, keyed by community slug.
  * Update this file weekly. Pages read it and do not hard-code offers.
  * Only include language printed on that community's or builder's official page.
- * Last checked: December 21, 2026.
+ * Last checked: December 28, 2026.
  * Toll Brothers and Perry Homes additions: December 10, 2026.
  */
 
@@ -18,34 +18,34 @@ export type BuilderPromo = {
   sourceUrl: string;
 };
 
-export const promoLastChecked = "December 21, 2026";
+export const promoLastChecked = "December 28, 2026";
 
 /** Communities checked on a later date than promoLastChecked. */
 const promoLastCheckedByCommunity: Record<string, string> = {
-  candela: "December 10, 2026",
-  "candela-south": "December 10, 2026",
-  "austin-point": "December 10, 2026",
-  brookewater: "December 10, 2026",
-  valencia: "December 10, 2026",
-  midline: "December 10, 2026",
-  legacy: "December 10, 2026",
+  candela: "December 28, 2026",
+  "candela-south": "December 28, 2026",
+  "austin-point": "December 28, 2026",
+  brookewater: "December 28, 2026",
+  valencia: "December 28, 2026",
+  midline: "December 28, 2026",
+  legacy: "December 28, 2026",
   ...dec10LastChecked,
   "harpers-preserve": "December 14, 2026",
   fairwater: "December 14, 2026",
-  "two-step-farm": "December 14, 2026",
+  "two-step-farm": "December 28, 2026",
   "the-woodlands-hills": "December 14, 2026",
   harmony: "December 14, 2026",
   "towne-lake": "December 14, 2026",
   marvida: "December 14, 2026",
-  sunterra: "December 14, 2026",
-  "sunterra-lakes": "December 14, 2026",
+  sunterra: "December 28, 2026",
+  "sunterra-lakes": "December 28, 2026",
   "valley-ranch": "December 14, 2026",
   "the-canopies": "December 14, 2026",
   tavola: "December 14, 2026",
   amira: "December 14, 2026",
-  elyson: "December 14, 2026",
+  elyson: "December 28, 2026",
   "cane-island": "December 14, 2026",
-  audubon: "December 14, 2026",
+  audubon: "December 28, 2026",
   meridiana: "December 14, 2026",
   pomona: "December 14, 2026",
   riverstone: "December 14, 2026",
@@ -54,20 +54,41 @@ const promoLastCheckedByCommunity: Record<string, string> = {
   "lago-mar": "December 14, 2026",
   "reserve-at-huntsville": "December 14, 2026",
   sila: "December 14, 2026",
-  "hills-of-westlake": "December 9, 2026",
-  silverthorne: "December 9, 2026",
+  "hills-of-westlake": "December 28, 2026",
+  silverthorne: "December 28, 2026",
   "pine-rock-south": "December 9, 2026",
   "gardenlight-city-place": "December 21, 2026",
-  stonebrooke: "December 21, 2026",
-  kresston: "December 21, 2026",
-  "the-george": "December 21, 2026",
-  "enclave-at-newport": "December 21, 2026",
-  "blue-creek-trails": "December 21, 2026",
-  cielo: "December 21, 2026",
-  "madeley-creek-preserve": "December 21, 2026",
-  "woodsons-reserve": "December 21, 2026",
-  "oakhill-reserve": "December 21, 2026",
-  briarley: "December 21, 2026",
+  stonebrooke: "December 28, 2026",
+  kresston: "December 28, 2026",
+  "the-george": "December 28, 2026",
+  "enclave-at-newport": "December 28, 2026",
+  "blue-creek-trails": "December 28, 2026",
+  cielo: "December 28, 2026",
+  "madeley-creek-preserve": "December 28, 2026",
+  "woodsons-reserve": "December 28, 2026",
+  "oakhill-reserve": "December 28, 2026",
+  briarley: "December 28, 2026",
+  wildtree: "December 28, 2026",
+  woodhavyn: "December 28, 2026",
+  escondido: "December 28, 2026",
+  "dunham-pointe": "December 28, 2026",
+  "pecan-ridge": "December 28, 2026",
+  "regency-at-chambers-creek": "December 28, 2026",
+  evergrove: "December 28, 2026",
+  revera: "December 28, 2026",
+  "stonecreek-estates": "December 28, 2026",
+  "walden-creek": "December 28, 2026",
+  jubilee: "December 28, 2026",
+  "the-grand-prairie": "December 28, 2026",
+  "fulshear-lakes": "December 28, 2026",
+  grange: "December 28, 2026",
+  "legacy-prairie-at-katy-court": "December 28, 2026",
+  sienna: "December 28, 2026",
+  riceland: "December 28, 2026",
+  "cross-creek-west": "December 28, 2026",
+  // Not rechecked on December 28, 2026: no builder promotion is listed for these.
+  watersong: "December 21, 2026",
+  "heritage-bend": "December 21, 2026",
 };
 
 /** Perry Year End Sales Event terms checked December 10, 2026. Same banner on these communities. */
@@ -146,10 +167,10 @@ export const builderPromotions: Record<string, BuilderPromo[]> = {
     },
     {
       builder: "Ravenna Homes",
-      text: "Christmas tree, family photo shoot, and a 4.75% interest rate on 70-foot lots. The linked flyer says 4.75% (5.977% APR) on a conventional 7/6 ARM, a 10-foot Christmas tree, and a family photo shoot on select inventory homes. The contract must be written between 11/02/2026 and 12/31/2026 and must close within 30 days. The example uses a 740 credit score and 25% down.",
+      text: "Christmas tree, family photo shoot, and a 4.75% interest rate on 70-foot lots. The ARTAVIA savings page still prints that 4.75% headline, but the flyer it links now says 4.99% (6.241% APR) on a conventional 7/6 ARM, a 10-foot Christmas tree, and a family photo shoot on select inventory homes. The contract must be written between 12/1/2026 and 12/31/2026 and must close within 30 days. The example uses a 740 credit score and 25% down.",
       expires: "Contract by 12/31/2026. Close within 30 days.",
       sourceLabel: "ARTAVIA Ravenna holiday flyer",
-      sourceUrl: "https://artaviatx.com/wp-content/uploads/2026/06/Seeing-is-Believing-2026.pdf",
+      sourceUrl: "https://artaviatx.com/wp-content/uploads/2026/06/Seeing-is-Believing-12.31.26.pdf",
     },
     {
       builder: "Jamestown Estate Homes",
@@ -254,15 +275,15 @@ export const builderPromotions: Record<string, BuilderPromo[]> = {
     },
     {
       builder: "Toll Brothers",
-      text: "Lock Your Rate While Your Home Is Built. 5.99% (6.28% APR) with a no-cost extended rate lock, with as little as 10% down. The rate stays the same from the day you lock through closing. The offer page says it is valid for new buyers who sign an Agreement of Sale on select homes on or after 12/4/26 and close by 8/13/27. FHA and VA loans are not eligible. The example uses a $555,556 sales price, a $500,000 loan, and a 740 credit score.",
-      expires: "Sign on or after 12/4/26. Close by 8/13/27.",
+      text: "Lock Your Rate While Your Home Is Built. 5.99% (6.28% APR) with a no-cost extended rate lock, with as little as 10% down. The rate stays the same from the day you lock through closing. The offer page says it is valid for new buyers who sign an Agreement of Sale on select homes on or after 12/4/26 and close by 8/31/27. FHA and VA loans are not eligible. The example uses a $555,556 sales price, a $500,000 loan, and a 740 credit score.",
+      expires: "Sign on or after 12/4/26. Close by 8/31/27.",
       sourceLabel: "Toll Brothers rate lock, Woodson's Reserve",
       sourceUrl: "https://www.tollbrothers.com/luxury-homes-for-sale/Texas/Woodson's-Reserve/event/5.99",
     },
   ],
   bridgeland: [
     {
-      builder: "Beazer Homes",
+      builder: "Coventry Homes",
       text: "National sales event through 12/31/26. The Bridgeland incentives page does not print the dollar amount.",
       expires: "12/31/26",
       sourceLabel: "Bridgeland builder incentives",
@@ -492,7 +513,7 @@ export const builderPromotions: Record<string, BuilderPromo[]> = {
   "massey-oaks": [
     {
       builder: "Meritage Homes",
-      text: "Unwrap Your Year-End Savings. Now through December 31, savings up to $88,000, a monthly payment as low as $1,823, plus up to $15,000 in closing costs on eligible homes. The community page does not print the year on December 31.",
+      text: "Unwrap Your Year-End Savings. Now through December 31, payments as low as $1,747 a month with a 4.5% fixed rate (5.752% APR), plus up to $15,000 toward closing costs on eligible homes. The linked promotion details say the purchase agreement must be entered and accepted between December 16, 2026 and December 31, 2026, and the home must close within 60 days. The rate buydown and the closing cost credit require financing through MTH Mortgage and closing with Carefree Title, and the closing cost credit cannot exceed 3% of the base price. A buyer is not required to use them to buy the home. Meritage is not a lender. Natalie is a REALTOR, not a lender, and works with whatever lender the buyer chooses. The community page does not print the year on December 31.",
       expires: "December 31",
       sourceLabel: "Meritage, Massey Oaks Village",
       sourceUrl: "https://www.meritagehomes.com/state/tx/houston/massey-oaks-village",
@@ -629,7 +650,7 @@ export const builderPromotions: Record<string, BuilderPromo[]> = {
   evergreen: [
     {
       builder: "Chesmar Homes",
-      text: "The Chesmar incentives page offers 30-year fixed rates on select homes that close by 6/30/27: 5.500% (6.244% APR) FHA, 5.999% (6.140% APR) conventional, and 5.500% (5.796% APR) VA. Purchase agreements must be signed between December 16, 2026 and December 27, 2026, with financing from HomeAmerican Mortgage. The page says Chesmar and HomeAmerican are affiliated, and that a buyer is not required to use HomeAmerican.",
+      text: "Ask Natalie about current incentives. The Chesmar incentives page checked December 28, 2026 still prints the 30-year fixed rate offer, but it only covered purchase agreements signed between December 16, 2026 and December 27, 2026, so that signing window has ended.",
       expires: "Sign by December 27, 2026. Close by June 30, 2027.",
       sourceLabel: "Chesmar Homes incentives",
       sourceUrl: "https://www.chesmar.com/incentives/",
@@ -672,7 +693,7 @@ export const builderPromotions: Record<string, BuilderPromo[]> = {
   "stewarts-ranch": [
     {
       builder: "Meritage Homes",
-      text: "Unwrap Your Year-End Savings. Now through December 31, savings up to $88,000, a monthly payment as low as $1,823, plus up to $15,000 in closing costs on eligible homes. The community page does not print the year on December 31.",
+      text: "Unwrap Your Year-End Savings. Now through December 31, payments as low as $1,747 a month with a 4.5% fixed rate (5.752% APR), plus up to $15,000 toward closing costs on eligible homes. The linked promotion details say the purchase agreement must be entered and accepted between December 16, 2026 and December 31, 2026, and the home must close within 60 days. The rate buydown and the closing cost credit require financing through MTH Mortgage and closing with Carefree Title, and the closing cost credit cannot exceed 3% of the base price. A buyer is not required to use them to buy the home. Meritage is not a lender. Natalie is a REALTOR, not a lender, and works with whatever lender the buyer chooses. The community page does not print the year on December 31.",
       expires: "December 31",
       sourceLabel: "Meritage Homes, Stewart's Ranch",
       sourceUrl: "https://www.meritagehomes.com/state/tx/houston/stewarts-ranch",
@@ -686,11 +707,18 @@ export const builderPromotions: Record<string, BuilderPromo[]> = {
       sourceLabel: "D.R. Horton, Tamarron",
       sourceUrl: "https://www.drhorton.com/texas/houston/fulshear/tamarron",
     },
+    {
+      builder: "D.R. Horton",
+      text: "Limited time opportunity: Special Interest Rate of 4.99% (6.031% APR) on an FHA 30-year fixed-rate mortgage on certain D.R. Horton homes. The page says the rate is also available for VA and USDA loan programs. The buyer must contract on or after 12/10/26 and close by 2/26/27. To receive this offer, the borrower is required to pay a 3.500% discount point, which may be paid with a seller financing incentive. The example uses a $313,965 sales price, a $308,278 loan amount, and 3.5% down. Financing is through DHI Mortgage, a D.R. Horton affiliate. Natalie is a REALTOR, not a lender, and works with whatever lender the buyer chooses.",
+      expires: "Contract on or after 12/10/26. Close by 2/26/27.",
+      sourceLabel: "D.R. Horton, Tamarron",
+      sourceUrl: "https://www.drhorton.com/texas/houston/fulshear/tamarron",
+    },
   ],
   balmoral: [
     {
       builder: "Chesmar Homes",
-      text: "The Chesmar incentives page offers 30-year fixed rates on select homes that close by 6/30/27: 5.500% (6.244% APR) FHA, 5.999% (6.140% APR) conventional, and 5.500% (5.796% APR) VA. Purchase agreements must be signed between December 16, 2026 and December 27, 2026, with financing from HomeAmerican Mortgage. Chesmar and HomeAmerican are affiliated, and a buyer is not required to use HomeAmerican.",
+      text: "Ask Natalie about current incentives. The Chesmar incentives page checked December 28, 2026 still prints the 30-year fixed rate offer, but it only covered purchase agreements signed between December 16, 2026 and December 27, 2026, so that signing window has ended.",
       expires: "Sign by December 27, 2026. Close by June 30, 2027.",
       sourceLabel: "Chesmar Homes incentives",
       sourceUrl: "https://www.chesmar.com/incentives/",
@@ -767,8 +795,8 @@ export const builderPromotions: Record<string, BuilderPromo[]> = {
     },
     {
       builder: "Toll Brothers",
-      text: "Lock Your Rate While Your Home Is Built. 5.99% (6.28% APR) with a no-cost extended rate lock, with as little as 10% down. The rate stays the same from the day you lock through closing. The offer page says it is valid for new buyers who sign an Agreement of Sale on select homes on or after 12/4/26 and close by 8/13/27. FHA and VA loans are not eligible. The example uses a $555,556 sales price, a $500,000 loan, and a 740 credit score.",
-      expires: "Sign on or after 12/4/26. Close by 8/13/27.",
+      text: "Lock Your Rate While Your Home Is Built. 5.99% (6.28% APR) with a no-cost extended rate lock, with as little as 10% down. The rate stays the same from the day you lock through closing. The offer page says it is valid for new buyers who sign an Agreement of Sale on select homes on or after 12/4/26 and close by 8/31/27. FHA and VA loans are not eligible. The example uses a $555,556 sales price, a $500,000 loan, and a 740 credit score.",
+      expires: "Sign on or after 12/4/26. Close by 8/31/27.",
       sourceLabel: "Toll Brothers rate lock, Oakhill Reserve",
       sourceUrl: "https://www.tollbrothers.com/luxury-homes-for-sale/Texas/Toll-Brothers-at-Oakhill-Reserve/event/5.99",
     },
@@ -818,7 +846,7 @@ export const builderPromotions: Record<string, BuilderPromo[]> = {
     },
     {
       builder: "First America Homes",
-      text: "More Choices. More Home. Up to $75,000 in total Design Center funds, extended through December 24. The offer is valid only on contracts for dirt-sale and to-be-built homes in Houston signed between December 1 and December 24, 2026. First America Homes contributes up to $37,500 and the buyer contributes an equal amount, up to $37,500. Eligibility requires Stone Meadow Lending and Platinum Title Company.",
+      text: "Ask Natalie about current incentives. The First America Homes Houston promotion page checked December 28, 2026 still says More Choices. More Home. and extended through December 24, for contracts signed between December 1 and December 24, 2026, so that contract window has ended.",
       expires: "December 24, 2026",
       sourceLabel: "First America Homes Houston promotion",
       sourceUrl: "https://www.firstamericahomes.com/hou-promotion/",
