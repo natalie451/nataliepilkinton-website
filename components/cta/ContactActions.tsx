@@ -31,7 +31,7 @@ export function ContactActions({
   showReview = false,
   layout = "inline",
   bookHref = "/booking",
-  bookLabel = "Book a time",
+  bookLabel = "Book a Call",
   buttonClassName,
   className,
 }: ContactActionsProps) {

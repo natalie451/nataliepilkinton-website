@@ -16,7 +16,7 @@ export function MobileContactBar() {
             href="/booking"
             className="flex items-center justify-center min-h-14 px-sm py-3 text-sm font-semibold text-cream hover:bg-white/10"
           >
-            Book a time
+            Book a Call
           </a>
         </li>
       </ul>
