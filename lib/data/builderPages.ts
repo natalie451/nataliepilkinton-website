@@ -74,7 +74,7 @@ export const builderPages: BuilderPageData[] = [
       },
       {
         title: "Rate offers on the event page",
-        text: "The Year-End Savings page checked December 21, 2026 does not print a rate, an APR, or a rate-lock offer. Ask Natalie about current incentives for a specific home.",
+        text: "The Year-End Savings page checked December 28, 2026 does not print a rate, an APR, or a rate-lock offer. Ask Natalie about current incentives for a specific home.",
         sourceLabel: "Toll Brothers Year-End Savings",
         sourceUrl: "https://www.tollbrothers.com/year-end-savings",
       },

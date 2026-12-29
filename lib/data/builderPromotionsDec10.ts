@@ -54,7 +54,7 @@ export const dec10PromoAdditions: Record<string, BuilderPromo[]> = {
   ],
   sienna: [
     tollPromo(
-      "Sienna: $50,000 to $110,000, and appliance packages on some homes. Regency at Sienna, the 55+ section: up to $60,000 to $100,000 plus 2 years of HOA dues.",
+      "Sienna, checked December 28, 2026: $50,000 to $150,000 in flex credit, varying by home, with an included appliance package and blinds on some homes and closing costs on others. Toll lists up to $150,000 flex credit plus $20,000 in closing costs on the Signature Collection. Regency at Sienna, the 55+ section: up to $60,000 to $100,000 plus 2 years of HOA dues.",
     ),
     perryPromo(),
   ],
@@ -98,7 +98,7 @@ export const dec10PromoAdditions: Record<string, BuilderPromo[]> = {
     ),
   ],
   woodhavyn: [
-    tollPromo("Woodhavyn: up to $80,000 plus $10,000 in closing costs."),
+    tollPromo("Woodhavyn: up to $70,000 flex credit plus $10,000 in closing costs, checked December 28, 2026."),
     perryPromo("The community incentives page did not list a separate Perry offer. Perry's Houston Year End Sales Event is the offer used here."),
   ],
   "dunham-pointe": [tollPromo("Dunham Pointe: $80,000 plus $10,000, and $120,000 plus $20,000, varying by home.")],
