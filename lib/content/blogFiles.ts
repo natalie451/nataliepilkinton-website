@@ -10,6 +10,8 @@ import path from "path";
 export type BlogFilePost = {
   slug: string;
   title: string;
+  /** Optional search title from the file's SEO TITLE line. */
+  seoTitle?: string;
   category: string;
   excerpt: string;
   image?: string;
@@ -84,6 +86,7 @@ function parseFile(raw: string): BlogFilePost | null {
   return {
     slug: meta.slug,
     title: meta.title,
+    seoTitle: meta["seo title"] || undefined,
     category: meta.category,
     excerpt: meta.excerpt ?? "",
     image: meta.image || headerImage,

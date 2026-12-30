@@ -1,0 +1,97 @@
+TITLE: Seller Closing Costs in Texas: What Houston Area Sellers Actually Pay in 2027
+SEO TITLE: Seller Closing Costs in Texas: A 2027 Houston Guide
+CATEGORY: selling
+SLUG: seller-closing-costs-texas-houston
+DATE: December 29, 2026
+READ TIME: 6 min
+EXCERPT: What Houston sellers pay at closing in Texas: title policy, tax prorations, HOA fees, commissions, and concessions, with 2027 example math.
+
+================================================================================
+
+## Short answer
+
+Texas has no real estate transfer tax, so a seller's closing costs here come down to a short list: paying off your loan, the owner's title policy if your contract says you cover it, your share of the escrow fee, property tax prorations, HOA resale fees, any repairs or concessions you agree to, and brokerage compensation, which is fully negotiable. On a home near Houston's November 2026 median price of $312,500, the owner's title policy basic premium alone is about $1,830 under the state's 2026 rates.
+
+## Why this matters for sellers right now
+
+Spring, The Woodlands, Conroe, Tomball, and Cypress sellers are heading into 2027 with more competition than a year ago. According to the [Houston Association of Realtors November 2026 report](https://www.har.com/content/mls?print=1), the median single family price fell 3.8% to $312,500, its lowest level since January 2022. Active listings rose 6.5% to 38,497, inventory climbed to a 5.3 month supply, and homes took an average of 61 days to sell.
+
+Mortgage rates are also still high. [Freddie Mac](https://www.freddiemac.com/pmms) reported a 30 year fixed average of 7.21% as of December 24, 2026, compared with 6.18% a year earlier. When buyers are stretched, they ask for help with closing costs and repairs. Knowing your real net before you list helps you price with confidence and negotiate without surprises.
+
+## What Texas sellers usually pay
+
+The Texas Real Estate Commission resale contract, [TREC form 20-19](https://www.trec.texas.gov/forms/one-four-family-residential-contract-resale), spells out who pays what. Here is how the main items break down.
+
+### 1. Your mortgage payoff and lien release
+
+Paragraph 12 of the contract lists seller expenses, starting with releases of existing liens, including any prepayment penalties and recording fees, plus tax statements or certificates, preparing the deed, and one half of the escrow fee. Your payoff is usually the biggest number on your settlement statement, so request a payoff quote from your lender early.
+
+### 2. The owner's title policy
+
+In Texas, the contract has a box that says whether the seller or the buyer pays for the buyer's owner policy of title insurance. It is a negotiated term, so read it carefully before you sign.
+
+The good news is that title premiums are set by the state, not shopped company by company. The [Texas Department of Insurance 2026 rate schedule](https://www.tdi.texas.gov/title/titlerates2026.html), effective March 1, 2026, sets the basic premium for a policy between $100,001 and $1,000,000 at $780 plus 0.494% of the amount over $100,000. That works out to:
+
+- $312,500 sale: about $1,830
+- $350,000 sale: about $2,015
+- $450,000 sale: about $2,509
+
+Endorsements and other title company charges can be added, so ask your title company for a full quote.
+
+### 3. Property tax prorations
+
+This is the cost North Houston sellers forget most. Texas property taxes are billed in the fall and, under [Texas Tax Code Section 31.02](https://statutes.capitol.texas.gov/Docs/TX/htm/TX.31.htm), are delinquent if not paid before February 1 of the following year. That means when you close in 2027, the 2027 bill has not been sent yet.
+
+Paragraph 13 of the TREC contract prorates current year taxes through closing, and the parties adjust once the actual bill is available. In practice, the seller gives the buyer a credit for the days the seller owned the home.
+
+*Example only:* if your estimated 2027 tax bill is $8,000 and you close on March 31, you owned the home for 90 days of the year. Your credit to the buyer would be about $1,973 ($8,000 x 90 / 365).
+
+Many homes in Spring, Cypress, and parts of Montgomery County sit inside a MUD, and that MUD rate is part of the total tax bill being prorated. If you sell in January, also make sure your 2026 taxes are paid before the February 1 delinquency date.
+
+### 4. HOA resale certificate and transfer fees
+
+If your home is in an HOA, like most master planned communities around The Woodlands, Spring, and Cypress, the association prepares a resale certificate. [Texas Property Code Section 207.003](https://texas.public.law/statutes/tex._prop._code_section_207.003) caps that fee at $375, plus up to $75 for an update. The certificate must also list any transfer fees, so ask your HOA management company for the full fee list. Who pays each fee depends on your contract and the HOA addendum.
+
+### 5. Brokerage compensation
+
+Since the [NAR settlement practice changes took effect August 17, 2024](https://www.nar.realtor/magazine/real-estate-news/nar-practice-changes-to-take-effect-august-17), offers of buyer agent compensation are no longer made through the MLS. The current TREC contract states that brokerage compensation is not set by law and is fully negotiable. A seller can choose whether to contribute toward the buyer's broker, and that choice is written into paragraph 12B. Talk through the options with your listing agent before you go live.
+
+### 6. Seller concessions and repairs
+
+Paragraph 12A lets a seller agree to pay a set dollar amount toward the buyer's expenses. With inventory up across Greater Houston, concessions are a common negotiating tool. A concession can sometimes help more than a price cut, but it comes straight off your net, so plan for it.
+
+## What you will not pay in Texas
+
+Under the [Texas Constitution, Article 8, Section 29](https://statutes.capitol.texas.gov/Docs/CN/htm/CN.8.htm), no law enacted after January 1, 2016 may impose a transfer tax on a sale that conveys fee simple title to real property. Unlike sellers in many other states, you will not see a state or county transfer tax on your Harris County or Montgomery County closing statement.
+
+## How to estimate your net before you list
+
+1. Start with a realistic price based on current neighborhood comps, not last year's peak.
+2. Subtract your loan payoff.
+3. Subtract the owner's title policy if you are covering it.
+4. Subtract your estimated tax proration, HOA fees, and half of the escrow fee.
+5. Subtract any brokerage compensation and a concession cushion.
+
+Want a real number for your home? Start with a [free home value estimate](/sellers/home-value), then walk through my [Houston home sale checklist](/blog/selling/houston-sale-checklist) so nothing surprises you at the closing table.
+
+## FAQs
+
+### Who pays for title insurance in Texas, the buyer or the seller?
+
+It depends on the contract. The TREC resale contract has a checkbox for whether the seller or the buyer pays for the owner's title policy. The premium itself is set by the Texas Department of Insurance, so the rate is the same at every title company.
+
+### How are property taxes handled when I sell my house in Houston?
+
+Current year taxes are prorated to the closing date. Because Texas bills arrive in the fall, sellers usually give the buyer a credit for the days they owned the home, and the parties adjust when the actual bill is available.
+
+### Does Texas charge a transfer tax when you sell a house?
+
+No. The Texas Constitution prohibits laws enacted after January 1, 2016 from imposing a transfer tax on a sale of fee simple title to real property.
+
+
+**Natalie Pilkinton, REALTOR®**
+HomeRock Realty
+(832) 981-5271
+natalie@nataliepilkinton.com
+www.nataliepilkinton.com
+TREC License #744998

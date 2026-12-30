@@ -32,7 +32,8 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
   }
 
   return buildMetadata({
-    title: post.title,
+    title: post.seoTitle ?? post.title,
+    absoluteTitle: Boolean(post.seoTitle),
     description: post.excerpt,
     path: `/blog/${post.category}/${post.slug}`,
     image: post.image,
