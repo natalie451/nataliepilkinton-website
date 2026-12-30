@@ -82,7 +82,7 @@ export function HomeHero() {
       <Container className="relative z-10 py-24 max-md:py-16">
         <div className="max-w-[48rem]">
           <Eyebrow tone="on-dark" className="mb-6">
-            North Houston Real Estate
+            Greater Houston Real Estate
           </Eyebrow>
           <h1
             id="home-hero-heading"
@@ -90,7 +90,7 @@ export function HomeHero() {
           >
             Find your place
             <br />
-            in <em className="italic">North Houston.</em>
+            in <em className="italic">Greater Houston.</em>
           </h1>
           <p className="mb-9 max-w-[28rem] text-[1.0625rem] leading-relaxed text-cream/90">
             From your first showing to your final walk-through, I&apos;ll help you buy, sell or build a home that fits
