@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { BreadcrumbBar } from "@/components/layout/BreadcrumbBar";
+import { Eyebrow } from "@/components/ui/Editorial";
 import { Section } from "@/components/ui/Section";
 import { Container } from "@/components/ui/Container";
 import { FAQ } from "@/components/sections/FAQ";
@@ -41,25 +42,23 @@ export default function HomeValuePage() {
         ]}
       />
 
-      <section className="bg-blue">
+      <section className="border-b border-gray-light bg-cream">
         <Container className="grid items-start gap-md py-md lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)] lg:gap-lg lg:py-xl">
           <div>
-            <p className="mb-sm text-sm font-semibold uppercase tracking-[0.08em] text-cream">
-              North Houston and Greater Houston
-            </p>
-            <h1 className="mt-0 mb-sm text-[1.65rem] leading-tight text-cream md:text-4xl">
+            <Eyebrow className="mb-5">North Houston and Greater Houston</Eyebrow>
+            <h1 className="mt-0 mb-5 font-serif font-normal text-[1.9rem] leading-[1.1] tracking-[-0.02em] text-blue md:text-[2.75rem]">
               Get a free, custom home value prepared by Natalie
             </h1>
-            <p className="mb-0 text-base text-cream lg:hidden">
+            <p className="mb-0 text-base text-gray-dark lg:hidden">
               Natalie prepares a HAR neighborhood comp report herself. This page does not show a price.
             </p>
-            <p className="mb-0 hidden text-lg text-cream lg:block">
+            <p className="mb-0 hidden text-lg text-gray-dark lg:block">
               Homeowners in North Houston and Greater Houston can ask for a neighborhood comp report built from recent
               HAR sales. Natalie prepares it herself. It is not a generic automated estimate, and this page does not
               show a price on screen.
             </p>
           </div>
-          <div id="request" className="scroll-mt-28 rounded-xs bg-white p-lg text-ink shadow-brand-lg">
+          <div id="request" className="scroll-mt-28 rounded-none border border-gray-light border-t-2 border-t-blue bg-white p-lg text-ink">
             <h2 className="mt-0 mb-sm text-2xl text-navy">Get your home value</h2>
             <p className="text-sm text-gray-dark">
               Send the address and your timeline. Natalie follows up with the report. This form does not produce an
@@ -75,7 +74,7 @@ export default function HomeValuePage() {
           <h2 className="text-3xl">What you get</h2>
           <ol className="m-0 grid list-none grid-cols-3 gap-lg p-0 max-lg:grid-cols-1">
             {steps.map((step, index) => (
-              <li key={step.title} className="rounded-xs border border-gray-light bg-white p-lg">
+              <li key={step.title} className="border-t border-blue/25 pt-5">
                 <p className="mb-xs text-sm font-semibold uppercase tracking-[0.08em] text-blue">Step {index + 1}</p>
                 <h3 className="mt-0 text-2xl">{step.title}</h3>
                 <p className="mb-0 text-gray-dark">{step.text}</p>

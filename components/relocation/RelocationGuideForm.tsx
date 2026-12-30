@@ -7,7 +7,7 @@ import { relocationGuidePath, relocationGuideStorageKey } from "@/lib/content/re
 import { submitLead } from "@/lib/leads/submit";
 
 const inputClasses =
-  "w-full p-md border border-gray-light rounded-xs text-base font-sans bg-white text-navy focus:outline-none focus:border-blue focus:shadow-[0_0_0_3px_rgba(26,79,191,0.1)]";
+  "w-full p-md border border-gray-medium rounded-none text-base font-sans bg-white text-navy focus:outline-none focus:border-blue";
 
 const timelines = [
   "Already in the area",

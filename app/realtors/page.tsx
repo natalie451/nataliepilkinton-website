@@ -55,11 +55,11 @@ export default function RealtorsPage() {
           <h2>Business Growth Framework</h2>
           <div className="grid grid-cols-4 max-md:grid-cols-2 gap-lg">
             {framework.map((item) => (
-              <div key={item.title} className="bg-gradient-to-br from-blue to-blue-hover text-cream p-lg rounded-xs">
-                <div className="text-3xl mb-md w-[60px] h-[60px] bg-blue/10 border-2 border-blue rounded-xs flex items-center justify-center">
+              <div key={item.title} className="border-t-2 border-blue/40 pt-5">
+                <div className="text-3xl mb-md flex items-center">
                   {item.icon}
                 </div>
-                <h3 className="text-white text-lg mt-md mb-0">{item.title}</h3>
+                <h3 className="text-blue text-2xl font-normal mt-md mb-0">{item.title}</h3>
               </div>
             ))}
           </div>

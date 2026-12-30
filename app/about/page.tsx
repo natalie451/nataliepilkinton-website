@@ -127,10 +127,10 @@ export default function AboutPage() {
               width={640}
               height={640}
               sizes="(max-width: 768px) 100vw, 50vw"
-              className="w-full h-auto rounded-sm"
+              className="w-full h-auto"
               priority
             />
-            <div>
+            <div className="space-y-md">
               <h2>Who is Natalie Pilkinton?</h2>
               <p className="text-lg">
                 Natalie Pilkinton is a Houston-area REALTOR® with HomeRock Realty, a real estate investor and an
@@ -155,16 +155,16 @@ export default function AboutPage() {
         <Container>
           <h2>Real estate experience</h2>
           <ul className="grid grid-cols-3 max-md:grid-cols-1 gap-lg list-none p-0 mt-xl">
-            <li className="bg-white rounded-xs p-lg border border-gray-light">
-              <p className="text-3xl font-bold text-navy mb-xs">20+ years</p>
+            <li className="border-t border-blue/25 pt-5">
+              <p className="font-serif text-3xl font-normal text-blue mb-xs">20+ years</p>
               <p className="text-gray-dark mb-0">in Houston-area real estate</p>
             </li>
-            <li className="bg-white rounded-xs p-lg border border-gray-light">
-              <p className="text-3xl font-bold text-navy mb-xs">500+ families</p>
+            <li className="border-t border-blue/25 pt-5">
+              <p className="font-serif text-3xl font-normal text-blue mb-xs">500+ families</p>
               <p className="text-gray-dark mb-0">helped to buy a home, across brokerages and her own investing</p>
             </li>
-            <li className="bg-white rounded-xs p-lg border border-gray-light">
-              <p className="text-3xl font-bold text-navy mb-xs">Residential + investment</p>
+            <li className="border-t border-blue/25 pt-5">
+              <p className="font-serif text-3xl font-normal text-blue mb-xs">Residential + investment</p>
               <p className="text-gray-dark mb-0">resale, new construction, wholesaling and multifamily syndication</p>
             </li>
           </ul>
@@ -225,9 +225,9 @@ export default function AboutPage() {
             <div>
               <h2>Markets served</h2>
               <p>Based in Spring, TX. She serves {serviceRegion}, including {formatCityList(serviceAreas.slice(1))}:</p>
-              <ul className="flex flex-wrap gap-sm list-none p-0">
+              <ul className="flex flex-wrap gap-x-6 gap-y-2 list-none p-0 border-y border-gray-light py-5">
                 {serviceAreas.map((market) => (
-                  <li key={market} className="px-md py-xs rounded-full border border-gray-light bg-white text-navy text-sm font-semibold">
+                  <li key={market} className="font-serif text-lg text-blue">
                     {market}
                   </li>
                 ))}

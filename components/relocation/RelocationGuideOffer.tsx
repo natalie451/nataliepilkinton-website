@@ -10,7 +10,7 @@ export function RelocationGuideOffer({ sourcePath }: { sourcePath: string }) {
       <Container>
         <div className="grid grid-cols-2 max-lg:grid-cols-1 gap-xl items-start">
           <div>
-            <p className="mb-sm text-xs font-semibold uppercase tracking-[0.16em] text-blue">Free guide</p>
+            <p className="mb-sm text-[0.6875rem] font-medium uppercase tracking-[0.18em] text-slate">Free guide</p>
             <h2 className="mt-0">Free North Houston Relocation Guide</h2>
             <p className="text-gray-dark">
               A short guide on this site for people moving to Spring, The Woodlands, Conroe, and the rest of north
@@ -23,7 +23,7 @@ export function RelocationGuideOffer({ sourcePath }: { sourcePath: string }) {
               </Link>
             </p>
           </div>
-          <div className="rounded-xs border border-gray-light bg-white p-lg">
+          <div className="rounded-none border border-gray-light border-t-2 border-t-blue bg-white p-lg">
             <h3 className="mt-0 text-navy">Send me the guide</h3>
             <RelocationGuideForm sourcePath={sourcePath} />
           </div>

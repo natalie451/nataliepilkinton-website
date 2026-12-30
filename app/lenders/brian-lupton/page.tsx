@@ -161,16 +161,16 @@ export default function BrianLuptonPage() {
         subheading="Mortgage loan originator for Texas buyers and landlords. NMLS #2035744. Natalie is a REALTOR, not a lender, and you can choose any lender."
       >
         <div className="flex flex-wrap gap-sm">
-          <Button href="/lenders/brian-lupton/get-started" variant="on-blue">
+          <Button href="/lenders/brian-lupton/get-started" variant="primary">
             Find my loan fit
           </Button>
-          <Button href={brianLupton.applyUrl} external variant="on-blue">
+          <Button href={brianLupton.applyUrl} external variant="primary">
             Apply with Brian
           </Button>
-          <Button href={brianLupton.pageUrl} external variant="on-blue">
+          <Button href={brianLupton.pageUrl} external variant="primary">
             {"View Brian's page"}
           </Button>
-          <a href={brianLupton.cellHref} className="inline-flex min-h-12 items-center text-sm font-semibold text-cream underline underline-offset-2">
+          <a href={brianLupton.cellHref} className="inline-flex min-h-12 items-center text-sm font-semibold text-blue underline underline-offset-4 hover:text-blue-hover">
             Brian (cell) {brianLupton.cellDisplay}
           </a>
         </div>
@@ -186,7 +186,7 @@ export default function BrianLuptonPage() {
           <h2>Situations Brian can help with</h2>
           <div className="grid gap-lg">
             {scenarios.map((item) => (
-              <article key={item.title} className="rounded-xs border border-gray-light bg-cream p-lg">
+              <article key={item.title} className="border-t border-blue/25 pt-5">
                 <h3 className="mt-0 text-navy">{item.title}</h3>
                 <p className="mb-sm">
                   <strong className="text-navy">Who it fits. </strong>

@@ -20,10 +20,10 @@ const interestLabels: Record<LeadInterest, string> = {
 };
 
 const inputClasses =
-  "w-full px-3 py-2 border border-gray-light rounded-xs text-sm font-sans bg-white text-navy focus:outline-none focus:border-blue";
+  "w-full px-3 py-2 border border-gray-medium rounded-none text-sm font-sans bg-white text-navy focus:outline-none focus:border-blue";
 
 const creamControl =
-  "inline-flex items-center rounded-full border border-blue bg-cream px-sm py-1 text-sm font-semibold text-navy shadow-brand-sm hover:bg-white hover:text-navy";
+  "inline-flex items-center border border-blue bg-cream px-sm py-1 text-xs font-semibold uppercase tracking-[0.08em] text-navy hover:bg-white hover:text-navy";
 
 function messageText(message: UIMessage) {
   return message.parts
@@ -90,12 +90,12 @@ export function NatalieChat() {
   }
 
   return (
-    <div className="fixed z-[1050] right-3 bottom-[calc(5.5rem+env(safe-area-inset-bottom))] md:right-6 md:bottom-6">
+    <div className="fixed z-[1110] right-3 bottom-[calc(var(--chat-bottom)+env(safe-area-inset-bottom))] md:right-6 md:bottom-4">
       {open && (
         <section
           role="dialog"
           aria-label="Chat with Natalie"
-          className="mb-sm flex h-[min(32rem,calc(100dvh-5.5rem-4.75rem-env(safe-area-inset-bottom)))] w-[min(24rem,calc(100vw-1.5rem))] flex-col overflow-hidden rounded-xs border border-gray-light bg-cream shadow-brand-lg md:h-[min(36rem,calc(100dvh-7.5rem))]"
+          className="mb-sm flex h-[min(32rem,calc(100dvh-var(--chat-bottom)-4.75rem-env(safe-area-inset-bottom)))] w-[min(24rem,calc(100vw-1.5rem))] flex-col overflow-hidden rounded-none border border-gray-light bg-cream shadow-brand-lg md:h-[min(36rem,calc(100dvh-7.5rem))]"
         >
           <header className="shrink-0 bg-blue text-cream px-md py-sm flex items-start justify-between gap-sm">
             <div>
@@ -128,8 +128,8 @@ export function NatalieChat() {
                   key={message.id}
                   className={
                     mine
-                      ? "text-sm text-white bg-blue rounded-xs px-sm py-xs ml-lg mb-0"
-                      : "text-sm text-navy bg-white border border-gray-light rounded-xs px-sm py-xs mr-lg mb-0"
+                      ? "text-sm text-white bg-blue rounded-none px-sm py-xs ml-lg mb-0"
+                      : "text-sm text-navy bg-white border border-gray-medium rounded-none px-sm py-xs mr-lg mb-0"
                   }
                 >
                   {text}

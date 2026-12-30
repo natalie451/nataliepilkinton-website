@@ -49,7 +49,7 @@ export default function JoinMyTeamPage() {
         subheading="Natalie Pilkinton is with HomeRock Realty, for licensed agents and for people who are new or still getting licensed. Join as an individual agent or join a team. The work is across Texas and Florida."
         align="left"
       >
-        <ContactActions tone="on-dark" size="large" />
+        <ContactActions tone="on-light" size="large" />
       </Hero>
 
       <Section>
@@ -60,7 +60,7 @@ export default function JoinMyTeamPage() {
           </p>
           <div className="mb-xl grid grid-cols-3 gap-lg max-lg:grid-cols-1">
             {headlineFacts.map((fact) => (
-              <article key={fact.label} className="rounded-xs border border-gray-light border-t-4 border-t-blue bg-white p-lg">
+              <article key={fact.label} className="border-t-2 border-blue/40 pt-5">
                 <h3 className="mb-sm mt-0 text-xl">{fact.label}</h3>
                 <p className="mb-0 text-gray-dark">{fact.detail}</p>
               </article>
@@ -69,7 +69,7 @@ export default function JoinMyTeamPage() {
 
           <div className="overflow-x-auto">
             <table className="w-full min-w-[32rem] border-collapse text-left">
-              <caption className="mb-md text-left font-serif text-2xl font-semibold text-ink">3-level revenue share</caption>
+              <caption className="mb-md text-left font-serif text-2xl font-normal text-blue">3-level revenue share</caption>
               <thead>
                 <tr className="bg-blue text-cream">
                   <th scope="col" className="px-md py-sm font-semibold text-cream">
@@ -108,7 +108,7 @@ export default function JoinMyTeamPage() {
           </p>
           <ul className="m-0 grid list-none grid-cols-3 gap-sm p-0 max-lg:grid-cols-2 max-sm:grid-cols-1">
             {valueStack.map((item) => (
-              <li key={item} className="border border-gray-light border-l-4 border-l-blue bg-white px-md py-sm text-gray-dark">
+              <li key={item} className="border-t border-blue/25 pt-3 text-gray-dark">
                 {item}
               </li>
             ))}

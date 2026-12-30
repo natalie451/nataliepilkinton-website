@@ -10,7 +10,7 @@ export function ComingSoonButton() {
       type="button"
       disabled
       aria-disabled="true"
-      className="px-md py-sm min-h-11 text-sm font-semibold border-2 border-blue bg-white text-blue rounded-xs cursor-not-allowed"
+      className="self-start px-5 py-2.5 min-h-11 text-[0.75rem] font-medium uppercase tracking-[0.14em] border border-gray-medium bg-transparent text-slate rounded-none cursor-not-allowed"
     >
       Coming Soon
     </button>

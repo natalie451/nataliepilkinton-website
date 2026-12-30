@@ -51,10 +51,10 @@ export default function CorporateRelocationPage() {
         subheading={`Natalie Pilkinton helps transferees and the HR or relocation contacts who support them. Call or text Natalie at ${siteConfig.phone}. She is a REALTOR, not a lender.`}
       >
         <div className="flex flex-wrap gap-sm">
-          <Button href={siteConfig.phoneHref} variant="on-blue">
+          <Button href={siteConfig.phoneHref} variant="primary">
             Call or text Natalie
           </Button>
-          <Button href={siteConfig.emailHref} variant="on-blue">
+          <Button href={siteConfig.emailHref} variant="primary">
             Email Natalie
           </Button>
         </div>
@@ -139,7 +139,7 @@ export default function CorporateRelocationPage() {
               <li key={city.slug}>
                 <Link
                   href={city.path}
-                  className="inline-block px-md py-xs rounded-full border border-gray-light bg-white text-navy font-semibold"
+                  className="inline-block border-b border-slate/45 pb-1 text-[0.75rem] font-medium uppercase tracking-[0.14em] text-blue hover:border-blue"
                 >
                   Moving to {city.name}
                 </Link>

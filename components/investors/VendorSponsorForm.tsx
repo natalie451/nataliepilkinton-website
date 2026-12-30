@@ -6,7 +6,7 @@ import { submitVendorSponsor } from "@/lib/leads/submitVendor";
 import { SPONSOR_INTERESTS, VENDOR_CATEGORIES } from "@/lib/leads/vendorSponsorOptions";
 
 const inputClasses =
-  "w-full p-md border border-gray-light rounded-xs text-base font-sans bg-white text-navy focus:outline-none focus:border-blue focus:shadow-[0_0_0_3px_rgba(10,26,51,0.12)]";
+  "w-full p-md border border-gray-medium rounded-none text-base font-sans bg-white text-navy focus:outline-none focus:border-blue";
 
 export function VendorSponsorForm() {
   const [status, setStatus] = useState<"idle" | "submitting" | "sent" | "error">("idle");
@@ -47,7 +47,7 @@ export function VendorSponsorForm() {
   }
 
   return (
-    <form onSubmit={handleSubmit} className="bg-white text-navy rounded-xs p-lg shadow-brand-md flex flex-col gap-md">
+    <form onSubmit={handleSubmit} className="bg-white text-navy rounded-none border border-gray-light border-t-2 border-t-blue p-lg flex flex-col gap-md">
       <p className="font-semibold m-0">Tell Natalie what you want to sponsor</p>
       <label className="text-sm">
         Contact name

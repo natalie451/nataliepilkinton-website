@@ -50,7 +50,7 @@ export function FlyerGallery() {
             <button
               type="button"
               onClick={() => setIndex(flyerIndex)}
-              className="group flex h-full w-full flex-col overflow-hidden rounded-xs border border-gray-light bg-white text-left shadow-brand-sm transition hover:border-blue hover:shadow-brand-md"
+              className="group flex h-full w-full flex-col overflow-hidden rounded-xs border border-gray-light bg-white text-left transition-colors hover:border-blue"
             >
               <span className="relative block aspect-[3/4] bg-cream">
                 <Image
@@ -77,7 +77,7 @@ export function FlyerGallery() {
         }}
       >
         {active ? (
-          <div className="overflow-hidden rounded-xs bg-cream shadow-brand-lg">
+          <div className="overflow-hidden rounded-xs bg-cream">
             <div className="flex items-center justify-between gap-sm bg-blue px-md py-sm">
               <p id={titleId} className="m-0 text-base font-semibold text-cream">
                 {active.title}

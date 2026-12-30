@@ -16,7 +16,7 @@ import {
 } from "@/lib/content/squeeze";
 
 const inputClasses =
-  "w-full min-h-11 px-md py-sm border border-gray-light rounded-xs text-base font-sans bg-white text-ink focus:outline-none focus:border-blue focus:shadow-[0_0_0_3px_rgba(10,26,51,0.12)]";
+  "w-full min-h-11 px-md py-sm border border-gray-medium rounded-none text-base font-sans bg-white text-ink focus:outline-none focus:border-blue";
 
 const labelClasses = "flex flex-col gap-xs text-sm font-semibold text-navy";
 

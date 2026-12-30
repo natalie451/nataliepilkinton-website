@@ -11,7 +11,7 @@ import { getYouTubeWatchUrl } from "@/lib/youtube/types";
 export function EpisodeRow({ episode }: { episode: YouTubeEpisode }) {
   return (
     <li>
-      <div className="group flex items-center gap-md p-md bg-white border border-gray-light rounded-xs transition-all duration-200 hover:border-blue hover:bg-cream hover:-translate-y-0.5 hover:shadow-brand-md">
+      <div className="group flex items-center gap-md p-md bg-white border border-gray-light rounded-xs transition-all duration-200 hover:border-blue hover:bg-cream ">
         <a
           href={getYouTubeWatchUrl(episode.videoId)}
           target="_blank"
@@ -21,7 +21,7 @@ export function EpisodeRow({ episode }: { episode: YouTubeEpisode }) {
         >
           <span
             aria-hidden
-            className="shrink-0 inline-flex items-center justify-center w-10 h-10 rounded-full bg-blue text-white font-serif font-semibold text-sm"
+            className="shrink-0 inline-flex items-center justify-center w-10 h-10 border border-gray-medium text-blue font-serif text-base"
           >
             {episode.episodeNumber}
           </span>

@@ -56,7 +56,7 @@ export default function ReferralAgentPage() {
         subheading="Send Natalie a buyer, seller, or investor who needs a local REALTOR. She is with HomeRock Realty in Spring, TX."
         align="left"
       >
-        <ContactActions tone="on-dark" />
+        <ContactActions tone="on-light" />
       </Hero>
 
       <Section>

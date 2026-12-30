@@ -46,7 +46,7 @@ export function ListingDetail({ listing }: { listing: Listing }) {
                 )}
               </div>
 
-              <p className="mb-xs font-serif text-5xl font-semibold leading-[1.25] tracking-[-0.02em] text-ink">
+              <p className="mb-xs font-serif text-5xl font-normal leading-[1.25] tracking-[-0.02em] text-ink">
                 {formatPrice(listing.price)}
               </p>
               <h1 className="mb-lg font-sans text-lg font-normal leading-normal tracking-normal text-gray-dark">

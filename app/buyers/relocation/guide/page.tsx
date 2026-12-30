@@ -3,6 +3,7 @@ import Link from "next/link";
 import { BreadcrumbBar } from "@/components/layout/BreadcrumbBar";
 import { RelocationGuideGate } from "@/components/relocation/RelocationGuideGate";
 import { Button } from "@/components/ui/Button";
+import { Eyebrow } from "@/components/ui/Editorial";
 import { Container } from "@/components/ui/Container";
 import { Section } from "@/components/ui/Section";
 import {
@@ -33,19 +34,21 @@ export default function RelocationGuidePage() {
           { name: "Free Relocation Guide", path: relocationGuidePath },
         ]}
       />
-      <Section tone="hero">
+      <section className="border-b border-gray-light bg-cream pt-16 pb-12 max-md:pt-12 max-md:pb-9">
         <Container>
-          <p className="mb-sm text-xs font-semibold uppercase tracking-[0.16em] text-cream">Free guide</p>
-          <h1 className="mb-sm max-w-[18ch] text-cream">Free North Houston Relocation Guide</h1>
-          <p className="mb-lg max-w-[40rem] text-lg text-cream">
+          <div className="max-w-[54rem]">
+          <Eyebrow className="mb-5">Free guide</Eyebrow>
+          <h1 className="mb-5 font-serif font-normal text-blue text-[clamp(2.25rem,1.5rem+2.5vw,3.5rem)] leading-[1.1] tracking-[-0.02em]">Free North Houston Relocation Guide</h1>
+          <p className="mb-8 max-w-[42rem] text-lg leading-relaxed text-gray-dark max-md:text-base">
             A web guide from Natalie Pilkinton for people moving to north Houston. Call or text Natalie at{" "}
             {siteConfig.phone}. She is a REALTOR, not a lender.
           </p>
-          <Button href="#guide" variant="on-blue">
+          <Button href="#guide" variant="primary">
             Get the guide
           </Button>
+          </div>
         </Container>
-      </Section>
+      </section>
 
       <Section>
         <Container className="max-w-[48rem]">

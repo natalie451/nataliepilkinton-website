@@ -124,16 +124,16 @@ export default function VendorSponsorshipPage() {
   ];
 
   return (
-    <div className="min-h-screen bg-white text-gray-900">
+    <div className="min-h-screen bg-cream text-ink">
       <div className="mx-auto max-w-7xl px-4 pt-8">
         <BreadcrumbBar items={[{ name: "Vendor sponsorship", path: "/vendor-sponsorship" }]} />
       </div>
-      <section className="bg-blue px-4 py-16 text-cream sm:py-20">
+      <section className="border-b border-gray-light bg-cream px-4 pt-16 pb-12 max-md:pt-12 max-md:pb-9">
         <div className="mx-auto max-w-7xl">
-          <h1 className="text-3xl font-bold tracking-tight sm:text-5xl lg:text-6xl">
+          <h1 className="text-4xl font-normal tracking-[-0.02em] leading-[1.1] text-blue sm:text-5xl">
             Partner With Our Investor Network
           </h1>
-          <p className="mt-4 max-w-5xl text-base text-cream sm:text-xl lg:text-2xl">
+          <p className="mt-5 max-w-5xl text-base text-gray-dark sm:text-xl">
             Connect with active real estate investors and professionals
           </p>
         </div>
@@ -142,44 +142,46 @@ export default function VendorSponsorshipPage() {
       <div>
         <section className="bg-cream px-4 py-12 sm:py-14 md:py-20">
           <div className="mx-auto max-w-6xl">
-            <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-ink">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-normal text-blue">
               Sponsorship Packages
             </h2>
             <div className="mt-8 sm:mt-10 grid gap-4 sm:gap-6 md:grid-cols-2">
               {packages.map((sponsorshipPackage) => (
                 <article
                   key={sponsorshipPackage.name}
-                  className={`relative flex h-full flex-col rounded-2xl bg-white p-5 sm:p-6 md:p-8 shadow-sm ${
+                  className={`relative flex h-full flex-col rounded-none border border-gray-light bg-white p-5 sm:p-6 md:p-8 ${
+                    sponsorshipPackage.premier || sponsorshipPackage.featured ? "border-t-2 border-t-blue" : ""
+                  } ${
                     sponsorshipPackage.premier
-                      ? "bg-blue-soft ring-2 ring-blue"
+                      ? "bg-beige"
                       : sponsorshipPackage.featured
-                        ? "ring-2 ring-blue-500"
+                        ? ""
                         : ""
                   }`}
                 >
                   {sponsorshipPackage.badge && (
                     <span
-                      className={`absolute right-4 sm:right-6 top-5 sm:top-6 rounded-full px-2 sm:px-3 py-1 text-xs font-bold tracking-wide ${
+                      className={`absolute right-4 sm:right-6 top-5 sm:top-6 rounded-none border border-blue/30 px-2 sm:px-3 py-1 text-[0.6875rem] font-medium uppercase tracking-[0.14em] ${
                         sponsorshipPackage.premier
-                          ? "bg-cream text-blue"
-                          : "bg-blue text-white"
+                          ? "bg-white text-blue"
+                          : "bg-blue-soft text-blue"
                       }`}
                     >
                       {sponsorshipPackage.badge}
                     </span>
                   )}
-                  <h3 className="pr-16 sm:pr-20 text-lg sm:text-xl md:text-2xl font-bold text-ink">
+                  <h3 className="pr-16 sm:pr-20 text-xl sm:text-2xl font-normal text-blue">
                     {sponsorshipPackage.name}
                   </h3>
-                  <p className="mt-3 sm:mt-4 text-2xl sm:text-3xl font-bold text-gray-900">
+                  <p className="mt-3 sm:mt-4 font-serif text-2xl sm:text-3xl font-normal text-blue">
                     {sponsorshipPackage.price}
                   </p>
-                  <p className="mt-3 sm:mt-4 text-sm sm:text-base text-gray-600">
+                  <p className="mt-3 sm:mt-4 text-sm sm:text-base text-gray-dark">
                     {sponsorshipPackage.description}
                   </p>
-                  <ul className="mt-4 sm:mt-6 flex-1 space-y-2 sm:space-y-3 border-t border-gray-200 pt-4 sm:pt-6">
+                  <ul className="mt-4 sm:mt-6 flex-1 space-y-2 sm:space-y-3 border-t border-gray-light pt-4 sm:pt-6">
                     {sponsorshipPackage.benefits.map((benefit) => (
-                      <li key={benefit} className="flex gap-2 sm:gap-3 text-xs sm:text-sm text-gray-700">
+                      <li key={benefit} className="flex gap-2 sm:gap-3 text-xs sm:text-sm text-gray-dark">
                         <span
                           className="font-bold text-blue flex-shrink-0"
                           aria-hidden="true"
@@ -192,7 +194,7 @@ export default function VendorSponsorshipPage() {
                   </ul>
                   <a
                     href="#apply"
-                    className={`mt-6 sm:mt-8 w-full inline-flex items-center justify-center rounded-lg px-4 sm:px-5 py-2.5 sm:py-3 font-semibold transition-colors ${sponsorshipPackage.buttonClass}`}
+                    className={`mt-6 sm:mt-8 w-full inline-flex items-center justify-center rounded-none border px-5 py-3 min-h-12 text-[0.75rem] font-medium uppercase tracking-[0.14em] transition-colors ${sponsorshipPackage.premier ? "border-blue bg-blue text-cream hover:bg-blue-hover" : "border-blue bg-blue text-cream hover:bg-blue-hover"}`}
                   >
                     {sponsorshipPackage.button}
                   </a>
@@ -204,16 +206,16 @@ export default function VendorSponsorshipPage() {
 
         <section className="px-4 py-12 sm:py-14 md:py-20">
           <div className="mx-auto max-w-6xl">
-            <h2 className="text-center text-2xl sm:text-3xl md:text-4xl font-bold text-ink">
+            <h2 className="text-center text-2xl sm:text-3xl md:text-4xl font-normal text-blue">
               How It Works
             </h2>
             <div className="mt-8 sm:mt-10 grid gap-4 sm:gap-6 lg:gap-8 grid-cols-2 sm:grid-cols-3 lg:grid-cols-5">
               {steps.map((step, index) => (
                 <div key={step} className="text-center">
-                  <div className="mx-auto flex h-10 w-10 sm:h-12 sm:w-12 items-center justify-center rounded-full bg-blue text-sm sm:text-lg font-bold text-white">
+                  <div className="mx-auto flex h-10 w-10 sm:h-12 sm:w-12 items-center justify-center rounded-none border border-blue font-serif text-sm sm:text-lg font-normal text-blue">
                     {index + 1}
                   </div>
-                  <h3 className="mt-2 sm:mt-4 text-xs sm:text-sm font-bold text-ink">{step}</h3>
+                  <h3 className="mt-2 sm:mt-4 font-sans text-xs sm:text-sm font-medium text-ink">{step}</h3>
                 </div>
               ))}
             </div>
@@ -221,11 +223,11 @@ export default function VendorSponsorshipPage() {
         </section>
 
         <section className="px-4 pb-12 sm:pb-14 md:pb-20">
-          <div className="mx-auto max-w-6xl border-l-4 border-blue bg-blue-soft p-5 sm:p-6 md:p-8">
-            <h2 className="text-xl sm:text-2xl font-bold text-ink">
+          <div className="mx-auto max-w-6xl border-l-2 border-blue bg-beige p-5 sm:p-6 md:p-8">
+            <h2 className="text-xl sm:text-2xl font-normal text-blue">
               Category Exclusivity
             </h2>
-            <p className="mt-2 sm:mt-3 text-sm sm:text-base text-gray-700">
+            <p className="mt-2 sm:mt-3 text-sm sm:text-base text-gray-dark">
               Only 2 Premier Sponsors are available per category for each
               12-month period. Claim your category early to secure exclusive
               visibility and recognition within our investor network.
@@ -236,19 +238,19 @@ export default function VendorSponsorshipPage() {
         <section className="bg-cream px-4 py-12 sm:py-14 md:py-20">
           <div className="mx-auto max-w-4xl">
             <script {...jsonLdScriptProps(faqSchema(faqs))} />
-            <h2 className="text-center text-2xl sm:text-3xl md:text-4xl font-bold text-ink">
+            <h2 className="text-center text-2xl sm:text-3xl md:text-4xl font-normal text-blue">
               Frequently Asked Questions
             </h2>
             <div className="mt-8 sm:mt-10 space-y-3 sm:space-y-4">
               {faqs.map((faq) => (
                 <details
                   key={faq.question}
-                  className="rounded-lg border border-gray-200 bg-white p-4 sm:p-5"
+                  className="rounded-none border border-gray-light bg-white p-4 sm:p-5"
                 >
-                  <summary className="cursor-pointer text-sm sm:text-base font-semibold text-ink">
+                  <summary className="cursor-pointer font-serif text-lg sm:text-xl font-normal text-blue">
                     {faq.question}
                   </summary>
-                  <p className="mt-2 sm:mt-3 text-sm sm:text-base text-gray-600">{faq.answer}</p>
+                  <p className="mt-2 sm:mt-3 text-sm sm:text-base text-gray-dark">{faq.answer}</p>
                 </details>
               ))}
             </div>
@@ -260,12 +262,12 @@ export default function VendorSponsorshipPage() {
           className="bg-blue px-4 py-12 sm:py-16 md:py-20 text-center text-cream"
         >
           <div className="mx-auto max-w-4xl">
-            <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-normal text-cream">
               Ready to Connect With Our Investors?
             </h2>
             <a
               href="/vendor-sponsorship/advertise-to-investors"
-              className="mt-6 sm:mt-8 inline-flex rounded-lg bg-cream px-5 sm:px-6 py-2.5 sm:py-3 font-bold text-blue transition-colors hover:bg-white"
+              className="mt-6 sm:mt-8 inline-flex items-center rounded-none border border-cream bg-cream px-6 py-3.5 min-h-12 text-[0.75rem] font-medium uppercase tracking-[0.14em] text-blue transition-colors hover:bg-white"
             >
               Advertise to investors
             </a>
@@ -284,11 +286,11 @@ export default function VendorSponsorshipPage() {
       </div>
 
       <footer className="px-4 py-10 sm:py-12 text-center">
-        <h2 className="text-xl sm:text-2xl font-bold text-ink">
+        <h2 className="text-xl sm:text-2xl font-normal text-blue">
           Questions? Let&apos;s Talk!
         </h2>
         <p className="mt-3 sm:mt-4 text-sm sm:text-base font-semibold">Natalie Pilkinton</p>
-        <div className="mt-2 flex flex-wrap items-center justify-center gap-xs text-xs sm:text-sm text-gray-600">
+        <div className="mt-2 flex flex-wrap items-center justify-center gap-xs text-xs sm:text-sm text-gray-dark">
           <a className="hover:text-blue-600" href="tel:+18329815271">
             (832) 981-5271
           </a>
@@ -298,21 +300,21 @@ export default function VendorSponsorshipPage() {
       </footer>
 
       {/* Vendor Directory CTA Section - Horizontal Layout */}
-      <section className="px-4 py-12 sm:py-14 md:py-20 bg-gradient-to-r from-blue-50 to-indigo-50">
+      <section className="border-t border-gray-light px-4 py-12 sm:py-14 md:py-20 bg-beige">
         <div className="mx-auto max-w-6xl">
           <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-6 sm:gap-8">
             <div className="flex-1">
-              <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-ink mb-3 sm:mb-4">
+              <h2 className="text-2xl sm:text-3xl md:text-4xl font-normal text-blue mb-3 sm:mb-4">
                 Need Trusted Vendors?
               </h2>
-              <p className="text-base sm:text-lg text-gray-700">
+              <p className="text-base sm:text-lg text-gray-dark">
                 Browse our vetted directory of investor-friendly service providers in one place
               </p>
             </div>
             <div className="flex-shrink-0 w-full sm:w-auto">
               <a
                 href="/investors/vendors"
-                className="block sm:inline-block w-full sm:w-auto px-6 sm:px-8 py-3 sm:py-4 text-center bg-blue hover:bg-blue-hover text-white font-semibold rounded-lg transition-colors"
+                className="block sm:inline-block w-full sm:w-auto text-center inline-flex items-center justify-center px-6 py-3.5 min-h-12 text-[0.75rem] font-medium uppercase tracking-[0.14em] rounded-none transition-colors bg-blue text-cream border border-blue hover:bg-blue-hover hover:text-cream"
               >
                 View Vendor Directory →
               </a>

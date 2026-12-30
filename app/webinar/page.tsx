@@ -41,7 +41,7 @@ export default function WebinarPage() {
         <Button href={webinarRegistrationUrl} external size="large">
           Save My Free Webinar Seat
         </Button>
-        <Button href={siteConfig.bookingUrl} external variant="outline-light" size="large">
+        <Button href={siteConfig.bookingUrl} external variant="secondary" size="large">
           Book a Free Strategy Call
         </Button>
       </Hero>
@@ -132,13 +132,13 @@ export default function WebinarPage() {
           <h2 className="text-center">What Past Attendees Say</h2>
           <div className="flex flex-col gap-lg">
             {webinarTestimonials.map((item) => (
-              <div key={item.name} className="bg-white border border-gray-light border-l-4 border-l-blue rounded-xs p-lg">
+              <div key={item.name} className="border-t border-blue/25 pt-6">
                 <div className="text-blue mb-sm" aria-hidden>
                   ★★★★★
                 </div>
                 <p className="text-base italic leading-relaxed text-ink mb-md">&ldquo;{item.quote}&rdquo;</p>
                 <div className="flex items-center gap-sm">
-                  <span className="w-9 h-9 rounded-full bg-blue text-white text-xs font-semibold flex items-center justify-center shrink-0">
+                  <span className="w-9 h-9 border border-blue font-serif text-blue text-xs flex items-center justify-center shrink-0">
                     {item.initials}
                   </span>
                   <div>

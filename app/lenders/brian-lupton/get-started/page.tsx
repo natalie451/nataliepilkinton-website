@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { BreadcrumbBar } from "@/components/layout/BreadcrumbBar";
 import { Container } from "@/components/ui/Container";
+import { Eyebrow } from "@/components/ui/Editorial";
 import { BrianLoanFitForm } from "@/components/lenders/BrianLoanFitForm";
 import { siteConfig } from "@/lib/data/navigation";
 import { buildMetadata } from "@/lib/seo/metadata";
@@ -26,15 +27,15 @@ export default function BrianGetStartedPage() {
           { name: "Get started", path },
         ]}
       />
-      <section className="bg-blue text-cream">
+      <section className="border-b border-gray-light bg-cream">
         <Container className="grid items-start gap-xl py-xl lg:grid-cols-2">
           <div>
-            <p className="text-xs font-semibold uppercase tracking-[0.14em] text-cream/80 mt-0">Loan fit quiz</p>
-            <h1 className="text-cream text-4xl sm:text-5xl">Find the loan that fits your situation</h1>
-            <p className="text-cream/90 text-lg">
+            <Eyebrow className="mb-5">Loan fit quiz</Eyebrow>
+            <h1 className="font-serif font-normal text-blue text-4xl sm:text-5xl leading-[1.1] tracking-[-0.02em]">Find the loan that fits your situation</h1>
+            <p className="text-gray-dark text-lg">
               Answer a few questions. Brian Lupton at HomeRock Mortgage follows up. This is not a rate quote and not an approval.
             </p>
-            <p className="text-sm text-cream/80">
+            <p className="text-sm text-gray-dark">
               Natalie is a REALTOR, not a lender. You can choose any lender. Natalie&apos;s phone is {siteConfig.phone}, labeled Natalie.
             </p>
           </div>

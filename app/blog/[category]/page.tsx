@@ -65,18 +65,18 @@ export default async function CategoryPage({
               <Link
                 key={article._id}
                 href={`/blog/${article.category}/${article.slug.current}`}
-                className="group border border-gray-200 rounded-lg p-lg hover:shadow-lg transition-shadow"
+                className="group border border-gray-light border-t-2 border-t-blue bg-white p-lg hover:border-blue transition-colors"
               >
                 <div className="mb-sm">
-                  <span className="text-xs font-semibold text-navy uppercase">
+                  <span className="text-[0.6875rem] font-medium tracking-[0.18em] text-slate uppercase">
                     {categoryLabels[article.category as keyof typeof categoryLabels]}
                   </span>
                 </div>
-                <h2 className="font-serif text-lg font-semibold leading-snug mb-sm text-ink group-hover:text-navy transition-colors">
+                <h2 className="font-serif text-2xl font-normal leading-snug mb-sm text-blue transition-colors">
                   {article.title}
                 </h2>
-                <p className="text-sm text-gray-600 mb-md">{article.excerpt}</p>
-                <div className="flex justify-between items-center text-xs text-gray-500">
+                <p className="text-sm text-gray-dark mb-md">{article.excerpt}</p>
+                <div className="flex justify-between items-center text-xs text-slate">
                   <span>{article.publishedAt ? new Date(article.publishedAt).toLocaleDateString() : null}</span>
                   <span>{article.readTime}</span>
                 </div>

@@ -17,7 +17,7 @@ export function CommunityPhotoCard({
 
   return (
     <Link href={`/new-homes/${community.citySlug}/${community.slug}`} className="group block h-full">
-      <article className="flex h-full flex-col overflow-hidden rounded-xs border border-gray-light bg-white shadow-brand-sm transition duration-200 hover:-translate-y-0.5 hover:border-blue hover:shadow-brand-lg">
+      <article className="flex h-full flex-col overflow-hidden rounded-none border border-gray-light bg-white transition-colors duration-200 hover:border-blue">
         <div className="relative aspect-[16/10] overflow-hidden bg-blue">
           {photo ? (
             <Image
@@ -33,20 +33,20 @@ export function CommunityPhotoCard({
             </div>
           )}
           {price && (
-            <span className="absolute left-3 top-3 rounded-full bg-cream px-md py-xs text-xs font-semibold uppercase tracking-[0.08em] text-navy shadow-brand-sm">
+            <span className="absolute left-3 top-3 rounded-none bg-cream px-3 py-1.5 text-[0.6875rem] font-medium uppercase tracking-[0.14em] text-blue">
               {price}
             </span>
           )}
           {incentivesAvailable(community.slug) && (
-            <span className="absolute bottom-3 right-3 rounded-full bg-blue px-md py-xs text-xs font-semibold text-cream shadow-brand-sm">
+            <span className="absolute bottom-3 right-3 rounded-none bg-blue px-3 py-1.5 text-[0.6875rem] font-medium uppercase tracking-[0.14em] text-cream">
               Incentives available
             </span>
           )}
         </div>
         <div className="flex flex-1 flex-col p-lg">
-          <p className="mb-xs text-xs font-semibold uppercase tracking-[0.14em] text-blue">{community.developer}</p>
+          <p className="mb-xs text-[0.6875rem] font-medium uppercase tracking-[0.18em] text-slate">{community.developer}</p>
           {headingLevel === 4 ? (
-            <h4 className="mb-sm mt-0 font-serif text-2xl font-semibold leading-[1.25] transition-colors group-hover:text-blue">
+            <h4 className="mb-sm mt-0 font-serif text-2xl font-normal leading-[1.25] transition-colors group-hover:text-blue">
               {community.name}
             </h4>
           ) : (

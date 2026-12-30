@@ -28,7 +28,7 @@ export function AcademyLayout({
     <>
       {breadcrumbs && <BreadcrumbBar items={breadcrumbs} />}
       <Hero title={title} subheading={subheading} align="left">
-        <ContactActions tone="on-dark" />
+        <ContactActions tone="on-light" />
       </Hero>
       {children}
       <EndCta audience={audience} />

@@ -14,7 +14,7 @@ export function SqueezePageLink({ title, text, href, label }: SqueezePageLinkPro
   return (
     <Section className="py-xl">
       <Container>
-        <div className="flex flex-col items-start justify-between gap-md rounded-xs border border-gray-light bg-white p-lg sm:flex-row sm:items-center">
+        <div className="flex flex-col items-start justify-between gap-md rounded-none border-y border-gray-light bg-beige px-lg py-lg sm:flex-row sm:items-center">
           <div>
             <h2 className="mt-0 text-2xl">{title}</h2>
             <p className="mb-0 max-w-[40rem] text-gray-dark">{text}</p>

@@ -3,24 +3,33 @@ import { cn } from "@/lib/utils/cn";
 
 export function Testimonial({ text, author, role, onWhite }: TestimonialType & { onWhite?: boolean }) {
   return (
-    <div
+    <figure
       className={cn(
-        "bg-blue text-cream p-xl mb-lg rounded-xs border-l-4 border-cream",
-        onWhite && "bg-white text-ink border border-gray-light border-l-4 border-l-blue",
+        "m-0 flex flex-col justify-between border-t pt-6 pb-2",
+        onWhite ? "border-blue/25 text-ink" : "border-cream/25 text-cream",
       )}
     >
-      <div className={cn("text-lg italic leading-relaxed mb-lg", onWhite ? "text-ink" : "text-cream")}>
+      <blockquote
+        className={cn(
+          "m-0 font-serif text-[1.125rem] leading-[1.6] mb-6",
+          onWhite ? "text-ink" : "text-cream",
+        )}
+      >
         &ldquo;{text}&rdquo;
-      </div>
-      <div className={cn("font-semibold mb-xs", onWhite ? "text-blue" : "text-cream")}>{author}</div>
-      <div className={cn("text-sm", onWhite ? "text-gray-dark" : "text-cream/85")}>{role}</div>
-    </div>
+      </blockquote>
+      <figcaption className="flex flex-col gap-0.5">
+        <span className={cn("text-sm font-medium", onWhite ? "text-blue" : "text-cream")}>{author}</span>
+        <span className={cn("text-xs uppercase tracking-[0.12em]", onWhite ? "text-slate" : "text-cream/75")}>
+          {role}
+        </span>
+      </figcaption>
+    </figure>
   );
 }
 
 export function TestimonialGrid({ items, onWhite }: { items: TestimonialType[]; onWhite?: boolean }) {
   return (
-    <div className="max-w-[48rem] mx-auto">
+    <div className="grid grid-cols-2 max-md:grid-cols-1 gap-x-12 gap-y-10">
       {items.map((item) => (
         <Testimonial key={item.author} {...item} onWhite={onWhite} />
       ))}

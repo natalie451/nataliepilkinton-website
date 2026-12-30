@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import { Inter, Newsreader } from "next/font/google";
 import "./globals.css";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
@@ -6,6 +7,21 @@ import { MobileContactBar } from "@/components/cta/MobileContactBar";
 import { DeferredNatalieChat } from "@/components/chat/DeferredNatalieChat";
 import { siteConfig } from "@/lib/data/navigation";
 import { jsonLdScriptProps, siteGraphSchema } from "@/lib/seo/schema";
+
+const newsreader = Newsreader({
+  subsets: ["latin"],
+  weight: ["400", "500", "600"],
+  style: ["normal", "italic"],
+  variable: "--font-newsreader",
+  display: "swap",
+});
+
+const inter = Inter({
+  subsets: ["latin"],
+  weight: ["400", "500", "600"],
+  variable: "--font-inter",
+  display: "swap",
+});
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.siteUrl),
@@ -67,7 +83,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="h-full antialiased">
+    <html lang="en" className={`h-full antialiased ${newsreader.variable} ${inter.variable}`}>
       <head>
         <script {...jsonLdScriptProps(siteGraphSchema())} />
       </head>

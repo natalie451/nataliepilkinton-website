@@ -3,40 +3,46 @@
 /* ========== DESIGN TOKENS ========== */
 /* Change colors here. Components use these tokens instead of one-off hex values. */
 :root {
-  /* Soft warm paper. Lighter than the earlier podcast cream so it stays quiet next to white. */
+  /* Primary warm cream ground. */
   --cream: #faf6ec;
+  /* Supporting soft linen beige band for editorial contrast. No gold or tan cast. */
+  --beige: #f1ece1;
   --white: #ffffff;
-  /* Near-black for headings and UI text. */
-  --ink: #141414;
-  /* Kept as a text color name. It is near-black, not the brand navy. */
-  --navy: #141414;
-  /* Original site navy from before the restyle. White text is 17.4:1. Cream text is 16.1:1. */
+  /* Deep navy for headings and primary brand identity. */
+  --ink: #0a1a33;
+  --navy: #0a1a33;
+  /* Brand navy. White text is 17.4:1. Cream text is 16.1:1. */
   --blue: #0a1a33;
   /* Slightly lighter navy for hover. White text is 12.7:1. */
-  --blue-hover: #1a3358;
-  /* Pale navy tint for hover fills and quiet panels. Navy text on this is 14.9:1. */
+  --blue-hover: #172e52;
+  /* Pale navy tint for hover fills and quiet panels. */
   --blue-soft: #e8eef5;
-  --gray-light: #e4d9c8;
-  --gray-medium: #c9bfb0;
-  /* Body copy. 11.4:1 on cream, 12.3:1 on white. */
-  --gray-dark: #3a342c;
+  /* Muted cool slate for eyebrows, thin rules, and secondary metadata (6.4:1 on cream). */
+  --slate: #4a5a73;
+  /* Hairline neutral borders. */
+  --gray-light: #e2dcd0;
+  --gray-medium: #c5beb0;
+  /* Body copy. High contrast on cream, beige, and white. */
+  --gray-dark: #374151;
 
-  --shadow-sm: 0 1px 2px rgba(10, 26, 51, 0.06);
-  --shadow-md: 0 8px 20px rgba(10, 26, 51, 0.08);
-  --shadow-lg: 0 16px 36px rgba(10, 26, 51, 0.12);
+  --shadow-sm: 0 1px 2px rgba(10, 26, 51, 0.04);
+  --shadow-md: 0 6px 16px rgba(10, 26, 51, 0.06);
+  --shadow-lg: 0 14px 32px rgba(10, 26, 51, 0.1);
 }
 
 @theme inline {
-  --font-serif: Georgia, Garamond, serif;
-  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", sans-serif;
+  --font-serif: var(--font-newsreader), Georgia, Garamond, serif;
+  --font-sans: var(--font-inter), -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", sans-serif;
 
   --color-navy: var(--navy);
   --color-cream: var(--cream);
+  --color-beige: var(--beige);
   --color-white: var(--white);
   --color-ink: var(--ink);
   --color-blue: var(--blue);
   --color-blue-hover: var(--blue-hover);
   --color-blue-soft: var(--blue-soft);
+  --color-slate: var(--slate);
   --color-gray-light: var(--gray-light);
   --color-gray-medium: var(--gray-medium);
   --color-gray-dark: var(--gray-dark);
@@ -45,11 +51,11 @@
   --shadow-brand-md: var(--shadow-md);
   --shadow-brand-lg: var(--shadow-lg);
 
-  /* Single shared corner radius, matching the legacy site's sharp 2px identity everywhere but images (4px). */
-  --radius-xs: 2px;
-  --radius-sm: 4px;
+  /* Crisp square editorial corners across the site. */
+  --radius-xs: 0px;
+  --radius-sm: 0px;
 
-  /* Legacy spacing scale, exposed as p-xs, gap-lg, etc. */
+  /* Spacing scale, exposed as p-xs, gap-lg, etc. */
   --spacing-xs: 0.5rem;
   --spacing-sm: 1rem;
   --spacing-md: 1.5rem;
@@ -58,8 +64,7 @@
   --spacing-2xl: 4rem;
   --spacing-3xl: 6rem;
 
-
-  /* Legacy type scale, overriding Tailwind's defaults to match exactly. */
+  /* Type scale. */
   --text-xs: 0.75rem;
   --text-sm: 0.875rem;
   --text-base: 1rem;
@@ -67,8 +72,8 @@
   --text-xl: 1.25rem;
   --text-2xl: 1.5rem;
   --text-3xl: 2rem;
-  --text-4xl: 2.5rem;
-  --text-5xl: 3rem;
+  --text-4xl: 2.75rem;
+  --text-5xl: 3.5rem;
 }
 
 @layer base {
@@ -79,7 +84,7 @@
   body {
     font-family: var(--font-sans);
     font-size: var(--text-base);
-    line-height: 1.5;
+    line-height: 1.6;
     color: var(--ink);
     background-color: var(--cream);
     -webkit-font-smoothing: antialiased;
@@ -88,40 +93,34 @@
 
   h1, h2, h3, h4, h5, h6 {
     font-family: var(--font-serif);
-    font-weight: 600;
-    line-height: 1.25;
+    font-weight: 400;
+    line-height: 1.16;
     color: var(--ink);
-    /* Distributes words evenly across lines instead of leaving a lone
-       orphan word on the last line — applied sitewide, not per-heading. */
     text-wrap: balance;
   }
 
   h1 { font-size: var(--text-5xl); letter-spacing: -0.02em; }
-  h2 { font-size: var(--text-4xl); letter-spacing: -0.01em; }
-  h3 { font-size: var(--text-3xl); }
+  h2 { font-size: var(--text-4xl); letter-spacing: -0.015em; }
+  h3 { font-size: var(--text-3xl); letter-spacing: -0.01em; }
   h4 { font-size: var(--text-2xl); }
   h5 { font-size: var(--text-xl); }
-  h6 { font-size: var(--text-lg); text-transform: uppercase; letter-spacing: 0.05em; color: var(--gray-dark); }
+  h6 { font-size: var(--text-lg); text-transform: uppercase; letter-spacing: 0.08em; color: var(--slate); }
 
   p {
-    line-height: 1.625;
+    line-height: 1.68;
     color: var(--gray-dark);
-    /* Progressive enhancement (Chromium/Firefox today, ignored elsewhere):
-       avoids a single short/orphan word wrapping onto its own last line. */
     text-wrap: pretty;
   }
 
-  a { color: var(--blue); text-decoration: none; transition: color 0.2s ease; }
+  a { color: var(--blue); text-decoration: none; transition: color 0.2s ease, border-color 0.2s ease; }
   a:hover { color: var(--blue-hover); }
 
   img { max-width: 100%; height: auto; display: block; }
 
-  /* Consistent, visible keyboard focus ring on every interactive element.
-     Mouse/touch users never see it (:focus-visible), keyboard users always do. */
   :focus-visible {
     outline: 2px solid var(--blue);
     outline-offset: 2px;
-    border-radius: 1px;
+    border-radius: 0px;
   }
 }
 
@@ -148,7 +147,6 @@
 }
 
 @layer utilities {
-  /* Visually hidden until keyboard-focused — used by the "Skip to content" link. */
   .skip-link {
     position: absolute;
     left: 1rem;
@@ -157,7 +155,6 @@
     background: var(--blue);
     color: var(--white);
     padding: 0.75rem 1.25rem;
-    border-radius: var(--radius-xs);
     font-size: var(--text-sm);
     font-weight: 600;
     transition: top 0.2s ease;
@@ -170,7 +167,6 @@
 
 @media (max-width: 767px) {
   body {
-    /* Clears the fixed call / text / book bar, including the iOS home indicator. */
     padding-bottom: calc(3.5rem + env(safe-area-inset-bottom));
   }
 }
@@ -180,16 +176,14 @@
     --spacing-lg: 1.5rem;
     --spacing-xl: 2rem;
     --spacing-2xl: 3rem;
+    --spacing-3xl: 4rem;
     --text-2xl: 1.375rem;
     --text-3xl: 1.75rem;
-    --text-4xl: 2rem;
-    --text-5xl: 2.25rem;
+    --text-4xl: 2.125rem;
+    --text-5xl: 2.5rem;
   }
 }
 
-/* Calendly reads the widget height and fills it with the date picker.
-   Tall on small screens, where the month stacks above the times.
-   Shorter once the page is wide enough for Calendly's side-by-side layout. */
 .calendly-booking-frame {
   width: 100%;
   min-width: 320px;
@@ -200,6 +194,15 @@
   .calendly-booking-frame {
     height: 760px !important;
   }
+}
+
+/* Links inside navy panels carry text-blue from shared renderers; keep them
+   cream so they stay readable on navy (cream on navy is 16.1:1). */
+.on-navy a {
+  color: var(--cream);
+}
+.on-navy a:hover {
+  color: var(--white);
 }
 
 /* Recruiting pages only. #0068c8 is the HR logo blue sampled from
@@ -250,6 +253,10 @@
     --text-xl: 1.125rem;
     --text-2xl: 1.25rem;
     --text-3xl: 1.5rem;
-    --text-4xl: 1.75rem;
+    --text-4xl: 1.875rem;
   }
 }
+
+/* Keeps the chat button above the tour bar on phones. */
+body { --chat-bottom: 5.5rem; }
+body:has([data-tour-bar]) { --chat-bottom: 9.5rem; }

@@ -25,12 +25,12 @@ export function StatsGrid({ items }: { items: StatsBlock["items"] }) {
       {items.map((stat) => (
         <div
           key={stat.label}
-          className="bg-cream border border-gray-light rounded-xs p-md text-center"
+          className="border-t border-blue/25 pt-4 text-left"
         >
-          <div className="text-xs uppercase tracking-[0.08em] text-blue font-semibold mb-xs">
+          <div className="text-[0.6875rem] uppercase tracking-[0.18em] text-slate font-medium mb-xs">
             {stat.label}
           </div>
-          <div className="font-serif text-2xl text-navy font-bold leading-tight">
+          <div className="font-serif text-3xl text-blue font-normal leading-tight">
             {stat.value}
           </div>
           {stat.trend && (
@@ -46,7 +46,7 @@ export function StatsGrid({ items }: { items: StatsBlock["items"] }) {
 
 export function Pullquote({ quote }: { quote: PullquoteBlock["quote"] }) {
   return (
-    <blockquote className="bg-cream border-l-4 border-blue rounded-xs px-lg py-md my-xl font-serif italic text-xl text-navy leading-relaxed">
+    <blockquote className="border-l-2 border-blue pl-6 py-sm my-xl font-serif italic text-[1.35rem] text-blue leading-relaxed">
       {quote}
     </blockquote>
   );
@@ -62,12 +62,12 @@ export function NeighborhoodSpotlight({ items }: { items: NeighborhoodsBlock["it
   return (
     <div className="grid grid-cols-1 md:grid-cols-3 gap-md my-xl">
       {items.map((n) => (
-        <div key={n.name} className="bg-white border border-gray-light rounded-xs p-lg text-center">
-          <div className="font-serif text-lg text-navy font-bold mb-xs">{n.name}</div>
+        <div key={n.name} className="border-t border-blue/25 pt-4 text-left">
+          <div className="font-serif text-xl text-blue font-normal mb-xs">{n.name}</div>
           <div className="text-sm text-gray-dark mb-sm">{n.price}</div>
           <span
             className={cn(
-              "inline-block text-xs uppercase tracking-[0.05em] font-semibold px-sm py-xs rounded-full",
+              "inline-block text-[0.6875rem] uppercase tracking-[0.14em] font-medium px-sm py-xs rounded-none",
               statusStyles[n.status],
             )}
           >
@@ -88,7 +88,7 @@ export function BuyerSellerCompare({ columns }: { columns: CompareBlock["columns
           <div
             key={col.heading}
             className={cn(
-              "rounded-xs p-lg",
+              "rounded-none p-lg",
               dark ? "bg-blue text-cream" : "bg-cream border border-gray-light text-ink",
             )}
           >
@@ -114,7 +114,7 @@ export function BuyerSellerCompare({ columns }: { columns: CompareBlock["columns
 
 export function Takeaways({ heading, items }: { heading?: TakeawaysBlock["heading"]; items: TakeawaysBlock["items"] }) {
   return (
-    <div className="bg-blue rounded-xs p-lg my-xl">
+    <div className="bg-blue rounded-none p-lg my-xl">
       <h3 className="text-xs uppercase tracking-[0.08em] text-cream font-semibold mb-md">
         {heading ?? "Key Takeaways"}
       </h3>
