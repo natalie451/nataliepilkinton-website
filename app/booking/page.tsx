@@ -34,7 +34,7 @@ export default function BookingPage() {
         title="Book a time with Natalie"
         subheading="Pick a time on her calendar. If you would rather talk now, call or text."
       >
-        <ContactActions tone="on-dark" showBook={false} />
+        <ContactActions tone="on-light" showBook={false} />
       </Hero>
 
       <Section>

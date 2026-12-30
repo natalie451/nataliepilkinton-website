@@ -55,7 +55,7 @@ function ChildLink({
   return (
     <Fragment>
       {showGroup ? (
-        <li className="px-md pt-sm pb-xs text-[0.6875rem] font-semibold uppercase tracking-[0.12em] text-navy/70">
+        <li className="px-md pt-sm pb-xs text-[0.6875rem] font-medium uppercase tracking-[0.14em] text-slate">
           {child.group}
         </li>
       ) : null}
@@ -64,8 +64,8 @@ function ChildLink({
           href={child.href}
           aria-current={current ? "page" : undefined}
           className={cn(
-            "block whitespace-nowrap px-md py-sm text-sm transition-colors",
-            current ? "text-blue font-semibold bg-cream" : "text-navy hover:text-blue hover:bg-cream",
+            "block whitespace-nowrap px-md py-2 text-sm transition-colors",
+            current ? "text-blue font-medium bg-beige" : "text-blue/85 hover:text-blue hover:bg-beige/70",
           )}
           onClick={onNavigate}
         >
@@ -83,9 +83,9 @@ export function Navigation({ mobileOpen, openSubmenu, onToggleSubmenu, onNavigat
     <ul
       id="primary-navigation"
       className={cn(
-        "hidden lg:flex lg:flex-nowrap lg:items-center lg:gap-1 xl:gap-1.5 2xl:gap-3 list-none",
+        "hidden lg:flex lg:flex-nowrap lg:items-center lg:gap-4 xl:gap-6 list-none m-0 p-0",
         mobileOpen &&
-          "max-lg:flex max-lg:flex-col max-lg:fixed max-lg:top-[4.25rem] max-lg:left-0 max-lg:right-0 max-lg:bg-white max-lg:border-b max-lg:border-gray-light max-lg:px-lg max-lg:pt-lg max-lg:pb-md max-lg:gap-xs max-lg:z-[999] max-lg:shadow-brand-md max-lg:overflow-y-auto max-lg:overscroll-contain max-lg:animate-[fade-in_0.15s_ease-out] max-md:bottom-[calc(9.5rem+env(safe-area-inset-bottom))] md:max-lg:bottom-24",
+          "max-lg:flex max-lg:flex-col max-lg:fixed max-lg:top-[4.5rem] max-lg:left-0 max-lg:right-0 max-lg:bg-cream max-lg:border-b max-lg:border-gray-light max-lg:px-lg max-lg:pt-lg max-lg:pb-md max-lg:gap-xs max-lg:z-[999] max-lg:overflow-y-auto max-lg:overscroll-contain max-lg:animate-[fade-in_0.15s_ease-out] max-md:bottom-[calc(9.5rem+env(safe-area-inset-bottom))] md:max-lg:bottom-24",
       )}
     >
       <li className="lg:hidden w-full pb-sm">
@@ -97,7 +97,7 @@ export function Navigation({ mobileOpen, openSubmenu, onToggleSubmenu, onNavigat
           className="w-full"
           onClick={onNavigate}
         >
-          Book a call
+          Book a Call
         </Button>
       </li>
       {primaryNav.map((item: NavItem) => {
@@ -119,8 +119,8 @@ export function Navigation({ mobileOpen, openSubmenu, onToggleSubmenu, onNavigat
                   aria-haspopup="true"
                   aria-expanded={open}
                   className={cn(
-                    "flex w-full items-center justify-between gap-0.5 whitespace-nowrap text-xs xl:text-[0.8125rem] 2xl:text-sm font-medium py-md lg:py-1.5 transition-colors cursor-pointer bg-transparent border-0",
-                    active ? "text-navy font-semibold" : "text-navy/90 hover:text-blue",
+                    "flex w-full items-center justify-between gap-1 whitespace-nowrap text-[0.875rem] font-normal py-md lg:py-1.5 transition-colors cursor-pointer bg-transparent border-0",
+                    active ? "text-blue font-medium" : "text-blue/80 hover:text-blue",
                   )}
                   onClick={() => onToggleSubmenu(item.href)}
                 >
@@ -128,7 +128,7 @@ export function Navigation({ mobileOpen, openSubmenu, onToggleSubmenu, onNavigat
                   <span
                     aria-hidden
                     className={cn(
-                      "text-xs transition-transform duration-200",
+                      "text-[0.65rem] text-slate transition-transform duration-200",
                       "lg:group-hover:rotate-180 lg:group-focus-within:rotate-180",
                       open && "rotate-180",
                     )}
@@ -138,7 +138,7 @@ export function Navigation({ mobileOpen, openSubmenu, onToggleSubmenu, onNavigat
                 </button>
                 <ul
                   className={cn(
-                    "lg:absolute lg:top-full lg:mt-xs lg:min-w-[17rem] lg:max-h-[70vh] lg:overflow-y-auto lg:bg-white lg:border lg:border-gray-light lg:shadow-brand-lg lg:rounded-xs lg:py-sm",
+                    "lg:absolute lg:top-full lg:mt-xs lg:min-w-[17rem] lg:max-h-[70vh] lg:overflow-y-auto lg:bg-cream lg:border lg:border-gray-light lg:py-sm",
                     item.alignMenu === "end" ? "lg:right-0 lg:left-auto" : "lg:left-0",
                     "lg:opacity-0 lg:invisible lg:-translate-y-1",
                     "lg:group-hover:opacity-100 lg:group-hover:visible lg:group-hover:translate-y-0",
@@ -153,7 +153,7 @@ export function Navigation({ mobileOpen, openSubmenu, onToggleSubmenu, onNavigat
                       <Link
                         href={item.href}
                         aria-current={pathname === item.href ? "page" : undefined}
-                        className="block whitespace-nowrap px-md py-sm text-sm text-navy hover:text-blue hover:bg-cream transition-colors font-semibold border-b border-gray-light mb-xs"
+                        className="block whitespace-nowrap px-md py-2 text-sm text-blue hover:bg-beige transition-colors font-medium border-b border-gray-light mb-xs"
                         onClick={onNavigate}
                       >
                         {item.label} overview
@@ -176,9 +176,9 @@ export function Navigation({ mobileOpen, openSubmenu, onToggleSubmenu, onNavigat
                 href={item.href}
                 aria-current={active ? "page" : undefined}
                 className={cn(
-                  "block whitespace-nowrap text-xs xl:text-[0.8125rem] 2xl:text-sm font-medium py-md lg:py-1.5 transition-colors relative",
-                  "after:content-[''] after:absolute after:-bottom-1 after:left-0 after:h-[2px] after:bg-blue after:transition-[width] after:duration-200",
-                  active ? "text-navy font-semibold after:w-full" : "text-navy/90 hover:text-blue after:w-0 hover:after:w-full",
+                  "block whitespace-nowrap text-[0.875rem] font-normal py-md lg:py-1.5 transition-colors relative",
+                  "after:content-[''] after:absolute after:-bottom-0.5 after:left-0 after:h-px after:bg-blue after:transition-[width] after:duration-200",
+                  active ? "text-blue font-medium after:w-full" : "text-blue/80 hover:text-blue after:w-0 hover:after:w-full",
                 )}
                 onClick={onNavigate}
               >
@@ -189,7 +189,7 @@ export function Navigation({ mobileOpen, openSubmenu, onToggleSubmenu, onNavigat
         );
       })}
       <li className="lg:hidden w-full pt-md">
-        <CallOrTextChoice variant="primary" size="small" className="w-full" />
+        <CallOrTextChoice variant="secondary" size="small" className="w-full" />
       </li>
     </ul>
   );

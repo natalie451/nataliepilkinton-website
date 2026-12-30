@@ -33,9 +33,9 @@ export default function MarketUpdatesPage() {
               width={1254}
               height={1254}
               sizes="(min-width: 768px) 48rem, 100vw"
-              className="h-auto w-full rounded-lg shadow-lg"
+              className="h-auto w-full border border-gray-light"
             />
-            <p className="text-sm text-gray-600 mt-3 text-center">Week 38, 2026 | 9/15/2026 - 9/21/2026</p>
+            <p className="text-sm text-slate mt-3 text-center">Week 38, 2026 | 9/15/2026 - 9/21/2026</p>
           </div>
 
           {/* Market Updates Grid */}

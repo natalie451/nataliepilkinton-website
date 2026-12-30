@@ -56,13 +56,13 @@ export function SqueezeProof() {
               width={480}
               height={480}
               sizes="12rem"
-              className="h-auto w-full max-w-[12rem] rounded-sm"
+              className="h-auto w-full max-w-[12rem]"
             />
             <div>
               <h2 className="mt-0 text-3xl">Meet Natalie</h2>
               <p className="text-sm font-semibold uppercase tracking-[0.08em] text-gray-dark mb-xs">Natalie</p>
               <p className="mb-xs">
-                <a href={siteConfig.phoneHref} className="font-serif text-3xl font-semibold text-blue">
+                <a href={siteConfig.phoneHref} className="font-serif text-3xl font-normal text-blue">
                   {siteConfig.phone}
                 </a>
               </p>

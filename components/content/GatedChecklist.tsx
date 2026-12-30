@@ -14,7 +14,7 @@ export function GatedChecklist({ resource, sections }: GatedChecklistProps) {
 
   if (!unlocked) {
     return (
-      <div className="max-w-[28rem] mx-auto bg-cream border border-gray-light rounded-xs p-xl text-center">
+      <div className="max-w-[28rem] mx-auto bg-white border border-gray-light border-t-2 border-t-blue rounded-none p-xl text-center">
         <h3 className="mt-0 mb-sm">Get the Free Checklist</h3>
         <p className="text-sm text-gray-dark mb-lg">
           Enter your name and email and we&rsquo;ll unlock the full checklist below, send you a copy, and add

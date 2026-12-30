@@ -29,7 +29,7 @@ export function LearningModuleCard({ icon, title, summary, sections }: LearningM
   const panelId = useId();
 
   return (
-    <div className="bg-white border border-gray-light rounded-xs transition-all duration-200 hover:border-blue hover:shadow-brand-md">
+    <div className="bg-white border border-gray-light border-t-2 border-t-blue rounded-none transition-colors duration-200 hover:border-blue">
       <button
         type="button"
         aria-expanded={open}
@@ -41,7 +41,7 @@ export function LearningModuleCard({ icon, title, summary, sections }: LearningM
           {icon}
         </span>
         <span className="flex-1 min-w-0">
-          <span className="block font-serif text-xl text-navy mb-xs">{title}</span>
+          <span className="block font-serif text-2xl font-normal text-blue mb-xs">{title}</span>
           <span className="block text-sm text-gray-dark leading-relaxed">{summary}</span>
         </span>
         <span

@@ -34,7 +34,7 @@ export function RelocationGuideGate({ children }: { children: ReactNode }) {
   }
 
   return (
-    <div className="max-w-[32rem] rounded-xs border border-gray-light bg-white p-lg">
+    <div className="max-w-[32rem] rounded-none border border-gray-light border-t-2 border-t-blue bg-white p-lg">
       <h2 className="mt-0">Get the guide</h2>
       <p className="text-gray-dark">
         Enter your details and the guide opens on this page. It is a web page, not a PDF download.

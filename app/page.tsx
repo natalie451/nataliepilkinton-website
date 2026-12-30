@@ -4,6 +4,8 @@ import Link from "next/link";
 import { Section } from "@/components/ui/Section";
 import { Container } from "@/components/ui/Container";
 import { Button } from "@/components/ui/Button";
+import { Eyebrow, TextActionLink } from "@/components/ui/Editorial";
+import { HomeHero } from "@/components/home/HomeHero";
 import { EmailAddress } from "@/components/cta/EmailAddress";
 import { EndCta } from "@/components/cta/EndCta";
 import { RealtorVideos } from "@/components/sections/RealtorVideos";
@@ -11,9 +13,9 @@ import { PodcastHomeBand } from "@/components/podcast/PodcastHomeBand";
 import { TestimonialGrid } from "@/components/sections/Testimonial";
 import { bookingTestimonials } from "@/lib/data/testimonials";
 import { homeStats } from "@/lib/data/stats";
+import { newHomeCities } from "@/lib/data/newHomes";
 import { realtorChannelUrl } from "@/lib/data/videos";
 import { formatCityList, serviceAreas, serviceRegion, siteConfig } from "@/lib/data/navigation";
-import { heroHomeImage } from "@/lib/data/heroHome";
 import { buildMetadata } from "@/lib/seo/metadata";
 
 export const metadata: Metadata = buildMetadata({
@@ -23,6 +25,37 @@ export const metadata: Metadata = buildMetadata({
     "Buy, sell, or invest in Spring, TX with REALTOR Natalie Pilkinton, HomeRock Realty. She serves Greater Houston north of I-10. Call or text (832) 981-5271.",
   path: "/",
 });
+
+const featuredCities = [
+  {
+    name: "Spring",
+    sublabel: "Explore Harmony & more",
+    href: "/new-homes/spring",
+    image: "/new-homes/harmony/hero.webp",
+    alt: "Splash pad at Harmony in Spring, TX",
+  },
+  {
+    name: "Conroe",
+    sublabel: "Explore ARTAVIA & more",
+    href: "/new-homes/conroe",
+    image: "/new-homes/artavia/hero.webp",
+    alt: "Pine trail at ARTAVIA in Conroe, TX",
+  },
+  {
+    name: "Tomball",
+    sublabel: "Explore Amira & more",
+    href: "/new-homes/tomball",
+    image: "/new-homes/amira/hero.webp",
+    alt: "Resort pool and clubhouse at Amira in Tomball, TX",
+  },
+  {
+    name: "Magnolia",
+    sublabel: "Explore new homes",
+    href: "/new-homes/magnolia",
+    image: "/new-homes/colton/hero.webp",
+    alt: "Historic white building at COLTON in Magnolia, TX",
+  },
+];
 
 const paths: {
   eyebrow: string;
@@ -68,152 +101,236 @@ const paths: {
   },
 ];
 
+const featuredReview = bookingTestimonials.find((item) => item.author.startsWith("Sonja")) ?? bookingTestimonials[0];
+const featuredPullQuote =
+  "Natalie went above and beyond to make sure we found a home that we absolutely love!";
+
 export default function HomePage() {
+  const cityCount = newHomeCities.length;
+
   return (
     <>
-      <section className="overflow-x-hidden bg-blue text-cream" aria-labelledby="home-hero-heading">
-        <div className="relative">
-          <div aria-hidden className="pointer-events-none absolute inset-0 overflow-hidden">
-            <Image
-              src={heroHomeImage.src}
-              alt={heroHomeImage.alt}
-              fill
-              preload
-              quality={75}
-              sizes="100vw"
-              className="object-cover object-[center_30%]"
-            />
-            <div className="absolute inset-0 bg-blue/88" />
-            <div className="absolute inset-0 bg-gradient-to-r from-blue via-blue/90 to-blue/65" />
-          </div>
-          <Container className="relative pt-2 pb-lg lg:pt-2xl lg:pb-0">
-            <div className="grid grid-cols-1 gap-md lg:grid-cols-[minmax(0,1.25fr)_minmax(15rem,22rem)] lg:items-center lg:gap-x-xl lg:gap-y-lg">
-              <div className="lg:col-start-1 lg:row-start-1">
-                <p className="mb-sm text-xs font-semibold uppercase tracking-[0.16em] text-cream">
-                  Natalie Pilkinton | HomeRock Realty
-                </p>
-                <h1
-                  id="home-hero-heading"
-                  className="mb-sm text-balance text-[clamp(2.05rem,1rem+2.4vw,3.2rem)] leading-[1.08] text-cream lg:max-w-[12em]"
-                >
-                  More Than a Realtor. Your Real Estate Strategist.
-                </h1>
-                <p className="mb-0 max-w-[36rem] text-lg font-medium leading-snug text-cream">
-                  Buy smarter. Sell strategically. Invest with confidence.
-                </p>
-              </div>
+      <HomeHero />
 
-              <div className="mx-auto w-full max-w-[11rem] md:max-w-[18rem] lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:mx-0 lg:max-w-none lg:justify-self-end">
-                <div className="bg-cream p-1.5 shadow-[0_18px_40px_rgba(0,0,0,0.35)]">
-                  <Image
-                    src={siteConfig.headshotUrl}
-                    alt="Natalie Pilkinton, Houston REALTOR® with HomeRock Realty"
-                    width={800}
-                    height={800}
-                    preload
-                    quality={75}
-                    sizes="(min-width: 1024px) 22rem, (min-width: 768px) 18rem, 11rem"
-                    className="h-auto w-full"
-                  />
-                </div>
-              </div>
-
-              <div className="lg:col-span-2 lg:row-start-3">
-                <div className="relative left-1/2 w-screen -translate-x-1/2 bg-cream py-md lg:py-lg">
-                  <Container>
-                    <ul className="m-0 grid list-none grid-cols-4 gap-xs p-0 sm:gap-md lg:gap-lg">
-                      {homeStats.map((stat) => (
-                        <li key={stat.label} className="text-center">
-                          <p className="mb-xs font-serif text-xl font-semibold text-blue sm:text-3xl">{stat.value}</p>
-                          <p className="mb-0 text-[0.7rem] leading-tight text-gray-dark sm:text-sm">{stat.label}</p>
-                        </li>
-                      ))}
-                    </ul>
-                  </Container>
-                </div>
-              </div>
-
-              <div className="flex flex-col gap-md lg:col-start-1 lg:row-start-2 lg:block">
-                <p className="order-2 mb-0 max-w-[40rem] text-base leading-relaxed text-cream max-lg:mt-10 max-lg:pr-[7.75rem] lg:mb-md">
-                  Over 20 years of real estate experience helping families and investors navigate North Houston and surrounding communities.
-                </p>
-                <p className="order-3 mb-0 text-xs font-semibold uppercase tracking-[0.14em] text-cream max-lg:pr-[7.75rem] lg:mb-md">
-                  REALTOR® • INVESTOR • EDUCATOR
-                </p>
-                <div className="order-1 flex w-[calc(100%-8rem)] flex-col gap-3 max-lg:mt-1 lg:mt-0 lg:w-auto lg:flex-row lg:flex-wrap lg:gap-sm">
-                  <Button
-                    href="/listings"
-                    variant="on-blue"
-                    size="large"
-                    className="w-full whitespace-nowrap max-lg:!h-8 max-lg:!min-h-0 max-lg:!px-2 max-lg:!py-0 max-lg:text-[0.8125rem] max-lg:leading-none lg:w-auto"
-                  >
-                    Find My Next Home
-                  </Button>
-                  <Button
-                    href="/sellers/home-value"
-                    variant="on-blue"
-                    size="large"
-                    className="w-full whitespace-nowrap max-lg:!h-8 max-lg:!min-h-0 max-lg:!px-2 max-lg:!py-0 max-lg:text-[0.8125rem] max-lg:leading-none lg:w-auto"
-                  >
-                    What&apos;s My Home Worth?
-                  </Button>
-                </div>
-                <div className="order-4 mt-0 flex flex-col items-start gap-sm max-lg:pb-28 lg:mt-md">
-                  <p className="mb-0 text-sm text-cream">
-                    <a
-                      href={siteConfig.phoneHref}
-                      className="font-semibold text-cream underline underline-offset-2 hover:text-white"
-                    >
-                      Call
-                    </a>
-                    {" or "}
-                    <a
-                      href={siteConfig.smsHref}
-                      className="font-semibold text-cream underline underline-offset-2 hover:text-white"
-                    >
-                      text
-                    </a>{" "}
-                    <a
-                      href={siteConfig.phoneHref}
-                      className="font-semibold text-cream underline underline-offset-2 hover:text-white"
-                    >
-                      {siteConfig.phone}
-                    </a>
-                  </p>
-                  <EmailAddress tone="on-dark" />
-                </div>
-              </div>
-            </div>
-          </Container>
-        </div>
-      </section>
-
-      <Section>
+      {/* Explore new home communities */}
+      <Section id="communities" tone="default">
         <Container>
-          <h2 id="paths" className="mb-sm">
-            Choose your path
+          <div className="flex flex-wrap items-end justify-between gap-6 mb-10">
+            <div>
+              <Eyebrow>New Construction</Eyebrow>
+              <h2 className="mb-0 text-blue">
+                Explore new home <em className="italic">communities</em>
+              </h2>
+            </div>
+            <TextActionLink href="/new-homes" arrow="up-right">
+              View all communities
+            </TextActionLink>
+          </div>
+
+          <div className="grid grid-cols-4 max-lg:grid-cols-2 max-sm:grid-cols-1 gap-5">
+            {featuredCities.map((city) => (
+              <Link
+                key={city.name}
+                href={city.href}
+                className="group relative block aspect-[4/5] overflow-hidden bg-blue"
+              >
+                <Image
+                  src={city.image}
+                  alt={city.alt}
+                  fill
+                  sizes="(min-width: 1024px) 24vw, (min-width: 640px) 48vw, 100vw"
+                  className="object-cover transition-transform duration-500 ease-out group-hover:scale-[1.03] motion-reduce:transition-none"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#0a1a33]/85 via-[#0a1a33]/20 to-transparent" />
+                <div className="absolute inset-x-0 bottom-0 p-6 flex items-end justify-between gap-3">
+                  <div>
+                    <p className="m-0 font-serif text-[1.65rem] font-normal leading-tight text-cream">
+                      {city.name}
+                    </p>
+                    <p className="mt-1 mb-0 text-xs text-cream/80">{city.sublabel}</p>
+                  </div>
+                  <span
+                    aria-hidden
+                    className="text-sm text-cream/85 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                  >
+                    ↗
+                  </span>
+                </div>
+              </Link>
+            ))}
+          </div>
+
+          <div className="mt-8 flex flex-col items-start gap-6">
+            <TextActionLink href="/new-homes" arrow="right">
+              Browse all {cityCount} cities
+            </TextActionLink>
+            <div className="flex flex-wrap items-center gap-6">
+              <Button href="/new-homes" variant="primary" size="base">
+                Get Homes &amp; Builder Incentives
+              </Button>
+              <TextActionLink href="/buyers" arrow="up-right">
+                Read the buying guide
+              </TextActionLink>
+            </div>
+          </div>
+        </Container>
+      </Section>
+
+      {/* Meet Natalie band */}
+      <Section tone="beige">
+        <Container>
+          <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,22rem)_minmax(0,1fr)] items-center gap-12 lg:gap-20">
+            <div className="w-full max-w-[22rem] max-lg:mx-auto bg-white">
+              <Image
+                src={siteConfig.headshotUrl}
+                alt="Natalie Pilkinton, Houston REALTOR® with HomeRock Realty"
+                width={800}
+                height={800}
+                quality={75}
+                sizes="(min-width: 1024px) 22rem, 80vw"
+                className="h-auto w-full object-cover"
+              />
+            </div>
+
+            <div className="max-w-[36rem]">
+              <Eyebrow>Meet Your REALTOR®</Eyebrow>
+              <h2 className="mb-6 text-blue">
+                Hi, I&apos;m <em className="italic">Natalie.</em>
+              </h2>
+              <p className="text-[1.03125rem] leading-[1.75] text-gray-dark mb-5">
+                Spring is home for me. I&apos;ve spent more than 20 years in real estate helping buyers, sellers and
+                investors across Spring, The Woodlands, Conroe and North Houston.
+              </p>
+              <p className="text-[1.03125rem] leading-[1.75] text-gray-dark mb-7">
+                I also invest in real estate. Whether you are comparing new construction builders, planning a move,
+                listing your home or running the numbers on a rental, I will walk you through the details that matter.
+              </p>
+
+              <div className="flex flex-wrap items-center gap-x-8 gap-y-4 mb-8">
+                <TextActionLink href="/about" arrow="up-right">
+                  More about me
+                </TextActionLink>
+                <p className="m-0 text-sm text-gray-dark">
+                  Natalie:{" "}
+                  <a href={siteConfig.phoneHref} className="font-medium text-blue underline underline-offset-4">
+                    {siteConfig.phone}
+                  </a>
+                </p>
+                <EmailAddress className="text-sm" />
+              </div>
+
+              <dl className="m-0 grid grid-cols-4 max-sm:grid-cols-2 gap-6 border-t border-gray-light pt-6">
+                {homeStats.map((stat) => (
+                  <div key={stat.label}>
+                    <dt className="font-serif text-2xl font-normal text-blue leading-tight">{stat.value}</dt>
+                    <dd className="m-0 mt-1 text-xs text-slate">{stat.label}</dd>
+                  </div>
+                ))}
+              </dl>
+            </div>
+          </div>
+        </Container>
+      </Section>
+
+      {/* For Sellers band */}
+      <Section tone="default">
+        <Container>
+          <div className="max-w-[44rem]">
+            <Eyebrow>For Sellers</Eyebrow>
+            <h2 className="mb-4 text-blue">
+              What could your home <em className="italic">sell for?</em>
+            </h2>
+            <p className="text-[1.03125rem] text-gray-dark mb-8 max-w-[38rem]">
+              I prepare a custom home value from recent HAR neighborhood sales and walk you through a pricing strategy
+              that fits your timeline.
+            </p>
+            <Button href="/sellers/home-value" variant="primary" size="base">
+              Request My Home Value Report
+            </Button>
+          </div>
+        </Container>
+      </Section>
+
+      {/* Featured Client Story (Navy Band) */}
+      <Section tone="accent" className="py-28 max-md:py-20">
+        <Container>
+          <div className="max-w-[48rem] mx-auto text-center">
+            <Eyebrow tone="on-dark" centered className="mb-8">
+              Client Stories
+            </Eyebrow>
+            <blockquote className="m-0 font-serif text-[clamp(1.75rem,1.2rem+1.8vw,2.65rem)] font-normal leading-[1.3] text-cream mb-8">
+              &ldquo;{featuredPullQuote}&rdquo;
+            </blockquote>
+            <p className="text-sm text-cream/80 mb-7">
+              {featuredReview.author} · {featuredReview.role}
+            </p>
+            <TextActionLink href="#google-reviews" arrow="up-right" tone="on-dark">
+              Read more reviews
+            </TextActionLink>
+          </div>
+        </Container>
+      </Section>
+
+      {/* Beyond the Closing Table */}
+      <Section tone="default">
+        <Container>
+          <Eyebrow>Beyond the Closing Table</Eyebrow>
+          <h2 className="mb-4 text-blue">
+            Get to know <em className="italic">Greater Houston.</em>
           </h2>
-          <p className="max-w-[42rem] text-gray-dark mb-xl">
-            Buyers, sellers, investors, and agents each have a next step. Pick the one that matches what you are doing right now.
+          <p className="text-[1.03125rem] text-gray-dark mb-8 max-w-[38rem]">
+            Compare neighborhoods, plan your move or run the numbers on your first rental.
           </p>
-          <div className="grid grid-cols-2 max-md:grid-cols-1 gap-lg">
+          <div className="flex flex-wrap items-center gap-x-8 gap-y-4">
+            <TextActionLink href="/buyers/relocation/guide" arrow="up-right">
+              Relocation Guide
+            </TextActionLink>
+            <TextActionLink href="/investors/dscr-calculator" arrow="up-right">
+              Rental Calculator
+            </TextActionLink>
+            <TextActionLink href="/market-updates" arrow="up-right">
+              Market Updates
+            </TextActionLink>
+            <TextActionLink href="/podcast" arrow="up-right">
+              Podcast
+            </TextActionLink>
+          </div>
+        </Container>
+      </Section>
+
+      {/* Ways to work together (preserved existing paths) */}
+      <Section id="paths" tone="beige">
+        <Container>
+          <Eyebrow>How I Can Help</Eyebrow>
+          <h2 className="mb-4 text-blue">
+            Choose your <em className="italic">path</em>
+          </h2>
+          <p className="max-w-[40rem] text-gray-dark mb-12">
+            Buyers, sellers, investors, and agents each have a next step. Pick the one that matches what you are doing
+            right now.
+          </p>
+          <div className="grid grid-cols-2 max-md:grid-cols-1 gap-x-12 gap-y-12">
             {paths.map((path) => (
               <article
                 key={path.href}
-                className="flex flex-col border border-gray-light border-t-4 border-t-blue rounded-xs p-lg bg-white shadow-brand-sm"
+                className="flex flex-col border-t border-blue/25 pt-7"
               >
-                <p className="text-xs font-semibold uppercase tracking-[0.14em] text-blue mb-sm">{path.eyebrow}</p>
-                <h3 className="mt-0 mb-sm text-2xl">{path.title}</h3>
-                <p className="text-gray-dark flex-1">{path.body}</p>
-                <div className="flex flex-col items-start gap-sm mt-md">
-                  <Button href={path.href}>{path.cta}</Button>
-                  <Link href={path.secondary.href} className="text-sm font-semibold text-blue underline underline-offset-2">
+                <p className="text-[0.6875rem] font-medium uppercase tracking-[0.18em] text-slate mb-3">
+                  {path.eyebrow}
+                </p>
+                <h3 className="mt-0 mb-3 text-3xl text-blue">{path.title}</h3>
+                <p className="text-gray-dark flex-1 mb-6">{path.body}</p>
+                <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
+                  <Button href={path.href} variant="primary" size="small">
+                    {path.cta}
+                  </Button>
+                  <TextActionLink href={path.secondary.href} arrow="up-right">
                     {path.secondary.label}
-                  </Link>
+                  </TextActionLink>
                   {path.extra && (
-                    <Link href={path.extra.href} className="text-sm font-semibold text-blue underline underline-offset-2">
+                    <TextActionLink href={path.extra.href} arrow="up-right">
                       {path.extra.label}
-                    </Link>
+                    </TextActionLink>
                   )}
                 </div>
               </article>
@@ -222,60 +339,77 @@ export default function HomePage() {
         </Container>
       </Section>
 
-      <Section id="google-reviews" tone="light">
+      {/* Full Google Reviews */}
+      <Section id="google-reviews" tone="default">
         <Container>
-          <h2 className="text-center">Google reviews</h2>
-          <p className="text-center max-w-[40rem] mx-auto text-gray-dark mb-lg">
-            These reviews are shown as written on Natalie&rsquo;s Google Business Profile.
-          </p>
-          <div className="flex justify-center mb-xl">
-            <Button href={siteConfig.googleReviewUrl} external>
+          <div className="flex flex-wrap items-end justify-between gap-6 mb-12">
+            <div>
+              <Eyebrow>Google Reviews</Eyebrow>
+              <h2 className="mb-2 text-blue">
+                What clients <em className="italic">say</em>
+              </h2>
+              <p className="max-w-[38rem] text-gray-dark mb-0">
+                These reviews are shown as written on Natalie&rsquo;s Google Business Profile.
+              </p>
+            </div>
+            <TextActionLink href={siteConfig.googleReviewUrl} external arrow="up-right">
               Leave a Google review
-            </Button>
+            </TextActionLink>
           </div>
           <TestimonialGrid items={bookingTestimonials} onWhite />
         </Container>
       </Section>
 
+      {/* Videos from Natalie */}
       <Section tone="light">
         <Container>
-          <h2>Videos from Natalie</h2>
-          <p className="max-w-[42rem] text-gray-dark mb-xl">
-            Recent videos from her real estate channel: client stories and what is happening around north Houston.
-          </p>
-          <RealtorVideos />
-          <div className="mt-lg">
-            <Button href={realtorChannelUrl} external variant="secondary">
+          <div className="flex flex-wrap items-end justify-between gap-6 mb-10">
+            <div>
+              <Eyebrow>YouTube</Eyebrow>
+              <h2 className="mb-2 text-blue">
+                Videos from <em className="italic">Natalie</em>
+              </h2>
+              <p className="max-w-[40rem] text-gray-dark mb-0">
+                Recent videos from her real estate channel: client stories and what is happening around North Houston.
+              </p>
+            </div>
+            <TextActionLink href={realtorChannelUrl} external arrow="up-right">
               Watch on YouTube
-            </Button>
+            </TextActionLink>
           </div>
+          <RealtorVideos />
         </Container>
       </Section>
 
+      {/* Podcast */}
       <PodcastHomeBand />
 
-      <Section tone="light">
+      {/* Service Areas */}
+      <Section tone="default">
         <Container>
-          <h2>Real estate in Spring and Greater Houston</h2>
-          <p className="max-w-[44rem] text-gray-dark">
+          <Eyebrow>Service Area</Eyebrow>
+          <h2 className="mb-4 text-blue">
+            Real estate in Spring and <em className="italic">Greater Houston</em>
+          </h2>
+          <p className="max-w-[44rem] text-gray-dark mb-8">
             Natalie is based at {siteConfig.address.street}, {siteConfig.address.city}, {siteConfig.address.region}{" "}
             {siteConfig.address.postalCode}. Spring is home base. She serves {serviceRegion}, including{" "}
             {formatCityList(serviceAreas.slice(1))}.
           </p>
-          <ul className="flex flex-wrap gap-sm list-none p-0 mt-lg mb-lg">
+          <ul className="flex flex-wrap gap-x-6 gap-y-2 list-none p-0 mb-9 border-y border-gray-light py-5">
             {serviceAreas.map((market) => (
-              <li key={market} className="px-md py-xs rounded-full border border-gray-light bg-white text-navy text-sm font-semibold">
+              <li key={market} className="font-serif text-lg text-blue">
                 {market}, TX
               </li>
             ))}
           </ul>
-          <Button href="/market-updates" variant="secondary">
+          <TextActionLink href="/market-updates" arrow="up-right">
             Read the latest market update
-          </Button>
+          </TextActionLink>
         </Container>
       </Section>
 
-      <EndCta audience="general" />
+      <EndCta audience="general" label="Book a Call" />
     </>
   );
 }

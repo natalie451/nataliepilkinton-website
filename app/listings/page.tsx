@@ -23,7 +23,7 @@ export default function ListingsPage() {
         subheading="Natalie's current listings, straight from her official HAR profile, so the details stay current."
         align="left"
       >
-        <ContactActions tone="on-dark" />
+        <ContactActions tone="on-light" />
       </Hero>
 
       <Section>

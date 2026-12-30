@@ -46,13 +46,13 @@ export default async function MarketUpdatePage({ params }: { params: Promise<{ s
         ]}
       />
 
-      <div className="w-full py-xl flex items-center justify-center relative overflow-hidden bg-blue min-h-[24rem]">
+      <div className="w-full border-b border-gray-light bg-cream pt-16 pb-12 max-md:pt-12 max-md:pb-9">
         <Container>
-          <div className="relative z-10 text-center text-white">
-            <span className="inline-block mb-md px-md py-sm rounded-full text-sm font-semibold bg-cream text-blue">
+          <div className="relative z-10 max-w-[52rem]">
+            <span className="mb-5 flex items-center gap-3 text-[0.6875rem] font-medium uppercase tracking-[0.2em] leading-none text-slate"><span aria-hidden className="inline-block h-px w-6 shrink-0 bg-slate/55" />
               Market Update
             </span>
-            <h1 className="text-balance text-cream text-[clamp(2rem,1rem+4vw,3.5rem)] font-bold leading-[1.1]">
+            <h1 className="text-balance font-serif font-normal text-blue text-[clamp(2.25rem,1.5rem+2.5vw,3.5rem)] leading-[1.1] tracking-[-0.02em]">
               {update.title}
             </h1>
           </div>
@@ -63,15 +63,15 @@ export default async function MarketUpdatePage({ params }: { params: Promise<{ s
         <Container>
           <div className="grid grid-cols-1 lg:grid-cols-4 gap-3xl">
             <div className="lg:col-span-3">
-              <div className="flex items-center justify-between mb-2xl pb-lg border-b border-gray-200">
-                <div className="flex gap-lg text-sm text-gray-600">
+              <div className="flex items-center justify-between mb-2xl pb-lg border-b border-gray-light">
+                <div className="flex gap-lg text-sm text-slate">
                   <span>📅 {update.date}</span>
                   <span>⏱️ {update.readTime} read</span>
                 </div>
               </div>
 
               <article className="mb-3xl">
-                <p className="text-xl text-gray-700 leading-relaxed font-semibold mb-2xl italic border-l-4 border-blue pl-lg">
+                <p className="font-serif text-[1.35rem] italic leading-[1.55] text-blue border-l-2 border-blue pl-6 mb-2xl">
                   {update.summary}
                 </p>
 
@@ -92,13 +92,13 @@ export default async function MarketUpdatePage({ params }: { params: Promise<{ s
                         return (
                           <div key={sectionIdx}>
                             {section.heading && (
-                              <h2 className="font-serif text-2xl font-semibold leading-[1.25] mt-2xl mb-md text-blue">
+                              <h2 className="font-serif text-3xl font-normal leading-[1.2] mt-2xl mb-md text-blue">
                                 {section.heading}
                               </h2>
                             )}
                             <div className="space-y-md">
                               {section.paragraphs.map((paragraph, paraIdx) => (
-                                <p key={`${sectionIdx}-${paraIdx}`} className="text-base text-gray-700 leading-relaxed">
+                                <p key={`${sectionIdx}-${paraIdx}`} className="text-base text-gray-dark leading-relaxed">
                                   {paragraph}
                                 </p>
                               ))}
@@ -110,7 +110,7 @@ export default async function MarketUpdatePage({ params }: { params: Promise<{ s
                 </div>
               </article>
 
-              <div className="pt-2xl border-t border-gray-200">
+              <div className="pt-2xl border-t border-gray-light">
                 <Link
                   href="/market-updates"
                   className="inline-flex items-center gap-sm font-semibold text-blue transition-colors hover:underline"
@@ -121,19 +121,19 @@ export default async function MarketUpdatePage({ params }: { params: Promise<{ s
             </div>
 
             <div className="lg:col-span-1">
-              <div className="rounded-lg p-lg mb-2xl text-cream sticky top-lg bg-blue">
+              <div className="border border-gray-light bg-beige p-lg mb-2xl sticky top-lg">
                 <div className="flex flex-col items-center text-center">
-                  <div className="w-24 h-24 rounded-full mb-md flex items-center justify-center text-4xl font-bold bg-cream text-blue">
+                  <div className="w-24 h-24 mb-md flex items-center justify-center font-serif text-4xl font-normal bg-blue text-cream">
                     NP
                   </div>
-                  <p className="font-serif text-lg font-semibold leading-snug mb-sm text-cream">Natalie Pilkinton</p>
-                  <p className="text-sm text-cream mb-md font-semibold">REALTOR®</p>
-                  <p className="text-xs text-cream mb-lg leading-relaxed">
+                  <p className="font-serif text-xl font-normal leading-snug mb-sm text-blue">Natalie Pilkinton</p>
+                  <p className="text-xs font-medium uppercase tracking-[0.14em] text-slate mb-md">REALTOR®</p>
+                  <p className="text-xs text-gray-dark mb-lg leading-relaxed">
                     Helping buyers, sellers, and investors across Greater Houston, especially north of I-10 up to Huntsville.
                   </p>
                   <Link
                     href="/booking"
-                    className="w-full px-lg py-sm rounded font-semibold text-center bg-cream text-blue"
+                    className="w-full inline-flex min-h-11 items-center justify-center px-5 py-2.5 text-[0.75rem] font-medium uppercase tracking-[0.14em] text-center bg-blue text-cream border border-blue hover:bg-blue-hover hover:text-cream"
                   >
                     Book a time
                   </Link>
@@ -141,19 +141,19 @@ export default async function MarketUpdatePage({ params }: { params: Promise<{ s
               </div>
 
               {otherUpdates.length > 0 && (
-                <div className="border border-gray-200 rounded-lg p-lg">
-                  <h2 className="font-serif font-semibold leading-snug mb-lg text-navy text-sm uppercase tracking-wide">More Market Updates</h2>
+                <div className="border border-gray-light bg-white p-lg">
+                  <h2 className="font-sans font-medium leading-snug mb-lg text-slate text-[0.6875rem] uppercase tracking-[0.18em]">More Market Updates</h2>
                   <div className="space-y-md">
                     {otherUpdates.map((item) => (
                       <Link
                         key={item.slug}
                         href={`/market-updates/${item.slug}`}
-                        className="block group pb-md border-b border-gray-100 last:border-b-0"
+                        className="block group pb-md border-b border-gray-light last:border-b-0"
                       >
-                        <p className="font-serif font-semibold text-sm leading-snug mb-xs text-ink group-hover:text-blue transition-colors line-clamp-2">
+                        <p className="font-serif font-normal text-lg leading-snug mb-xs text-blue group-hover:underline underline-offset-4 transition-colors line-clamp-2">
                           {item.title}
                         </p>
-                        <p className="text-xs text-gray-600">{item.date}</p>
+                        <p className="text-xs text-slate">{item.date}</p>
                       </Link>
                     ))}
                   </div>

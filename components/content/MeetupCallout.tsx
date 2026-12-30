@@ -19,7 +19,7 @@ export async function MeetupCallout({
   const next = await getNextMeetup();
 
   return (
-    <aside className="bg-cream border border-blue/40 rounded-xs p-xl my-2xl">
+    <aside className="bg-cream border border-blue/40 rounded-none p-xl my-2xl">
       {next && withSchema && (
         <script
           {...jsonLdScriptProps({
@@ -54,7 +54,7 @@ export async function MeetupCallout({
       </p>
 
       {next && (
-        <div className="bg-white border-l-4 border-blue rounded-xs p-md mb-md">
+        <div className="bg-white border-l-2 border-blue rounded-none p-md mb-md">
           <p className="text-xs uppercase tracking-[0.1em] text-gray-dark font-semibold mb-xs">Next meetup</p>
           <p className="text-lg font-semibold text-navy mb-xs">{next.title}</p>
           <p className="text-sm text-gray-dark mb-0">
@@ -68,7 +68,7 @@ export async function MeetupCallout({
         href={next?.url ?? siteConfig.meetup.url}
         target="_blank"
         rel="noopener noreferrer"
-        className="inline-block px-lg py-sm rounded-xs bg-blue text-white font-semibold hover:bg-blue-hover hover:text-white transition-colors"
+        className="inline-flex items-center min-h-12 px-6 py-3.5 rounded-none border border-blue bg-blue text-cream text-[0.75rem] font-medium uppercase tracking-[0.14em] hover:bg-blue-hover hover:text-cream transition-colors"
       >
         {next ? "RSVP on Meetup.com →" : "See upcoming meetups on Meetup.com →"}
       </a>

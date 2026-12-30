@@ -7,7 +7,7 @@ import { BRIAN_GOALS, BRIAN_LOANS, BRIAN_SQUEEZE_RESOURCE, BRIAN_TIMELINES } fro
 import { submitLead } from "@/lib/leads/submit";
 
 const inputClasses =
-  "w-full p-md border border-gray-light rounded-xs text-base font-sans bg-white text-navy focus:outline-none focus:border-blue focus:shadow-[0_0_0_3px_rgba(10,26,51,0.12)]";
+  "w-full p-md border border-gray-medium rounded-none text-base font-sans bg-white text-navy focus:outline-none focus:border-blue";
 
 export function BrianLoanFitForm() {
   const [status, setStatus] = useState<"idle" | "submitting" | "sent" | "error">("idle");
@@ -59,7 +59,7 @@ export function BrianLoanFitForm() {
   }
 
   return (
-    <form onSubmit={handleSubmit} className="bg-white text-navy rounded-xs p-lg shadow-brand-md flex flex-col gap-lg">
+    <form onSubmit={handleSubmit} className="bg-white text-navy rounded-none border border-gray-light border-t-2 border-t-blue p-lg flex flex-col gap-lg">
       <fieldset className="m-0 border-0 p-0">
         <legend className="font-semibold mb-sm">What do you want to do?</legend>
         <div className="flex flex-col gap-xs">

@@ -97,7 +97,7 @@ export function AcademyGuidePage({
       <Hero title={guide.h1} subheading={guide.subheading} align="left">
         {guide.cta.bookHref && (
           <ContactActions
-            tone="on-dark"
+            tone="on-light"
             size="large"
             showEmail={false}
             bookHref={guide.cta.bookHref}
@@ -113,7 +113,7 @@ export function AcademyGuidePage({
           {/* Byline: person → expertise → content */}
           <div className="flex items-center gap-md mb-2xl pb-lg border-b border-gray-light">
             <Link href="/about" className="shrink-0">
-              <Image src={siteConfig.headshotUrl} alt="Natalie Pilkinton" width={48} height={48} className="w-12 h-12 rounded-full object-cover" />
+              <Image src={siteConfig.headshotUrl} alt="Natalie Pilkinton" width={48} height={48} className="w-12 h-12 object-cover" />
             </Link>
             <p className="text-sm text-gray-dark m-0">
               By{" "}
@@ -125,10 +125,10 @@ export function AcademyGuidePage({
           </div>
 
           {/* Short answer first, for readers and answer engines */}
-          <div className="bg-cream border-l-4 border-blue rounded-xs p-lg mb-2xl">
-            <h2 className="text-lg uppercase tracking-[0.08em] text-blue mt-0 mb-sm">Short answer</h2>
+          <div className="bg-beige border-l-2 border-blue rounded-none p-lg mb-2xl">
+            <h2 className="font-sans text-[0.6875rem] font-medium uppercase tracking-[0.18em] text-slate mt-0 mb-sm">Short answer</h2>
             {guide.shortAnswer.map((paragraph, i) => (
-              <p key={i} className="text-lg leading-relaxed text-navy mb-sm last:mb-0">
+              <p key={i} className="font-serif text-[1.3rem] leading-[1.55] text-blue mb-sm last:mb-0">
                 <Rich text={paragraph} />
               </p>
             ))}
@@ -137,10 +137,10 @@ export function AcademyGuidePage({
           {beforeContent}
 
           {guide.sponsor && (
-            <aside id="jet-lending" className="mb-2xl rounded-xs border border-blue/30 bg-cream p-lg shadow-brand-sm">
+            <aside id="jet-lending" className="mb-2xl rounded-none border border-gray-light border-t-2 border-t-blue bg-white p-lg">
               <div className="flex flex-wrap items-center gap-sm mb-md">
-                <p className="m-0 text-xs font-semibold uppercase tracking-[0.14em] text-blue">Investor Friendly Vendor</p>
-                <span className="rounded-xs border border-blue bg-white px-sm py-1 text-xs font-semibold uppercase tracking-[0.08em] text-blue">
+                <p className="m-0 text-[0.6875rem] font-medium uppercase tracking-[0.18em] text-slate">Investor Friendly Vendor</p>
+                <span className="rounded-none border border-blue/40 bg-white px-sm py-1 text-[0.6875rem] font-medium uppercase tracking-[0.14em] text-blue">
                   Sponsored
                 </span>
               </div>
@@ -208,7 +208,7 @@ export function AcademyGuidePage({
                     <thead>
                       <tr>
                         {section.table.headers.map((header) => (
-                          <th key={header} className="text-left font-semibold text-navy border-b-2 border-blue py-sm pr-md">
+                          <th key={header} className="text-left text-[0.75rem] font-medium uppercase tracking-[0.12em] text-slate border-b border-blue/40 py-sm pr-md">
                             {header}
                           </th>
                         ))}
@@ -233,8 +233,8 @@ export function AcademyGuidePage({
           ))}
 
           {guide.natalieTake && (
-            <aside className="bg-blue text-cream rounded-xs p-xl mb-2xl">
-              <p className="text-cream text-xs font-semibold uppercase tracking-[0.18em] mb-sm">From Natalie</p>
+            <aside className="on-navy bg-blue text-cream rounded-none p-xl mb-2xl">
+              <p className="text-cream/80 text-[0.6875rem] font-medium uppercase tracking-[0.2em] mb-sm">From Natalie</p>
               <h2 className="text-white mt-0">{guide.natalieTake.heading}</h2>
               {guide.natalieTake.paragraphs.map((paragraph, i) => (
                 <p key={i} className="text-cream/90">
@@ -244,7 +244,7 @@ export function AcademyGuidePage({
               {guide.natalieTake.source && (
                 <p className="text-sm text-cream/70 mb-0">
                   Adapted from{" "}
-                  <Link href={guide.natalieTake.source.href} className="underline hover:text-white">
+                  <Link href={guide.natalieTake.source.href} className="text-cream underline underline-offset-4 hover:text-white">
                     {guide.natalieTake.source.label}
                   </Link>
                 </p>
@@ -260,8 +260,8 @@ export function AcademyGuidePage({
               </p>
               <ul className="grid grid-cols-2 max-md:grid-cols-1 gap-lg list-none p-0">
                 {guide.recommended.providers.map((provider) => (
-                  <li key={provider.company} className="border border-gray-light border-l-4 border-l-blue rounded-xs p-lg">
-                    <p className="text-xs uppercase tracking-[0.1em] text-blue font-semibold mb-xs">{provider.role}</p>
+                  <li key={provider.company} className="border-t border-blue/25 pt-5">
+                    <p className="text-[0.6875rem] uppercase tracking-[0.18em] text-slate font-medium mb-xs">{provider.role}</p>
                     <h3 className="text-xl mt-0 mb-xs">{provider.company}</h3>
                     <p className="text-sm font-semibold text-navy mb-sm">{provider.person}</p>
                     <p className="text-sm text-gray-dark">
@@ -307,8 +307,8 @@ export function AcademyGuidePage({
             <ul className="grid grid-cols-2 max-md:grid-cols-1 gap-md list-none p-0">
               {guide.related.map((item) => (
                 <li key={item.href}>
-                  <Link href={item.href} className="block h-full border border-gray-light rounded-xs p-md hover:border-blue transition-colors">
-                    <span className="block font-semibold text-navy mb-xs">{item.label} →</span>
+                  <Link href={item.href} className="block h-full border border-gray-light bg-white rounded-none p-md hover:border-blue transition-colors">
+                    <span className="block font-serif text-xl text-blue mb-xs">{item.label} →</span>
                     <span className="block text-sm text-gray-dark">{item.description}</span>
                   </Link>
                 </li>

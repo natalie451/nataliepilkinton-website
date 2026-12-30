@@ -9,7 +9,7 @@ export function Timeline({ steps }: { steps: TimelineStep[] }) {
       {steps.map((step, index) => (
         <div key={step.title} className="flex gap-lg mb-xl last:mb-0">
           <div className="relative shrink-0">
-            <div className="min-w-10 w-10 h-10 rounded-full bg-blue flex items-center justify-center text-white font-semibold">
+            <div className="min-w-10 w-10 h-10 rounded-none border border-blue bg-transparent font-serif flex items-center justify-center text-blue">
               {index + 1}
             </div>
             {index < steps.length - 1 && (
@@ -17,7 +17,7 @@ export function Timeline({ steps }: { steps: TimelineStep[] }) {
             )}
           </div>
           <div>
-            <h3 className="font-serif text-2xl font-semibold leading-[1.25] text-navy mb-md mt-0">{step.title}</h3>
+            <h3 className="font-serif text-2xl font-normal leading-[1.25] text-blue mb-md mt-0">{step.title}</h3>
             <p className="mb-0">{step.description}</p>
           </div>
         </div>

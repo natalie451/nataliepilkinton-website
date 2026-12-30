@@ -4,6 +4,8 @@ import Image from "next/image";
 import { notFound } from "next/navigation";
 import { Container } from "@/components/ui/Container";
 import { Section } from "@/components/ui/Section";
+import { Button } from "@/components/ui/Button";
+import { Eyebrow, TextActionLink } from "@/components/ui/Editorial";
 import { BreadcrumbBar } from "@/components/layout/BreadcrumbBar";
 import { EndCta } from "@/components/cta/EndCta";
 import { MarkdownBody } from "@/components/blog/MarkdownBody";
@@ -80,92 +82,106 @@ export default async function ArticlePage({ params }: { params: Params }) {
         ]}
       />
 
-      <div className="w-full py-xl flex items-center justify-center relative overflow-hidden bg-blue min-h-[24rem]">
+      {/* Editorial Article Header */}
+      <header className="bg-cream pt-16 pb-10 max-md:pt-12 max-md:pb-8 border-b border-gray-light">
         <Container>
-          <div className="relative z-10 text-center text-white">
-            <span className="inline-block mb-md px-md py-sm rounded-full text-sm font-semibold bg-cream text-blue">
-              {label}
-            </span>
-            <h1 className="text-balance text-cream text-[clamp(2rem,1rem+4vw,3.5rem)] font-bold leading-[1.1]">{post.title}</h1>
-            <p className="mt-md text-sm text-white/85">
-              By{" "}
-              <Link href="/about" className="font-semibold underline underline-offset-2">
-                Natalie Pilkinton
-              </Link>
-              , REALTOR® &amp; Real Estate Investor
-            </p>
+          <div className="max-w-[52rem]">
+            <Eyebrow className="mb-5">{label}</Eyebrow>
+            <h1 className="mb-6 font-serif font-normal text-blue text-[clamp(2.25rem,1.5rem+2.5vw,3.5rem)] leading-[1.1] tracking-[-0.02em]">
+              {post.title}
+            </h1>
+            <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-slate">
+              <span>
+                By{" "}
+                <Link href="/about" className="font-medium text-blue underline underline-offset-4 hover:text-blue-hover">
+                  Natalie Pilkinton
+                </Link>
+                , REALTOR® &amp; Real Estate Investor
+              </span>
+              {published && (
+                <time dateTime={post.date} className="before:content-['·'] before:mr-5 before:text-gray-medium">
+                  {published}
+                </time>
+              )}
+              <span className="before:content-['·'] before:mr-5 before:text-gray-medium">
+                {post.readTime} min read
+              </span>
+            </div>
           </div>
         </Container>
-      </div>
+      </header>
 
       {post.image && (
-        <div className="w-full py-lg">
+        <div className="bg-beige py-10 border-b border-gray-light">
           <Container>
-            <Image
-              src={post.image}
-              alt={post.title}
-              width={post.imageWidth ?? 1200}
-              height={post.imageHeight ?? 630}
-              sizes="(min-width: 768px) 48rem, 100vw"
-              className="max-w-[48rem] w-full h-auto rounded-lg mx-auto"
-            />
+            <div className="max-w-[56rem]">
+              <Image
+                src={post.image}
+                alt={post.title}
+                width={post.imageWidth ?? 1200}
+                height={post.imageHeight ?? 630}
+                priority
+                sizes="(min-width: 1024px) 56rem, 100vw"
+                className="w-full h-auto"
+              />
+            </div>
           </Container>
         </div>
       )}
 
-      <Section>
+      <Section tone="default">
         <Container>
-          <div className="grid grid-cols-1 lg:grid-cols-4 gap-3xl">
-            <div className="lg:col-span-3">
-              <div className="flex gap-lg text-sm text-gray-dark mb-2xl pb-lg border-b border-gray-light">
-                {published && <time dateTime={post.date}>{published}</time>}
-                <span>{post.readTime} min read</span>
-              </div>
-
-              <article className="mb-3xl">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-14 items-start">
+            <div className="lg:col-span-8 max-w-[46rem]">
+              <article className="mb-14">
                 {post.excerpt && (
-                  <p className="text-xl text-ink leading-relaxed font-semibold mb-2xl italic border-l-4 border-blue pl-lg">
+                  <p className="font-serif text-[1.35rem] italic leading-[1.55] text-blue border-l-2 border-blue pl-6 mb-10">
                     {post.excerpt}
                   </p>
                 )}
                 <MarkdownBody markdown={bodyToMarkdown(post.body)} />
               </article>
 
-              <div className="pt-2xl border-t border-gray-light">
-                <Link href={`/blog/${post.category}`} className="inline-flex items-center gap-sm font-semibold text-blue hover:underline">
+              <div className="pt-8 border-t border-gray-light">
+                <TextActionLink href={`/blog/${post.category}`} arrow="none">
                   ← Back to {label}
-                </Link>
+                </TextActionLink>
               </div>
             </div>
 
-            <aside className="lg:col-span-1">
-              <div className="rounded-lg p-lg mb-2xl text-cream sticky top-lg bg-blue">
-                <div className="flex flex-col items-center text-center">
-                  <Link href="/about" className="mb-md">
-                    <Image
-                      src={siteConfig.headshotUrl}
-                      alt="Natalie Pilkinton"
-                      width={96}
-                      height={96}
-                      className="w-24 h-24 rounded-full object-cover"
-                    />
-                  </Link>
-                  <h3 className="text-lg font-bold mb-xs text-cream">
-                    <Link href="/about" className="hover:underline">
-                      Natalie Pilkinton
-                    </Link>
-                  </h3>
-                  <p className="text-sm text-cream mb-md font-semibold">REALTOR® · Investor · Educator</p>
-                  <p className="text-xs text-cream mb-lg leading-relaxed">
-                    20+ years helping buyers, sellers and investors from Spring across Greater Houston, especially north of I-10 up to Huntsville, with {siteConfig.brand}.
-                  </p>
-                  <Link
-                    href="/booking"
-                    className="w-full px-lg py-sm rounded font-semibold text-center bg-cream text-blue"
-                  >
-                    Book a Call
-                  </Link>
+            <aside className="lg:col-span-4">
+              <div className="bg-beige border border-gray-light p-8 lg:sticky lg:top-24">
+                <Eyebrow className="mb-5">About the Author</Eyebrow>
+                <div className="w-28 bg-white mb-5">
+                  <Image
+                    src={siteConfig.headshotUrl}
+                    alt="Natalie Pilkinton"
+                    width={224}
+                    height={224}
+                    className="w-28 h-28 object-cover"
+                  />
                 </div>
+                <h3 className="mt-0 mb-1 text-2xl text-blue">
+                  <Link href="/about" className="hover:underline underline-offset-4">
+                    Natalie Pilkinton
+                  </Link>
+                </h3>
+                <p className="text-xs font-medium uppercase tracking-[0.14em] text-slate mb-4">
+                  REALTOR® · Investor · Educator
+                </p>
+                <p className="text-sm text-gray-dark leading-relaxed mb-6">
+                  20+ years helping buyers, sellers and investors from Spring across Greater Houston, especially north
+                  of I-10 up to Huntsville, with {siteConfig.brand}.
+                </p>
+                <Button href="/booking" variant="primary" size="small" className="w-full mb-4">
+                  Book a Call
+                </Button>
+                <p className="m-0 text-sm text-gray-dark">
+                  Natalie:{" "}
+                  <a href={siteConfig.phoneHref} className="font-medium text-blue underline underline-offset-4">
+                    {siteConfig.phone}
+                  </a>
+                </p>
               </div>
             </aside>
           </div>

@@ -6,6 +6,7 @@ import { BreadcrumbBar } from "@/components/layout/BreadcrumbBar";
 import { Section } from "@/components/ui/Section";
 import { Container } from "@/components/ui/Container";
 import { Button } from "@/components/ui/Button";
+import { Eyebrow } from "@/components/ui/Editorial";
 import { CommunityPhotoCard } from "@/components/new-homes/CommunityPhotoCard";
 import { PhotoCredit } from "@/components/new-homes/PhotoCredit";
 import { TourWithNatalieBar } from "@/components/new-homes/TourWithNatalieBar";
@@ -97,9 +98,9 @@ export default async function NewHomeCityPage({ params }: { params: Promise<Para
           />
           <div className="absolute inset-0 bg-gradient-to-t from-[#0a1a33] via-[#0a1a33]/75 to-[#0a1a33]/20" />
           <Container className="relative z-10 py-3xl max-md:pb-36">
-            <p className="mb-sm text-xs font-semibold uppercase tracking-[0.16em] text-cream">{city.name}, TX</p>
-            <h1 className="mb-sm max-w-[16ch] text-cream">New homes in {city.name}</h1>
-            <p className="mb-md max-w-[40rem] text-lg text-cream">{city.headline}</p>
+            <Eyebrow tone="on-dark" className="mb-5">{city.name}, TX</Eyebrow>
+            <h1 className="mb-4 max-w-[16ch] font-serif font-normal text-cream text-[clamp(2.5rem,1.6rem+2.8vw,4.25rem)] leading-[1.06]">New homes in {city.name}</h1>
+            <p className="mb-6 max-w-[40rem] text-base leading-relaxed text-cream/90">{city.headline}</p>
             <PhotoCredit
               name={coverPhoto.creditName ?? coverGallery.creditName}
               url={coverPhoto.creditName ? undefined : coverGallery.creditUrl}
@@ -108,11 +109,11 @@ export default async function NewHomeCityPage({ params }: { params: Promise<Para
           </Container>
         </section>
       ) : (
-        <section className="bg-blue py-3xl text-cream">
+        <section className="border-b border-gray-light bg-cream pt-16 pb-12 max-md:pt-12 max-md:pb-9">
           <Container>
-            <p className="mb-sm text-xs font-semibold uppercase tracking-[0.16em] text-cream">{city.name}, TX</p>
-            <h1 className="mb-sm text-cream">New homes in {city.name}</h1>
-            <p className="mb-0 max-w-[40rem] text-lg text-cream">{city.headline}</p>
+            <Eyebrow className="mb-5">{city.name}, TX</Eyebrow>
+            <h1 className="mb-4 font-serif font-normal text-blue text-[clamp(2.25rem,1.5rem+2.5vw,3.5rem)] leading-[1.1] tracking-[-0.02em]">New homes in {city.name}</h1>
+            <p className="mb-0 max-w-[40rem] text-lg text-gray-dark">{city.headline}</p>
           </Container>
         </section>
       )}
@@ -186,7 +187,7 @@ export default async function NewHomeCityPage({ params }: { params: Promise<Para
                 <li key={item.slug}>
                   <Link
                     href={`/new-homes/${item.slug}`}
-                    className="inline-block px-md py-xs rounded-full border border-gray-light text-navy font-semibold"
+                    className="inline-block border-b border-slate/45 pb-1 text-[0.75rem] font-medium uppercase tracking-[0.14em] text-blue hover:border-blue"
                   >
                     {item.name}
                   </Link>

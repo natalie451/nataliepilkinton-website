@@ -9,6 +9,7 @@ import { TourCommunityForm } from "@/components/new-homes/TourCommunityForm";
 import { TourWithNatalieBar } from "@/components/new-homes/TourWithNatalieBar";
 import { WaysToMakeItWork } from "@/components/new-homes/WaysToMakeItWork";
 import { Button } from "@/components/ui/Button";
+import { Eyebrow } from "@/components/ui/Editorial";
 import { Container } from "@/components/ui/Container";
 import { Section } from "@/components/ui/Section";
 import {
@@ -86,9 +87,9 @@ export default async function BuilderPage({ params }: { params: Promise<Params> 
         />
         <div className="absolute inset-0 bg-gradient-to-t from-[#0a1a33] via-[#0a1a33]/80 to-[#0a1a33]/30" />
         <Container className="relative z-10 py-3xl">
-          <p className="mb-sm text-xs font-semibold uppercase tracking-[0.16em] text-cream">{builder.eyebrow}</p>
-          <h1 className="mb-sm max-w-[18ch] text-cream">{builder.name} around Houston</h1>
-          <p className="mb-lg max-w-[40rem] text-lg text-cream">
+          <Eyebrow tone="on-dark" className="mb-5">{builder.eyebrow}</Eyebrow>
+          <h1 className="mb-4 max-w-[18ch] font-serif font-normal text-cream text-[clamp(2.5rem,1.6rem+2.8vw,4.25rem)] leading-[1.06]">{builder.name} around Houston</h1>
+          <p className="mb-8 max-w-[40rem] text-base leading-relaxed text-cream/90">
             Communities on this site, the offer {builder.name} published for Houston, and how to tour with Natalie.
           </p>
           <div className="mb-md flex flex-wrap gap-sm">

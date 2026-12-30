@@ -14,10 +14,10 @@ export function Card({ children, featured, className }: CardProps) {
   return (
     <div
       className={cn(
-        "h-full flex flex-col bg-white border border-gray-light rounded-xs p-lg shadow-brand-sm",
-        "transition-all duration-200 ease-out",
-        "hover:shadow-brand-lg hover:border-blue hover:-translate-y-0.5",
-        featured && "border-l-4 border-l-blue pl-[calc(var(--spacing-lg)-4px)]",
+        "h-full flex flex-col bg-white border border-gray-light rounded-none p-lg",
+        "transition-colors duration-200 ease-out",
+        "hover:border-blue",
+        featured && "border-t-2 border-t-blue",
         className,
       )}
     >
@@ -28,7 +28,7 @@ export function Card({ children, featured, className }: CardProps) {
 
 export function CardCategory({ children, className }: { children: ReactNode; className?: string }) {
   return (
-    <div className={cn("text-xs uppercase tracking-[0.1em] text-blue font-semibold mb-xs", className)}>
+    <div className={cn("text-[0.6875rem] uppercase tracking-[0.18em] text-slate font-medium mb-sm", className)}>
       {children}
     </div>
   );
@@ -36,7 +36,7 @@ export function CardCategory({ children, className }: { children: ReactNode; cla
 
 export function CardTitle({ children, className }: { children: ReactNode; className?: string }) {
   return (
-    <h3 className={cn("font-serif text-xl leading-snug text-navy mb-sm mt-0", className)}>{children}</h3>
+    <h3 className={cn("font-serif text-2xl font-normal leading-snug text-blue mb-sm mt-0", className)}>{children}</h3>
   );
 }
 

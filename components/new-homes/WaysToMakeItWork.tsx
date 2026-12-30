@@ -1,6 +1,7 @@
 import { Section } from "@/components/ui/Section";
 import { Container } from "@/components/ui/Container";
 import { Button } from "@/components/ui/Button";
+import { Eyebrow } from "@/components/ui/Editorial";
 import { FAQ, type FAQEntry } from "@/components/sections/FAQ";
 import { FeaturedLenderCallout } from "@/components/investors/FeaturedLenderCallout";
 import { siteConfig } from "@/lib/data/navigation";
@@ -91,21 +92,29 @@ export function WaysToMakeItWork({
   showFaq?: boolean;
 }) {
   return (
-    <Section>
+    <Section tone="default">
       <Container>
-        <h2>Ways to make it work</h2>
-        <p className="max-w-[46rem] text-gray-dark">
+        <Eyebrow>Financing Options</Eyebrow>
+        <h2 className="mb-3 text-blue">
+          Ways to make it <em className="italic">work</em>
+        </h2>
+        <p className="max-w-[46rem] text-gray-dark mb-12">
           These are general ways buyers pay for a new home. This is education, not a loan offer, a rate, or a promise
           that you will qualify.
         </p>
-        <div className={variant === "full" ? "grid grid-cols-2 max-md:grid-cols-1 gap-lg" : "grid grid-cols-2 max-lg:grid-cols-1 gap-md"}>
+        <div className={variant === "full" ? "grid grid-cols-2 max-md:grid-cols-1 gap-x-12 gap-y-10" : "grid grid-cols-2 max-lg:grid-cols-1 gap-x-10 gap-y-8"}>
           {cards.map((card) => (
-            <article key={card.title} className="rounded-xs border border-gray-light bg-cream p-lg">
-              <h3 className="mt-0 text-navy">{card.title}</h3>
-              <p className="mb-sm text-gray-dark">{variant === "full" ? card.body : card.short}</p>
+            <article key={card.title} className="border-t border-blue/25 pt-5">
+              <h3 className="mt-0 mb-3 text-2xl text-blue">{card.title}</h3>
+              <p className="mb-3 text-gray-dark leading-relaxed">{variant === "full" ? card.body : card.short}</p>
               {card.sourceUrl && card.sourceLabel ? (
-                <p className="mb-0 text-sm">
-                  <a href={card.sourceUrl} target="_blank" rel="noopener noreferrer" className="font-semibold text-blue">
+                <p className="mb-0 text-xs font-medium uppercase tracking-[0.12em]">
+                  <a
+                    href={card.sourceUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-blue underline underline-offset-4 hover:text-blue-hover"
+                  >
                     {card.sourceLabel}
                   </a>
                 </p>
@@ -113,23 +122,23 @@ export function WaysToMakeItWork({
             </article>
           ))}
         </div>
-        <p className="mt-lg max-w-[46rem] text-navy">
+        <p className="mt-10 max-w-[46rem] text-blue font-medium">
           Natalie is a REALTOR, not a lender. She works with whatever lender the buyer chooses.
         </p>
         <FeaturedLenderCallout />
-        <div className="mt-lg flex flex-wrap gap-sm">
-          <Button href={ctaHref} external={ctaExternal}>
+        <div className="mt-8 flex flex-wrap gap-4">
+          <Button href={ctaHref} external={ctaExternal} variant="primary" size="base">
             Ask Natalie which options fit you
           </Button>
           {ctaHref.startsWith("#") ? (
-            <Button href={siteConfig.bookingUrl} external variant="secondary">
-              Book on Calendly
+            <Button href={siteConfig.bookingUrl} external variant="secondary" size="base">
+              Book a Call
             </Button>
           ) : null}
         </div>
         {showFaq ? (
-          <div className="mt-xl max-w-[48rem]">
-            <h3>Questions about paying for a new home</h3>
+          <div className="mt-14 max-w-[48rem]">
+            <h3 className="mb-6 text-blue">Questions about paying for a new home</h3>
             <FAQ items={financingFaqs} />
           </div>
         ) : null}

@@ -5,6 +5,7 @@ import { BreadcrumbBar } from "@/components/layout/BreadcrumbBar";
 import { Section } from "@/components/ui/Section";
 import { Container } from "@/components/ui/Container";
 import { Button } from "@/components/ui/Button";
+import { Eyebrow } from "@/components/ui/Editorial";
 import { CommunityPhotoCard } from "@/components/new-homes/CommunityPhotoCard";
 import { PhotoCredit } from "@/components/new-homes/PhotoCredit";
 import { TourWithNatalieBar } from "@/components/new-homes/TourWithNatalieBar";
@@ -54,9 +55,9 @@ export default function NewHomesPage() {
         </div>
         <div className="absolute inset-0 bg-gradient-to-r from-[#0a1a33] via-[#0a1a33]/88 to-[#0a1a33]/35" />
         <Container className="relative z-10 flex min-h-[82vh] flex-col justify-end py-3xl">
-          <p className="mb-sm text-xs font-semibold uppercase tracking-[0.16em] text-cream">New construction</p>
-          <h1 className="mb-md max-w-[16ch] text-cream">New homes across Greater Houston</h1>
-          <p className="mb-lg max-w-[38rem] text-lg text-cream">
+          <Eyebrow tone="on-dark" className="mb-5">New construction</Eyebrow>
+          <h1 className="mb-5 max-w-[16ch] font-serif font-normal text-cream text-[clamp(2.5rem,1.6rem+2.8vw,4.25rem)] leading-[1.06]">New homes across Greater Houston</h1>
+          <p className="mb-8 max-w-[38rem] text-base leading-relaxed text-cream/90">
             North, northwest, Katy and Fulshear, Fort Bend, Manvel, and the east side. Photographs and builder facts come from each community website. Tour with Natalie before a model home registers an agent.
           </p>
           <div className="mb-md flex flex-wrap gap-sm">
@@ -68,7 +69,7 @@ export default function NewHomesPage() {
             {mosaic.map((item, index) => (
               <span key={item.community.slug}>
                 {index > 0 ? ", " : ""}
-                <a href={item.gallery.creditUrl} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">
+                <a href={item.gallery.creditUrl} target="_blank" rel="noopener noreferrer" className="text-cream underline underline-offset-4 hover:text-white">
                   {item.gallery.creditName}
                 </a>
               </span>
@@ -106,14 +107,14 @@ export default function NewHomesPage() {
               if (cities.length === 0) return null;
               return (
                 <div key={region.name} className="flex flex-col gap-3xl">
-                  <p className="mb-0 text-sm font-semibold uppercase tracking-[0.16em] text-navy">{region.name}</p>
+                  <p className="mb-0 border-b border-gray-light pb-3 text-[0.6875rem] font-medium uppercase tracking-[0.2em] text-slate">{region.name}</p>
                   {cities.map((city) => {
                     const { primary } = communitiesForCity(city.slug);
                     return (
                       <div key={city.slug}>
                         <div className="mb-lg flex flex-wrap items-end justify-between gap-sm">
                           <div>
-                            <p className="mb-xs text-xs font-semibold uppercase tracking-[0.14em] text-blue">{city.headline}</p>
+                            <p className="mb-xs text-[0.6875rem] font-medium uppercase tracking-[0.18em] text-slate">{city.headline}</p>
                             <h3 className="mb-0 mt-0 text-3xl">
                               <Link href={`/new-homes/${city.slug}`} className="text-navy hover:text-blue">
                                 {city.name}

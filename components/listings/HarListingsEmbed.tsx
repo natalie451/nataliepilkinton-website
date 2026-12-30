@@ -14,7 +14,7 @@ import { siteConfig } from "@/lib/data/navigation";
 export function HarListingsEmbed() {
   return (
     <div>
-      <div className="border border-gray-light rounded-xs overflow-hidden shadow-brand-md bg-white">
+      <div className="border border-gray-light rounded-xs overflow-hidden bg-white">
         <iframe
           src={siteConfig.harProfileUrl}
           title="Natalie Pilkinton, official HAR listings"

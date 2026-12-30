@@ -7,7 +7,7 @@ import { submitLead } from "@/lib/leads/submit";
 import { computeDscr, formatMoney, formatRatio, loanFromPrice, parseNumber } from "@/lib/investors/dscrMath";
 
 const inputClasses =
-  "w-full p-md border border-gray-light rounded-xs text-base font-sans bg-white text-navy focus:outline-none focus:border-blue focus:shadow-[0_0_0_3px_rgba(10,26,51,0.12)]";
+  "w-full p-md border border-gray-medium rounded-none text-base font-sans bg-white text-navy focus:outline-none focus:border-blue";
 
 const terms = [15, 20, 25, 30];
 
@@ -116,14 +116,14 @@ export function DscrCalculator({ showEmail = false }: { showEmail?: boolean }) {
   }
 
   return (
-    <div className="bg-white border border-gray-light rounded-xs p-lg">
+    <div className="bg-white border border-gray-medium rounded-none p-lg">
       <p className="text-sm font-semibold text-navy mt-0">
         Educational estimate only. Natalie Pilkinton is a REALTOR, not a lender. Enter your own rate estimate.
       </p>
       <div className="flex flex-wrap gap-sm mb-lg" role="group" aria-label="How to enter the loan">
         <button
           type="button"
-          className={`min-h-11 px-md rounded-xs border ${mode === "price" ? "bg-blue text-cream border-blue" : "bg-white text-navy border-gray-light"}`}
+          className={`min-h-11 px-md rounded-none border text-[0.75rem] font-medium uppercase tracking-[0.14em] ${mode === "price" ? "bg-blue text-cream border-blue" : "bg-white text-navy border-gray-light"}`}
           onClick={() => setMode("price")}
           aria-pressed={mode === "price"}
         >
@@ -131,7 +131,7 @@ export function DscrCalculator({ showEmail = false }: { showEmail?: boolean }) {
         </button>
         <button
           type="button"
-          className={`min-h-11 px-md rounded-xs border ${mode === "loan" ? "bg-blue text-cream border-blue" : "bg-white text-navy border-gray-light"}`}
+          className={`min-h-11 px-md rounded-none border text-[0.75rem] font-medium uppercase tracking-[0.14em] ${mode === "loan" ? "bg-blue text-cream border-blue" : "bg-white text-navy border-gray-light"}`}
           onClick={() => setMode("loan")}
           aria-pressed={mode === "loan"}
         >

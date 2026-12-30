@@ -14,11 +14,17 @@ function Inline({ text }: { text: string }) {
     parts.push(
       safe ? (
         href.startsWith("/") ? (
-          <Link key={index} href={href} className="text-blue underline underline-offset-2">
+          <Link key={index} href={href} className="text-blue underline underline-offset-4 hover:text-blue-hover">
             {label}
           </Link>
         ) : (
-          <a key={index} href={href} target="_blank" rel="noopener noreferrer" className="text-blue underline underline-offset-2">
+          <a
+            key={index}
+            href={href}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-blue underline underline-offset-4 hover:text-blue-hover"
+          >
             {label}
           </a>
         )
@@ -35,23 +41,21 @@ function Inline({ text }: { text: string }) {
 /**
  * Renders the small markdown subset produced by bodyToMarkdown():
  * ## headings, - list items, ![alt](src) images and paragraphs.
- * Kept deliberately tiny so article bodies render as real HTML structure
- * (H2s, lists) without pulling in a markdown dependency.
  */
 export function MarkdownBody({ markdown }: { markdown: string }) {
   const blocks = markdown.split(/\n\s*\n/).map((block) => block.trim()).filter(Boolean);
 
   return (
-    <div className="article-body text-gray-700 leading-relaxed">
+    <div className="article-body text-[1.0625rem] leading-[1.8] text-gray-dark">
       {blocks.map((block, index) => {
         const heading = block.match(/^(#{2,3})\s+(.*)$/);
         if (heading) {
           return heading[1] === "##" ? (
-            <h2 key={index} className="mt-2xl mb-md text-2xl font-bold text-navy">
+            <h2 key={index} className="mt-12 mb-4 font-serif text-[1.875rem] font-normal leading-snug text-blue">
               {heading[2]}
             </h2>
           ) : (
-            <h3 key={index} className="mt-xl mb-sm text-xl font-bold text-navy">
+            <h3 key={index} className="mt-9 mb-3 font-serif text-[1.4rem] font-normal leading-snug text-blue">
               {heading[2]}
             </h3>
           );
@@ -61,14 +65,14 @@ export function MarkdownBody({ markdown }: { markdown: string }) {
         if (image) {
           return (
             // eslint-disable-next-line @next/next/no-img-element
-            <img key={index} src={image[2]} alt={image[1]} className="my-xl w-full h-auto rounded-lg" loading="lazy" />
+            <img key={index} src={image[2]} alt={image[1]} className="my-10 w-full h-auto" loading="lazy" />
           );
         }
 
         const lines = block.split("\n");
         if (lines.every((line) => line.startsWith("- "))) {
           return (
-            <ul key={index} className="my-md list-disc pl-xl space-y-xs">
+            <ul key={index} className="my-5 list-disc pl-6 space-y-2">
               {lines.map((line, i) => (
                 <li key={i}>
                   <Inline text={line.slice(2)} />
@@ -79,7 +83,7 @@ export function MarkdownBody({ markdown }: { markdown: string }) {
         }
 
         return (
-          <p key={index} className="my-md">
+          <p key={index} className="my-5 text-gray-dark leading-[1.8]">
             {lines.map((line, i) => (
               <Fragment key={i}>
                 {i > 0 && <br />}

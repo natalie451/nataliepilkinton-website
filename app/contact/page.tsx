@@ -34,14 +34,14 @@ export default function ContactPage() {
         subheading={
           <>
             Call or text {siteConfig.phone}, email{" "}
-            <a href={siteConfig.emailHref} className="font-semibold text-cream underline underline-offset-2 break-all hover:text-white">
+            <a href={siteConfig.emailHref} className="font-semibold text-blue underline underline-offset-4 break-all hover:text-blue-hover">
               {siteConfig.email}
             </a>
             , or book a time. Based in Spring, serving {serviceRegion}, including {formatCityList(serviceAreas)}.
           </>
         }
       >
-        <ContactActions tone="on-dark" showReview bookHref={siteConfig.bookingUrl} />
+        <ContactActions tone="on-light" showReview bookHref={siteConfig.bookingUrl} />
       </Hero>
 
       <Section>
@@ -51,7 +51,7 @@ export default function ContactPage() {
               <h2>Contact Information</h2>
 
               <div className="mb-2xl">
-                <h3 className="mb-md font-serif text-lg font-semibold leading-snug text-ink">Office Location</h3>
+                <h3 className="mb-md font-serif text-2xl font-normal leading-snug text-blue">Office Location</h3>
                 <p className="mb-0">
                   {siteConfig.address.line1}
                   <br />
@@ -62,19 +62,19 @@ export default function ContactPage() {
               </div>
 
               <div className="mb-2xl">
-                <h3 className="mb-md font-serif text-lg font-semibold leading-snug text-ink">Phone and text</h3>
+                <h3 className="mb-md font-serif text-2xl font-normal leading-snug text-blue">Phone and text</h3>
                 <CallOrTextChoice variant="primary" size="small" />
               </div>
 
               <div className="mb-2xl">
-                <h3 className="mb-md font-serif text-lg font-semibold leading-snug text-ink">Email</h3>
+                <h3 className="mb-md font-serif text-2xl font-normal leading-snug text-blue">Email</h3>
                 <div className="mb-0">
                   <EmailAddress />
                 </div>
               </div>
 
               <div className="mb-2xl">
-                <h3 className="mb-md font-serif text-lg font-semibold leading-snug text-ink">Book a time</h3>
+                <h3 className="mb-md font-serif text-2xl font-normal leading-snug text-blue">Book a time</h3>
                 <p className="mb-sm">Pick a time on Natalie&rsquo;s calendar.</p>
                 <Button href={siteConfig.bookingUrl} external>
                   Book a time
@@ -82,7 +82,7 @@ export default function ContactPage() {
               </div>
 
               <div>
-                <h3 className="mb-md font-serif text-lg font-semibold leading-snug text-ink">Follow Us</h3>
+                <h3 className="mb-md font-serif text-2xl font-normal leading-snug text-blue">Follow Us</h3>
                 <div className="flex gap-md flex-wrap">
                   {socialLinks.map((link) => (
                     <Button key={link.label} href={link.href} external variant="secondary" size="small">

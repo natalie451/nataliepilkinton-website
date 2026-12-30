@@ -79,7 +79,7 @@ export function CallOrTextChoice({ variant, size = "base", className, buttonClas
     variant === "bar"
       ? "flex h-full w-full items-center justify-center min-h-14 px-sm py-3 text-sm font-semibold text-cream hover:bg-white/10"
       : variant === "panel"
-        ? "inline-flex items-center rounded-full border border-blue bg-cream px-sm py-1 text-sm font-semibold text-ink shadow-brand-sm hover:bg-white"
+        ? "inline-flex items-center border border-blue bg-cream px-sm py-1 text-xs font-semibold uppercase tracking-[0.08em] text-ink hover:bg-white"
         : cn(buttonBaseClasses, buttonVariantClasses[variant], buttonSizeClasses[size]);
 
   return (

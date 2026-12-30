@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { BreadcrumbBar } from "@/components/layout/BreadcrumbBar";
 import { Button } from "@/components/ui/Button";
+import { Eyebrow } from "@/components/ui/Editorial";
 import { Container } from "@/components/ui/Container";
 import { Section } from "@/components/ui/Section";
 import { PodcastYoutubeActions } from "@/components/podcast/PodcastYoutubeActions";
@@ -57,16 +58,16 @@ export default function PodcastPage() {
       <script {...jsonLdScriptProps(podcastSchema)} />
       <BreadcrumbBar items={[{ name: "Podcast", path: "/podcast" }]} />
 
-      <section className="bg-blue text-cream" aria-labelledby="podcast-title">
+      <section className="border-b border-gray-light bg-cream text-blue" aria-labelledby="podcast-title">
         <Container className="pb-md pt-sm md:py-2xl">
-          <h1 id="podcast-title" className="mb-1 max-w-[12em] text-[1.65rem] leading-tight text-cream sm:mb-xs sm:max-w-none sm:text-5xl">
+          <h1 id="podcast-title" className="mb-1 max-w-[12em] font-serif font-normal text-[1.65rem] leading-tight text-blue sm:mb-xs sm:max-w-none sm:text-5xl">
             Sugar, Spice & Spirits
           </h1>
-          <p className="mb-2 font-serif text-base leading-snug text-cream sm:mb-sm sm:text-lg md:text-2xl">Where Happy Hour Meets Hustle</p>
-          <p className="mb-1 max-w-[40rem] text-sm leading-snug text-cream sm:mb-xs sm:text-base md:text-lg">
+          <p className="mb-2 font-serif italic text-base leading-snug text-blue sm:mb-sm sm:text-lg md:text-2xl">Where Happy Hour Meets Hustle</p>
+          <p className="mb-1 max-w-[40rem] text-sm leading-snug text-gray-dark sm:mb-xs sm:text-base md:text-lg">
             Real conversations about entrepreneurship, business, real estate and navigating life as Gen X.
           </p>
-          <p className="mb-sm max-w-[40rem] text-sm leading-snug text-cream sm:text-base">
+          <p className="mb-sm max-w-[40rem] text-sm leading-snug text-gray-dark sm:text-base">
             Hosted by Natalie Pilkinton, Mindy Price and Kelly Williams.
           </p>
           <ul className="m-0 grid list-none grid-cols-2 gap-2 p-0 md:grid-cols-4 md:gap-sm">
@@ -82,9 +83,9 @@ export default function PodcastPage() {
                 <Button
                   href={link.href}
                   external
-                  variant="on-blue"
+                  variant="secondary"
                   size="small"
-                  className="h-full w-full whitespace-nowrap px-2 text-center text-[13px] leading-none focus-visible:outline-cream sm:px-sm sm:text-sm"
+                  className="h-full w-full whitespace-nowrap px-2 text-center text-[13px] leading-none sm:px-sm sm:text-sm"
                 >
                   {link.label}
                 </Button>
@@ -98,7 +99,7 @@ export default function PodcastPage() {
         <Container className="py-lg md:py-2xl">
           {latest ? (
             <>
-              <p className="mb-xs text-xs font-semibold uppercase tracking-[0.16em] text-blue">Latest Episode</p>
+              <Eyebrow className="mb-4">Latest Episode</Eyebrow>
               <h2 id="latest-episode" className="mb-xs max-w-[28ch] text-2xl text-blue md:text-3xl">
                 {latest.title}
               </h2>
@@ -127,9 +128,9 @@ export default function PodcastPage() {
         </Container>
       </section>
 
-      <section className="border-b border-blue bg-blue text-cream">
+      <section className="border-y border-gray-light bg-beige text-blue">
         <Container className="py-md md:py-lg">
-          <p className="mb-0 text-base font-semibold leading-snug text-cream md:text-lg">
+          <p className="mb-0 font-serif text-lg italic leading-snug text-blue md:text-xl">
             New Episodes Every Wednesday. Subscribe so you never miss an episode.
           </p>
         </Container>
@@ -167,10 +168,10 @@ export default function PodcastPage() {
                       </span>
                     )}
                     <span className="flex min-w-0 flex-col">
-                      <span className="text-xs font-semibold uppercase tracking-[0.08em] text-blue">
+                      <span className="text-[0.6875rem] font-medium uppercase tracking-[0.18em] text-slate">
                         {[label, episode.publishedLabel].filter(Boolean).join(" · ")}
                       </span>
-                      <span className="mt-xs text-lg font-semibold group-hover:text-blue">{episode.title}</span>
+                      <span className="mt-xs font-serif text-xl font-normal text-blue group-hover:underline underline-offset-4">{episode.title}</span>
                       <span className="mt-xs text-sm leading-relaxed text-gray-dark">{episode.summary}</span>
                     </span>
                   </Link>

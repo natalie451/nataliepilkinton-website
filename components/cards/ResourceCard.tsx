@@ -10,7 +10,7 @@ export type ResourceCardProps = {
 };
 
 const ctaClassName =
-  "inline-block px-md py-sm text-sm font-semibold border border-blue text-navy rounded-xs hover:bg-blue hover:text-white transition-colors";
+  "inline-block px-5 py-2.5 min-h-11 text-[0.75rem] font-medium uppercase tracking-[0.14em] border border-blue text-blue rounded-none hover:bg-blue hover:text-cream transition-colors";
 
 export function ResourceCard({ category, title, description, featured = true, cta }: ResourceCardProps) {
   return (

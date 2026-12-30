@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { BreadcrumbBar } from "@/components/layout/BreadcrumbBar";
 import { Container } from "@/components/ui/Container";
+import { Eyebrow } from "@/components/ui/Editorial";
 import { VendorSponsorForm } from "@/components/investors/VendorSponsorForm";
 import { siteConfig } from "@/lib/data/navigation";
 import { buildMetadata } from "@/lib/seo/metadata";
@@ -65,22 +66,22 @@ export default function AdvertiseToInvestorsPage() {
           { name: "Advertise to investors", path: "/vendor-sponsorship/advertise-to-investors" },
         ]}
       />
-      <section className="bg-blue text-cream">
+      <section className="border-b border-gray-light bg-cream">
         <Container className="grid items-start gap-xl py-xl lg:grid-cols-2">
           <div>
-            <p className="text-xs font-semibold uppercase tracking-[0.14em] text-cream/80 mt-0">Vendor sponsorship</p>
-            <h1 className="text-cream text-4xl sm:text-5xl">Advertise to North Houston and Texas investors</h1>
-            <p className="text-cream/90 text-lg">
+            <Eyebrow className="mb-5">Vendor sponsorship</Eyebrow>
+            <h1 className="font-serif font-normal text-blue text-4xl sm:text-5xl leading-[1.1] tracking-[-0.02em]">Advertise to North Houston and Texas investors</h1>
+            <p className="text-gray-dark text-lg">
               Tell Natalie if you want to reach investors who are already reading her DSCR and investing pages, coming to the meetup, or using the vendor directory.
             </p>
-            <p className="text-cream/90">
+            <p className="text-gray-dark">
               This is for DSCR lenders, private and hard money lenders, insurance brokers, title companies, contractors, and other investor-friendly vendors.
             </p>
-            <p className="text-sm text-cream/80">
+            <p className="text-sm text-gray-dark">
               Natalie is a REALTOR, not a lender. Advertising is not an endorsement of a rate, a loan program, or a result. Investors are told they may work with any lender they choose. Paid placements are labeled Sponsored.
             </p>
-            <p className="text-cream mb-0">
-              <a className="text-cream underline underline-offset-2" href={siteConfig.phoneHref}>
+            <p className="text-blue mb-0">
+              <a className="text-blue underline underline-offset-4" href={siteConfig.phoneHref}>
                 Natalie · {siteConfig.phone}
               </a>
             </p>

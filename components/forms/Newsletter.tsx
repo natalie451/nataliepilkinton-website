@@ -60,8 +60,8 @@ export function Newsletter({ className, onDark = true }: NewsletterProps) {
           autoComplete="email"
           className={
             onDark
-              ? "flex-1 min-w-0 w-full max-sm:w-full px-md py-sm rounded-xs bg-white/10 border border-white/25 text-white placeholder:text-cream/60 text-sm focus:outline-none focus:border-blue"
-              : "flex-1 min-w-0 w-full max-sm:w-full px-md py-sm rounded-xs border border-gray-light text-sm focus:outline-none focus:border-blue"
+              ? "flex-1 min-w-0 w-full max-sm:w-full px-md py-sm rounded-none bg-white/10 border border-white/25 text-white placeholder:text-cream/60 text-sm focus:outline-none focus:border-blue"
+              : "flex-1 min-w-0 w-full max-sm:w-full px-md py-sm rounded-none border border-gray-light text-sm focus:outline-none focus:border-blue"
           }
         />
         <Button type="submit" size="small" variant={onDark ? "outline-light" : "primary"} className="max-sm:w-full" disabled={status === "submitting"}>

@@ -98,12 +98,12 @@ export default async function PodcastEpisodePage({ params }: { params: Promise<P
 
       <section className="bg-cream text-navy border-b border-gray-light">
         <Container className="py-2xl">
-          <p className="text-xs font-semibold uppercase tracking-[0.16em] text-navy mb-sm">
+          <p className="text-[0.6875rem] font-medium uppercase tracking-[0.2em] text-slate mb-sm">
             Sugar Spice and Spirits
             {label ? ` · ${label}` : ""}
             {episode.publishedLabel ? ` · ${episode.publishedLabel}` : ""}
           </p>
-          <h1 className="text-navy mb-lg max-w-[22ch]">{episode.title}</h1>
+          <h1 className="font-serif font-normal text-blue mb-lg max-w-[22ch] text-[clamp(2.25rem,1.5rem+2.5vw,3.5rem)] leading-[1.1] tracking-[-0.02em]">{episode.title}</h1>
 
           {episode.youtubeId ? (
             <div className="relative mb-lg aspect-video w-full max-w-[48rem] overflow-hidden rounded-xs bg-blue">

@@ -159,7 +159,7 @@ export function MovingToCity({ city }: { city: RelocationCity }) {
                 </Button>
               </div>
             </div>
-            <div className="bg-cream text-navy rounded-xs p-lg [&_h3]:text-navy [&_p]:text-navy">
+            <div className="border border-gray-light bg-white text-navy rounded-none p-lg [&_h3]:text-navy [&_p]:text-navy">
               <h3 className="mt-0 text-navy">Ask Natalie to schedule the tour</h3>
               <TourCommunityForm communityName={`homes in ${city.name}`} resource={`relocation-${city.slug}`} />
             </div>
@@ -174,7 +174,7 @@ export function MovingToCity({ city }: { city: RelocationCity }) {
             <li>
               <Link
                 href={relocationHubPath}
-                className="inline-block px-md py-xs rounded-full border border-gray-light bg-white text-navy font-semibold"
+                className="inline-block border-b border-slate/45 pb-1 text-[0.75rem] font-medium uppercase tracking-[0.14em] text-blue hover:border-blue"
               >
                 Relocation hub
               </Link>
@@ -182,7 +182,7 @@ export function MovingToCity({ city }: { city: RelocationCity }) {
             <li>
               <Link
                 href={relocationCorporatePath}
-                className="inline-block px-md py-xs rounded-full border border-gray-light bg-white text-navy font-semibold"
+                className="inline-block border-b border-slate/45 pb-1 text-[0.75rem] font-medium uppercase tracking-[0.14em] text-blue hover:border-blue"
               >
                 Corporate relocation
               </Link>
@@ -191,7 +191,7 @@ export function MovingToCity({ city }: { city: RelocationCity }) {
               <li key={item.slug}>
                 <Link
                   href={item.path}
-                  className="inline-block px-md py-xs rounded-full border border-gray-light bg-white text-navy font-semibold"
+                  className="inline-block border-b border-slate/45 pb-1 text-[0.75rem] font-medium uppercase tracking-[0.14em] text-blue hover:border-blue"
                 >
                   Moving to {item.name}
                 </Link>
