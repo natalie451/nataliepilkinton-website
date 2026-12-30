@@ -199,7 +199,7 @@ export default function HomePage() {
               </h2>
               <p className="text-[1.03125rem] leading-[1.75] text-gray-dark mb-5">
                 Spring is home for me. I&apos;ve spent more than 20 years in real estate helping buyers, sellers and
-                investors across Spring, The Woodlands, Conroe and North Houston.
+                investors across Spring, The Woodlands, Conroe and Greater Houston.
               </p>
               <p className="text-[1.03125rem] leading-[1.75] text-gray-dark mb-7">
                 I also invest in real estate. Whether you are comparing new construction builders, planning a move,
@@ -370,7 +370,7 @@ export default function HomePage() {
                 Videos from <em className="italic">Natalie</em>
               </h2>
               <p className="max-w-[40rem] text-gray-dark mb-0">
-                Recent videos from her real estate channel: client stories and what is happening around North Houston.
+                Recent videos from her real estate channel: client stories and what is happening around Greater Houston.
               </p>
             </div>
             <TextActionLink href={realtorChannelUrl} external arrow="up-right">
